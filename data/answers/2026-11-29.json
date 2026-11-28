@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T08:42:30.092+09:00",
+  "updatedAt": "2026-11-29T08:44:18.597+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -138,7 +138,15 @@
         "publishedAt": "2026-11-29T00:00:46.594+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "like/coffee, get/coffee, any/pastries",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-29T08:44:18.597+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
