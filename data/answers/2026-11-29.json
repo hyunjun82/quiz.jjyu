@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T08:47:08.722+09:00",
+  "updatedAt": "2026-11-29T08:51:05.730+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -46,17 +46,25 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "스텔스통장은 매달 이자를 지급한다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-11-29T00:13:45.828+09:00"
       }
     ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "‘SSP 기후변화 시나리오’는 온실가스 배출량을 직접 규제하기 위해 각 국가에 감축 목표를 제시하는 정책이다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-11-29T08:51:05.729+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보]점점 추워지는 날씨! 올겨울 따뜻하게보내기 위한 준비, 벌써 시작하셨나요?☃️더현대Hi에서는 겨울 아우터부터슈즈, 뷰티 아이템까지 다양한 상품을합리적인 가격으로 만나보실 수 있는데요!다음 중 더현대Hi에서 현대백화점카드로결제 시 받을 수 있는 할인율은 몇%일까요?",
@@ -95,10 +103,10 @@
     ],
     "kbank": [
       {
-        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "question": "녹차, 홍차, 우롱차를 구분하는 주요 기준으로 가장 적절한 것은?",
         "answer": "4번 찻잎의 산화 정도",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-11-29T08:02:01.880+09:00"
       }
     ],
@@ -113,10 +121,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "전문가의 시황에세이, 시황 한 스푼은 유료 구독 서비스이다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-11-29T00:13:45.828+09:00"
       }
     ],
