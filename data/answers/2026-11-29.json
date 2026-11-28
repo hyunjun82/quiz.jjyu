@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T00:01:13.433+09:00",
+  "updatedAt": "2026-11-29T00:01:14.242+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -12,7 +12,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOO란, 세계 여러 나라에서 파는 같은 햄버거 값을 견줘 각국 통화가 고평가됐는지 저평가됐는지 가늠하는 지표예요.",
+        "answer": "빅맥지수",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-29T00:01:14.241+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -36,7 +44,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-29T00:01:14.241+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
