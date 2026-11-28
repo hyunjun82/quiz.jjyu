@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T06:03:44.300+09:00",
+  "updatedAt": "2026-11-29T07:04:47.125+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,7 +116,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "고강도 운동만이 체중 감량에 효과적이다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-29T07:04:47.125+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
