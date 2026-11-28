@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T00:01:14.242+09:00",
+  "updatedAt": "2026-11-29T00:01:55.381+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -56,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "은행 영업시간이 끝난 후에 이체를 하면 무조건 다음 영업일 아침에 상대방 통장에 입금돼요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-29T00:01:55.380+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
