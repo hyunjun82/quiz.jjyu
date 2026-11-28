@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T00:30:24.219+09:00",
+  "updatedAt": "2026-11-29T00:35:31.293+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -108,10 +108,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "MD크림은 내성이나 의존성이 생기지 않는다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-11-29T00:01:14.241+09:00"
       }
     ],
