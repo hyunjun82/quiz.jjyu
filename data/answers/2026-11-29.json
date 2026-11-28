@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T00:03:53.017+09:00",
+  "updatedAt": "2026-11-29T00:04:25.203+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -75,7 +75,15 @@
     ],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "암은 조기 발견하면 90% 이상 완치가 가능하다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-29T00:04:25.203+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "사운드북에 어떤 장치가 숨겨져 있을까요?",
