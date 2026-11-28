@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T01:21:20.082+09:00",
+  "updatedAt": "2026-11-29T06:03:44.300+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -21,10 +21,10 @@
     "cashwalk": [],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "신용카드 결제계좌를 신한은행으로 바꾸면 신한은행 금융수수료를 3개월간 면제받을 수 있다?",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-11-29T00:04:59.026+09:00"
       },
       {
@@ -86,7 +86,15 @@
       }
     ],
     "kbank": [],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "11월29일 하나은행 하나원큐 축구퀴즈 정답 울산문수월드컵경기장 어느팀 간의 맞대결",
+        "answer": "울산 VS 전북",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-11-29T06:03:44.299+09:00"
+      }
+    ],
     "hana-life": [
       {
         "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
