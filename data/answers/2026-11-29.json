@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T10:05:37.813+09:00",
+  "updatedAt": "2026-11-29T10:07:21.095+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -105,7 +105,15 @@
         "publishedAt": "2026-11-29T00:01:14.241+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "3년",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-29T10:07:21.094+09:00"
+      }
+    ],
     "nh-allone": [],
     "kb-star": [
       {
