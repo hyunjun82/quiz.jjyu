@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T00:03:14.866+09:00",
+  "updatedAt": "2026-11-30T00:04:27.426+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -99,7 +99,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "장애등급이 있으면 장기요양서비스를 받을 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-30T00:04:27.426+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책을 읽은 아이들에게는 어떤 변화가 찾아올까요?",
