@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T11:18:33.380+09:00",
+  "updatedAt": "2026-11-29T12:05:36.764+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -23,6 +23,13 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2026-11-29T10:03:51.018+09:00"
+      },
+      {
+        "question": "토스이번주도고생한나를위한오늘의특별배달메뉴는11월29일두근두근1등일등찍기",
+        "answer": "1등 BBQ 할인받기 2등 BHC 할인받기",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-11-29T12:05:36.763+09:00"
       }
     ],
     "cashwalk": [
@@ -64,6 +71,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-11-29T08:03:11.129+09:00"
+      },
+      {
+        "question": "AI 이모지 퀴즈 (점심 12시) (2회차)",
+        "answer": "들녘",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-11-29T12:05:36.763+09:00"
       }
     ],
     "kakaobank-ox": [
