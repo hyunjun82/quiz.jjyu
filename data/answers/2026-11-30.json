@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T00:35:46.600+09:00",
+  "updatedAt": "2026-11-30T01:16:30.793+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,6 +41,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-11-30T00:05:53.996+09:00"
+      },
+      {
+        "question": "KBO 리그에서 FA 제도는 원소속 구단 재계약과 관계없이 타 구단과 자유롭게 계약 할 수 있는 자격을 얻는 제도를 말합니다. FA는 무엇의 약자일까요?",
+        "answer": "Free Agent",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-11-30T01:16:30.792+09:00"
       }
     ],
     "kakaobank": [],
