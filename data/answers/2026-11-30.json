@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T00:11:30.836+09:00",
+  "updatedAt": "2026-11-30T00:18:31.168+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,20 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-11-30T00:05:53.995+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (2회차)",
+        "answer": "일단보유하기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-30T00:18:31.167+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (3회차)",
+        "answer": "주가흐름보기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-30T00:18:31.168+09:00"
       }
     ],
     "cashwalk": [
@@ -89,7 +103,15 @@
     ],
     "kbank": [],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-30T00:18:31.168+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
