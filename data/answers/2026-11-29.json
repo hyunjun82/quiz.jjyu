@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T08:56:15.587+09:00",
+  "updatedAt": "2026-11-29T10:03:51.019+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-11-29T00:30:24.218+09:00"
+      },
+      {
+        "question": "2026 OOOO 어워즈수상 민감장벽 클렌징밀크 지금 만나보세요",
+        "answer": "올리브영",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-11-29T10:03:51.018+09:00"
       }
     ],
     "cashwalk": [],
@@ -61,7 +68,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 11월29일",
+        "answer": "펫케어라이트",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-11-29T10:03:51.018+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
