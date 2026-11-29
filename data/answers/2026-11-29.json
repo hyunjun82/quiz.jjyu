@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T16:00:34.012+09:00",
+  "updatedAt": "2026-11-29T18:26:03.726+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -306,7 +306,15 @@
         "publishedAt": "2026-11-29T00:00:46.594+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 블랑카우",
+        "answer": "바디피부",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-29T18:26:03.726+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
