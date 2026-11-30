@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T10:00:54.998+09:00",
+  "updatedAt": "2026-11-30T10:01:00.521+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -223,7 +223,7 @@
     "doctornow": [
       {
         "question": "인데놀은 긴장 완화 목적으로 허가된 약이다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-11-30T00:02:06.630+09:00"
