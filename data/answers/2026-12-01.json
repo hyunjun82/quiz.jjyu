@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T00:17:10.202+09:00",
+  "updatedAt": "2026-12-01T00:20:28.311+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,20 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2026-12-01T00:00:19.324+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (3회차)",
+        "answer": "롯데모바일쿠폰",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T00:20:28.310+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (4회차)",
+        "answer": "결합쿠폰",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T00:20:28.310+09:00"
       }
     ],
     "cashwalk": [
