@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T03:06:12.146+09:00",
+  "updatedAt": "2026-12-01T07:03:37.079+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -183,6 +183,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-01T01:31:41.047+09:00"
+      },
+      {
+        "question": "과도한 설탕 섭취는 치아 건강에 영향을 미칠 수 있다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-01T07:03:37.078+09:00"
       }
     ],
     "skstoa": [],
