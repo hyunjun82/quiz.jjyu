@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T00:20:28.311+09:00",
+  "updatedAt": "2026-12-01T00:35:46.484+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -137,10 +137,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "아크리프크림은 하루 2번 아침저녁으로 바른다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-01T00:02:04.826+09:00"
       }
     ],
