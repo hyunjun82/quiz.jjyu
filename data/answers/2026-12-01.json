@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T07:44:28.848+09:00",
+  "updatedAt": "2026-12-01T08:01:33.539+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -171,7 +171,15 @@
         "publishedAt": "2026-12-01T00:17:10.202+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T08:01:33.539+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "자기자본이 4조원 이상인 대형 증권사가 자체 신용을 바탕으로 투자자에게 돈을 빌리고, 약속한 이자를 더해 돌려주는 금융상품은 무엇일까요?",
@@ -241,7 +249,15 @@
         "publishedAt": "2026-12-01T00:02:04.825+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T08:01:33.539+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "당뇨병 환자는 발 관리가 중요하다?",
