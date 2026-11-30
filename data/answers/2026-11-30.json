@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T10:03:29.224+09:00",
+  "updatedAt": "2026-11-30T10:04:06.459+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -23,6 +23,20 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-11-30T00:18:31.168+09:00"
+      },
+      {
+        "question": "맑은 ㅎㄴ을 위해 가까운 거리는 걷고 대중교통을 이용해요",
+        "answer": "하늘",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-30T10:04:06.457+09:00"
+      },
+      {
+        "question": "미세먼지 계절관리제는 고농도 시기인 ㄱㅇ철에 배출을 더 줄이는 제도예요",
+        "answer": "겨울",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-11-30T10:04:06.457+09:00"
       }
     ],
     "cashwalk": [
