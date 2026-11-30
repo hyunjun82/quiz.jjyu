@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T01:16:18.184+09:00",
+  "updatedAt": "2026-12-01T01:21:27.427+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -67,10 +67,10 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "스텔스통장은 일몰시간 이후에만 조회할 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-01T00:17:10.202+09:00"
       }
     ],
@@ -112,16 +112,39 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-01T00:07:04.425+09:00"
+      },
+      {
+        "question": "등산, 자전거, 스키 등 특정 활동과 기간에 맞춰 가입할 수 있는 단기 보험을 무엇이라고 할까요?",
+        "answer": "레저보험",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-01T01:21:27.426+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
+    "kbank": [
+      {
+        "question": "어드벤트 캘린더의 '어드벤트(Advent)'가 기독교 전통에서 의미하는 기간은?",
+        "answer": "④ 대림절",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T01:21:27.426+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "오늘 열리는 2026/27 AFC 챔피언스리그 엘리트 6차전에서 대전하나시티즌과 맞붙는 말레이시아 팀은 어디일까요?",
+        "answer": "② 조호르 다룰 탁짐",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T01:21:27.426+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "고향사랑기부로 기부하면 연말정산할 때 기부금 10만 원까지는 전액 세액공제를 받을 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-01T00:17:10.202+09:00"
       }
     ],
