@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T00:00:19.325+09:00",
+  "answers": {
+    "toss-lucky": [
+      {
+        "question": "맑은 OO을 위해 가까운 거리는 걷고 대중교통을 이용해요",
+        "answer": "하늘",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-01T00:00:19.324+09:00"
+      },
+      {
+        "question": "OO의 오늘이 더 빛날 수 있도록 해요",
+        "answer": "청년",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-01T00:00:19.324+09:00"
+      }
+    ],
+    "cashwalk": [
+      {
+        "question": "키움증권 중개형 ISA 계좌 개설 이벤트에서 20·30 고객은 올리브영상품권 0000원을 받을 수 있습니다. 0000에 들어갈 숫자는?",
+        "answer": "5000 / 15000",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-01T00:00:19.324+09:00"
+      },
+      {
+        "question": "트레킹, 바다낚시, 해상 관광 등 다양한 즐길 거리와 섬 여행을 만끽할 수 있는 이 섬의 이름은 무엇일까요? (힌트 : ㄱㅁㄷ)",
+        "answer": "거문도",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-01T00:00:19.324+09:00"
+      }
+    ],
+    "shinhan-sol": [],
+    "kakaobank": [],
+    "kakaobank-ox": [],
+    "ok-cashbag": [],
+    "kbpay": [],
+    "cashdoc": [],
+    "climate-action": [],
+    "hpoint": [],
+    "bitbunny": [],
+    "kakaopay": [],
+    "nh-allone": [],
+    "kb-star": [],
+    "kbank": [],
+    "hana-onq": [],
+    "hana-life": [],
+    "hana-travel": [],
+    "monimo": [],
+    "monimo-eng": [],
+    "paybooc": [],
+    "mydoctor": [],
+    "skstoa": [],
+    "auction": [],
+    "myhomeplus": [],
+    "syrup": [],
+    "doctornow": [],
+    "buzzvil": [],
+    "harim-real": [],
+    "woori-festa": [],
+    "bitbunny-ox": [],
+    "adapter": [],
+    "moneywalk": [],
+    "yoit": [],
+    "yes24": [],
+    "fallcent": [],
+    "naverpay": []
+  }
+}
