@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T00:03:12.905+09:00",
+  "updatedAt": "2026-12-01T00:04:17.756+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -113,7 +113,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "당뇨병 환자는 발 관리가 중요하다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-01T00:04:17.756+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "2027년 AI 투자 전망을 담은 책 제목은?",
