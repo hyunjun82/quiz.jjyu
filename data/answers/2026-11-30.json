@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T11:06:56.374+09:00",
+  "updatedAt": "2026-11-30T11:08:01.625+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -316,7 +316,15 @@
         "publishedAt": "2026-11-30T11:06:20.227+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-30T11:08:01.624+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "장애등급이 있으면 장기요양서비스를 받을 수 있다?",
