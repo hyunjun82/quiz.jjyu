@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T07:03:37.079+09:00",
+  "updatedAt": "2026-12-01T07:08:47.043+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -174,7 +174,15 @@
         "publishedAt": "2026-12-01T00:00:58.492+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "train/Manchester, train/Manchester, Where/train",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T07:08:47.042+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
