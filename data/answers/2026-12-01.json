@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T08:01:33.539+09:00",
+  "updatedAt": "2026-12-01T08:11:39.351+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,7 +71,15 @@
         "publishedAt": "2026-12-01T07:44:28.847+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "순이익",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-01T08:11:39.351+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "스텔스통장은 일몰시간 이후에만 조회할 수 있다.",
