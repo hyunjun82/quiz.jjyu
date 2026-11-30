@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T00:00:58.493+09:00",
+  "updatedAt": "2026-12-01T00:01:30.413+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -42,7 +42,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOOO란, 다수결 투표에서는 선호 순서상 한가운데에 있는 유권자가 원하는 안이 결국 채택된다는 이론이에요.",
+        "answer": "중위투표자정리",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-01T00:01:30.413+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
