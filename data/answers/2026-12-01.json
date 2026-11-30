@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T07:08:47.043+09:00",
+  "updatedAt": "2026-12-01T07:44:28.848+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -62,6 +62,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-01T01:16:18.183+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 출석 퀴즈 (3회차)",
+        "answer": "2. 부족한 영양소",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T07:44:28.847+09:00"
       }
     ],
     "kakaobank": [],
