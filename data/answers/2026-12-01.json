@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T01:26:33.771+09:00",
+  "updatedAt": "2026-12-01T01:31:41.048+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -176,7 +176,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "숙취는 몸속 알코올이 가장 많이 남아 있을 때 가장 심하다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T01:31:41.047+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
