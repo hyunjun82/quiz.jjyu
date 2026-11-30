@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T01:21:27.427+09:00",
+  "updatedAt": "2026-12-01T01:26:33.771+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -77,7 +77,15 @@
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "재생에너지'란 재생 가능한 에너지를 변환시켜 이용하는 에너지를 말한다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T01:26:33.771+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보]10만 원을 기부하면 100% 세액공제와3만 원 상당의 답례품을 받을 수 있는고향사랑기부12월 H.Point에서 고향사랑기부를 하면 위 혜택 외에 추가 혜택을 제공받을 수 있는데 이때 받을 수 있는 H.Point는 몇 포인트일까요?",
@@ -97,7 +105,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "연말연시에 자주 쓰는 사자성어 '송구영신(送舊迎新)'은 묵은해를 보내고 새해를 맞이한다는 뜻이다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-01T01:26:33.771+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
