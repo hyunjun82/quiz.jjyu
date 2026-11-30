@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T10:01:00.521+09:00",
+  "updatedAt": "2026-11-30T10:03:29.224+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -90,7 +90,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 11월30일",
+        "answer": "소득공제",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-11-30T10:03:29.219+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
