@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T00:01:30.413+09:00",
+  "updatedAt": "2026-12-01T00:02:04.826+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -74,12 +74,36 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T00:02:04.826+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
-    "adapter": [],
+    "bitbunny-ox": [
+      {
+        "question": "여러 금융기관에 흩어진 계좌를 한 앱에서 모아보는 서비스는 국내에 존재하지 않아요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-01T00:02:04.825+09:00"
+      }
+    ],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "2, 1, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T00:02:04.825+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
