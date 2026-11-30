@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T01:31:41.048+09:00",
+  "updatedAt": "2026-12-01T03:06:12.146+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -192,7 +192,7 @@
     "doctornow": [
       {
         "question": "아크리프크림은 하루 2번 아침저녁으로 바른다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-01T00:02:04.826+09:00"
