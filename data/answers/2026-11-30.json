@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T18:03:20.451+09:00",
+  "updatedAt": "2026-11-30T18:40:48.342+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -393,7 +393,15 @@
         "publishedAt": "2026-11-30T00:00:59.480+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 다우니",
+        "answer": "향기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-11-30T18:40:48.340+09:00"
+      }
+    ],
     "naverpay": [
       {
         "question": "네이버페이 랜덤 포인트 퀴즈",
