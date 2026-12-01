@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T07:30:39.940+09:00",
+  "updatedAt": "2026-12-02T07:35:51.183+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -26,6 +26,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-02T01:16:27.287+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 출석 퀴즈 (3회차)",
+        "answer": "4. 50,000P",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-02T07:35:51.181+09:00"
       }
     ],
     "kakaobank": [],
