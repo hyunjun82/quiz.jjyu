@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T07:35:51.183+09:00",
+  "updatedAt": "2026-12-02T07:51:11.503+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -55,6 +55,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-02T07:30:39.937+09:00"
+      },
+      {
+        "question": "기후행동 기회소득 12월 2일 오늘의 퀴즈 문제",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T07:51:11.502+09:00"
       }
     ],
     "hpoint": [
