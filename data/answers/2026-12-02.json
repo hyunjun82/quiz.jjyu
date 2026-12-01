@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T06:13:20.551+09:00",
+  "updatedAt": "2026-12-02T07:04:25.201+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -105,7 +105,15 @@
         "publishedAt": "2026-12-02T06:08:13.168+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T07:04:25.200+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
@@ -117,7 +125,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "야외 운동은 실내 운동보다 항상 더 건강하다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-02T07:04:25.200+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
