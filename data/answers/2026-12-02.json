@@ -1,8 +1,16 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T06:02:48.438+09:00",
+  "updatedAt": "2026-12-02T06:08:13.169+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "쏠쏠한 경품, 성장하는 재미",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:08:13.168+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [
       {
@@ -21,7 +29,15 @@
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:08:13.168+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
@@ -53,11 +69,26 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-02T01:21:38.370+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "3. ㄴ, ㄹ",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:08:13.168+09:00"
       }
     ],
     "kbank": [],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:08:13.168+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
