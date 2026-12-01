@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T12:03:28.664+09:00",
+  "updatedAt": "2026-12-01T13:55:06.039+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -87,10 +87,10 @@
         "publishedAt": "2026-12-01T08:11:39.351+09:00"
       },
       {
-        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "question": "12:00 이벤트 관련 이모지 보고 퀴즈 풀기",
         "answer": "동파",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-01T12:03:28.663+09:00"
       }
     ],
