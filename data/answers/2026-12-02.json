@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T00:01:14.703+09:00",
+  "updatedAt": "2026-12-02T00:03:05.929+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -11,8 +11,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보]산타의 시크릿 초대장이 도착했어요! 반짝이는 크리스마스가 다가왔어요!산타가 준비한 특별한 퀴즈, 함께 풀어볼까요?다음 중 12월 H.Point와 함께하는 콘텐츠가 아닌 것은 무엇일까요?",
+        "answer": "산타와 함께 춤을",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-02T00:03:05.929+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOO이란, 가입자가 낸 보험료를 기금으로 쌓아 굴린 뒤, 그 기금에서 나중에 연금을 지급하는 재정 운영 방식이에요.",
+        "answer": "적립방식",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-02T00:01:27.600+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -40,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "비밀번호를 모든 금융 사이트에서 동일하게 사용하는 것이 보안상 더 안전해요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-02T00:02:00.778+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
