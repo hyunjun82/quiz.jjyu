@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T01:16:27.287+09:00",
+  "updatedAt": "2026-12-02T01:21:38.371+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -46,7 +46,15 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "「KB국민은행 X 민음사」 행운 꾸러미의 당첨 인원은 총 몇 명일까요?",
+        "answer": "5,000명",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-02T01:21:38.370+09:00"
+      }
+    ],
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
