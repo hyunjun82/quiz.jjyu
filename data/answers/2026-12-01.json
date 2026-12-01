@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T15:05:44.155+09:00",
+  "updatedAt": "2026-12-01T19:00:14.264+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -365,7 +365,15 @@
         "publishedAt": "2026-12-01T00:00:58.492+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 웰라쥬",
+        "answer": "장벽",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T19:00:14.263+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
