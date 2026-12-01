@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T06:08:13.169+09:00",
+  "updatedAt": "2026-12-02T06:13:20.551+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -61,7 +61,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "4번",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:13:20.551+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "「KB국민은행 X 민음사」 행운 꾸러미의 당첨 인원은 총 몇 명일까요?",
@@ -78,7 +86,15 @@
         "publishedAt": "2026-12-02T06:08:13.168+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "1번 카페인",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T06:13:20.551+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [
       {
