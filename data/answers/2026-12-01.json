@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T10:01:25.353+09:00",
+  "updatedAt": "2026-12-01T10:04:32.675+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -127,7 +127,15 @@
         "publishedAt": "2026-12-01T00:01:30.413+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "과소비",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T10:04:32.674+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "연말연시에 자주 쓰는 사자성어 '송구영신(送舊迎新)'은 묵은해를 보내고 새해를 맞이한다는 뜻이다.",
@@ -232,7 +240,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "디즈니",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T10:04:32.674+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
