@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T08:11:39.351+09:00",
+  "updatedAt": "2026-12-01T10:01:25.353+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -90,7 +90,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "한번 설정해두면 더 빠르게 결제할 수 있는…(후략)",
+        "answer": "KB Pay 알림 설정",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-01T10:01:25.352+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
