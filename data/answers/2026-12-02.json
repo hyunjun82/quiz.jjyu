@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T07:04:25.201+09:00",
+  "updatedAt": "2026-12-02T07:30:39.940+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,7 +41,15 @@
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "기후행동 기회소득 12월 2일 오늘의 퀴즈 문제",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T07:30:39.937+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보]산타의 시크릿 초대장이 도착했어요! 반짝이는 크리스마스가 다가왔어요!산타가 준비한 특별한 퀴즈, 함께 풀어볼까요?다음 중 12월 H.Point와 함께하는 콘텐츠가 아닌 것은 무엇일까요?",
@@ -145,6 +153,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-02T00:35:38.029+09:00"
+      },
+      {
+        "question": "닥터나우 퀴즈 — 닥터나우 (2회차)",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T07:30:39.938+09:00"
       }
     ],
     "buzzvil": [],
