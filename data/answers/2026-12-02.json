@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T08:02:58.825+09:00",
+  "updatedAt": "2026-12-02T08:03:35.432+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -153,7 +153,15 @@
         "publishedAt": "2026-12-02T00:00:45.771+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "Excuse/ready, Pardon/like, some/menus",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T08:03:35.432+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
