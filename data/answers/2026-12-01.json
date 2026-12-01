@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T19:00:14.264+09:00",
+  "updatedAt": "2026-12-01T20:02:55.095+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -92,6 +92,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-01T12:03:28.663+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "혜성",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T20:02:55.094+09:00"
       }
     ],
     "kakaobank-ox": [
@@ -336,6 +343,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-01T15:05:44.154+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 20시 (4회차)",
+        "answer": "2, 2, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-01T20:02:55.093+09:00"
       }
     ],
     "moneywalk": [
