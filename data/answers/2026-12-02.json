@@ -1,10 +1,25 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T00:35:38.030+09:00",
+  "updatedAt": "2026-12-02T01:16:27.287+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "등번호 21번은 한국 프로야구 레전드 투수들을 상징하는 번호입니다. 다음 중 21번으로 영구 결번이 지정되지 않은 선수는 누구일까요?",
+        "answer": "최동원",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-02T01:16:27.287+09:00"
+      },
+      {
+        "question": "포인트 자동 투자 서비스 가입 및 매수 체결 시 받을 수 있는 포인트는 최대 몇 P일까요?",
+        "answer": "10,000P",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-02T01:16:27.287+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
