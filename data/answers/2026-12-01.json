@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-01T10:04:32.675+09:00",
+  "updatedAt": "2026-12-01T10:10:02.955+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,6 +69,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-01T07:44:28.847+09:00"
+      },
+      {
+        "question": "AI영양분석으로 알 수 있는 것은?",
+        "answer": "부족한 양양소",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-01T10:10:02.955+09:00"
       }
     ],
     "kakaobank": [
