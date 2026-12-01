@@ -1,18 +1,10 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T00:00:45.771+09:00",
+  "updatedAt": "2026-12-02T00:01:14.703+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
-    "shinhan-sol": [
-      {
-        "question": "AI영양분석으로 알 수 있는 것은?",
-        "answer": "② 부족한 영양소",
-        "note": "",
-        "source": "apptech",
-        "publishedAt": "2026-12-02T00:00:45.771+09:00"
-      }
-    ],
+    "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
