@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T00:03:05.929+09:00",
+  "updatedAt": "2026-12-02T00:04:16.351+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -67,7 +67,15 @@
     ],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "류머티즘 관절염은 자가면역질환이다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-02T00:04:16.351+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "돈이 터지는 진짜 길목을 알려주는 2027년 경제 예측서의 제목은?",
