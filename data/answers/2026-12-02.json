@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T10:02:04.117+09:00",
+  "updatedAt": "2026-12-02T10:05:51.959+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -105,7 +105,15 @@
         "publishedAt": "2026-12-02T00:01:27.600+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "53",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T10:05:51.958+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
@@ -188,7 +196,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "디즈니",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T10:05:51.958+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
