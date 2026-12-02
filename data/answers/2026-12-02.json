@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T11:04:45.963+09:00",
+  "updatedAt": "2026-12-02T12:02:30.781+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -49,6 +49,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-02T08:02:58.824+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "송년회",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T12:02:30.779+09:00"
       }
     ],
     "kakaobank-ox": [
