@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T10:05:51.959+09:00",
+  "updatedAt": "2026-12-02T10:10:22.308+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -107,10 +107,10 @@
     ],
     "kakaopay": [
       {
-        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "question": "건조한 겨울에도 촉촉하게 수분 진정 마데카 더마세럼은 오늘만 OO% 할인",
         "answer": "53",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-02T10:05:51.958+09:00"
       }
     ],
