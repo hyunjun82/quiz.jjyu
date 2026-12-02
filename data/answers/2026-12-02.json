@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T11:01:43.019+09:00",
+  "updatedAt": "2026-12-02T11:04:45.963+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -343,7 +343,15 @@
         "publishedAt": "2026-12-02T11:01:14.264+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T11:04:45.960+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "류머티즘 관절염은 자가면역질환이다?",
