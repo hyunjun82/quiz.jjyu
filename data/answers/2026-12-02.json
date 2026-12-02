@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T10:12:03.301+09:00",
+  "updatedAt": "2026-12-02T10:13:10.485+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -159,10 +159,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐 놀이터에서는 가상자산 시세를 조회할 수 없다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-02T06:08:13.168+09:00"
       }
     ],
