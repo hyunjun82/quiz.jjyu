@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T07:13:40.089+09:00",
+  "updatedAt": "2026-12-03T08:02:43.589+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -57,7 +57,15 @@
         "publishedAt": "2026-12-03T06:07:20.834+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "상록수",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T08:02:43.588+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "AI로 검색 결과를 확인하고 캐시를 받는 이벤트가 있다.",
