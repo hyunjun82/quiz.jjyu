@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T10:25:19.830+09:00",
+  "updatedAt": "2026-12-02T10:29:19.380+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -128,6 +128,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-02T10:14:19.313+09:00"
+      },
+      {
+        "question": "행운의 풍선을 고르는 '올원풍선' 게임에서 하루에 몇 개의 풍선을 고를 수 있을까요?",
+        "answer": "④ 7개",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-02T10:25:26.022+09:00"
       }
     ],
     "kb-star": [
@@ -208,6 +215,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-02T07:04:25.200+09:00"
+      },
+      {
+        "question": "대상포진을 한번 앓았다면 면역이 생겨서 백신은 필요 없다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T10:29:19.378+09:00"
       }
     ],
     "skstoa": [],
