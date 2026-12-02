@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T12:02:30.781+09:00",
+  "updatedAt": "2026-12-02T13:05:28.597+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -309,7 +309,7 @@
     "doctornow": [
       {
         "question": "가슴 통증·호흡곤란엔 비대면진료보다 119가 먼저다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-02T00:35:38.029+09:00"
