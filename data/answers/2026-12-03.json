@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T00:00:37.843+09:00",
+  "answers": {
+    "toss-lucky": [],
+    "cashwalk": [
+      {
+        "question": "식단, 이렇게 쉬운거였나요? 야채 21종 꽉 채운 상큼쫀득 구미 1알에 단 OOO원대! 너무 맛있는데 가격 부담도 없어서 온가족 간식 됐어요. 여기서 OOO은? (힌트 : 숫자)",
+        "answer": "400 / 상큼쫀득 / 야채 / 간식",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-03T00:00:37.843+09:00"
+      }
+    ],
+    "shinhan-sol": [],
+    "kakaobank": [],
+    "kakaobank-ox": [],
+    "ok-cashbag": [],
+    "kbpay": [],
+    "cashdoc": [],
+    "climate-action": [],
+    "hpoint": [],
+    "bitbunny": [],
+    "kakaopay": [],
+    "nh-allone": [],
+    "kb-star": [],
+    "kbank": [],
+    "hana-onq": [],
+    "hana-life": [],
+    "hana-travel": [],
+    "monimo": [],
+    "monimo-eng": [],
+    "paybooc": [],
+    "mydoctor": [],
+    "skstoa": [],
+    "auction": [],
+    "myhomeplus": [],
+    "syrup": [],
+    "doctornow": [],
+    "buzzvil": [],
+    "harim-real": [],
+    "woori-festa": [],
+    "bitbunny-ox": [],
+    "adapter": [],
+    "moneywalk": [],
+    "yoit": [],
+    "yes24": [
+      {
+        "question": "저자의 마지막 근무 직장은 ?",
+        "answer": "구글",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-03T00:00:37.843+09:00"
+      }
+    ],
+    "fallcent": [],
+    "naverpay": []
+  }
+}
