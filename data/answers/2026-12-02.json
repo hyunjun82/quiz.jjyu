@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T09:22:36.190+09:00",
+  "updatedAt": "2026-12-02T10:01:39.646+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -68,7 +68,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 여행에서 인천공항 이동서비스 왕복 이용 시 편도…(후략)",
+        "answer": "무브",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-02T10:01:39.645+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
