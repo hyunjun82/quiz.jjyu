@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T15:02:41.829+09:00",
+  "updatedAt": "2026-12-02T16:23:38.114+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -25,7 +25,64 @@
         "publishedAt": "2026-12-02T14:02:02.339+09:00"
       }
     ],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "픽스 무선 에어건 휴대용 청소기 PRO 문제",
+        "answer": "12000, BLDC, 확장형, 바람분사, 배터리팩",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "앱스토리몰 픽스 무선 전동 에어펌프 문제",
+        "answer": "7800, 시거잭, 원터치, 점검비용, 하이브리드",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "중소벤처기업부 2027년 예산안 핵심만 쏙 문제",
+        "answer": "점프업, 피지컬, 모두의창업, 건강돌봄지원",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "앱스토리몰 픽스 저주파 마사지기 문제",
+        "answer": "7, 9, LED, 속근육, 하이드로겔",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "픽스 세이프티 LFP 보조배터리 문제",
+        "answer": "1000, LFP, 준고체, 초고속, 빠른충전",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "중소벤처기업부 코리아 그랜드 페스티벌 문제",
+        "answer": "지방소비, 비수도권, 삼천만원, 상생소비복권, 디지털온누리",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "픽스 무선 전동 에어펌프 점프스타터 문제",
+        "answer": "20, 40, 150, 고출력, 보호회로",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      },
+      {
+        "question": "앙쥬 순한 곡물 보습 핸드크림 문제",
+        "answer": "12900",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T16:23:38.108+09:00"
+      }
+    ],
     "shinhan-sol": [
       {
         "question": "등번호 21번은 한국 프로야구 레전드 투수들을 상징하는 번호입니다. 다음 중 21번으로 영구 결번이 지정되지 않은 선수는 누구일까요?",
