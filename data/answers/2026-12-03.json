@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T00:18:41.776+09:00",
+  "updatedAt": "2026-12-03T00:31:33.116+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,20 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-03T00:18:41.776+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (2회차)",
+        "answer": "우먼스 크루넥 블랙",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:31:33.113+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (3회차)",
+        "answer": "크루넥 블랙",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:31:33.113+09:00"
       }
     ],
     "cashwalk": [
@@ -62,7 +76,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:31:33.114+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
@@ -81,8 +103,24 @@
     ],
     "kbank": [],
     "hana-onq": [],
-    "hana-life": [],
-    "hana-travel": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:31:33.114+09:00"
+      }
+    ],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:31:33.114+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
@@ -101,10 +139,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "마운자로는 김치냉장고에 보관하는 게 좋다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-03T00:04:03.645+09:00"
       }
     ],
