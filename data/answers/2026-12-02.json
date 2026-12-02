@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T16:23:38.114+09:00",
+  "updatedAt": "2026-12-02T18:23:18.915+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -448,7 +448,15 @@
         "publishedAt": "2026-12-02T00:00:45.771+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 아몬드브리즈",
+        "answer": "포만감",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-02T18:23:18.913+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
