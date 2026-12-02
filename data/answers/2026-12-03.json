@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T07:03:25.212+09:00",
+  "updatedAt": "2026-12-03T07:13:40.089+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -67,7 +67,15 @@
         "publishedAt": "2026-12-03T00:13:01.829+09:00"
       }
     ],
-    "ok-cashbag": [],
+    "ok-cashbag": [
+      {
+        "question": "오퀴즈 한화손해보험 (광고모아보기)",
+        "answer": "30",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T07:13:40.089+09:00"
+      }
+    ],
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [
@@ -168,7 +176,15 @@
         "publishedAt": "2026-12-03T00:01:15.369+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "sugar, hold/sugar, that/unsweetened",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T07:13:40.089+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
