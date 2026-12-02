@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T08:03:35.432+09:00",
+  "updatedAt": "2026-12-02T09:20:52.048+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-02T06:08:13.168+09:00"
+      },
+      {
+        "question": "12월 2일 출제된 냅냅 사전가입 이벤트 관련 토스 행운퀴즈",
+        "answer": "2, 냅냅, 무제한",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-02T09:20:52.047+09:00"
       }
     ],
     "cashwalk": [],
