@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T01:27:44.410+09:00",
+  "updatedAt": "2026-12-03T06:01:42.478+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -179,7 +179,7 @@
     "doctornow": [
       {
         "question": "마운자로는 김치냉장고에 보관하는 게 좋다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-03T00:04:03.645+09:00"
