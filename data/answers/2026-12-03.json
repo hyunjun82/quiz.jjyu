@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T00:03:29.862+09:00",
+  "updatedAt": "2026-12-03T00:04:03.645+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -52,14 +52,38 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:04:03.645+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
     "bitbunny-ox": [],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "1, 1, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:04:03.645+09:00"
+      }
+    ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "노인성 난청은 여성이 남성보다 더 낮은 나이에 시작된다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-03T00:04:03.645+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "저자의 마지막 근무 직장은 ?",
