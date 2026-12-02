@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T01:17:26.872+09:00",
+  "updatedAt": "2026-12-03T01:22:36.329+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,17 +53,25 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "AI로 검색 결과를 확인하고 캐시를 받는 이벤트가 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-03T00:13:01.829+09:00"
       }
     ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "북극의 하얀 빙하 및 쌓인 눈은 태양복사에너지를 일정 부분 반사시켜 지구가 뜨거워지는 것을 어느 정도 막아주는 역할을 한다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-03T01:22:36.328+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보]지금 리바트몰 라이프스타일갤러리관에서는 공방 핸드메이드 오브제부터 식물, 러그, 가구까지 취향을 담은 인테리어를완성할 수 있는 기획전이 진행 중인데요!최대 할인율은 몇%일까요?",
@@ -85,19 +93,19 @@
     "kakaopay": [],
     "nh-allone": [
       {
-        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "question": "퇴직연금은 가입만 해두면 아무것도 확인하지 않아도 된다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-03T00:31:33.114+09:00"
       }
     ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
+        "question": "KB스타클럽은 KB국민은행을 포함해 KB금융그룹 계열사 O개의 거래상품과 이용실적에 따라 우대 혜택을 받을 수 있는 제도이다",
         "answer": "3번 7",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-03T00:07:54.515+09:00"
       },
       {
@@ -117,13 +125,21 @@
         "publishedAt": "2026-12-03T01:17:26.871+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "하나은행 K리그2 2026 정규리그를 1위로 마무리하며 K리그1 승격을 확정한 팀은 어디일까요?",
+        "answer": "④ 수원",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-03T01:22:36.328+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "재미있는 메시지와 함께 송금을 보낼 수 있는 서비스의 이름은 내마음 송금이다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-03T00:31:33.114+09:00"
       }
     ],
