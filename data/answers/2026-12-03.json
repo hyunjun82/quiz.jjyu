@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T00:13:01.829+09:00",
+  "updatedAt": "2026-12-03T00:14:45.776+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -44,7 +44,15 @@
         "publishedAt": "2026-12-03T00:03:29.862+09:00"
       }
     ],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "비트버니 오늘의 퀴즈",
+        "answer": "좌초자산",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T00:14:45.775+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [
