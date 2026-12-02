@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T13:15:49.350+09:00",
+  "updatedAt": "2026-12-02T14:02:02.344+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-02T09:20:52.047+09:00"
+      },
+      {
+        "question": "OO에 가입하면 첫 달 요금을 전액 포인트로 적립해 드려요",
+        "answer": "냅냅",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-02T14:02:02.339+09:00"
       }
     ],
     "cashwalk": [],
