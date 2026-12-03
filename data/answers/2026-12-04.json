@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T00:03:16.225+09:00",
+  "updatedAt": "2026-12-04T00:04:22.960+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -91,7 +91,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "뼈 건강을 위해 챙겨 먹는 칼슘 영양제가 혈관 건강을 망칠 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-04T00:04:22.960+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책에서 소개하는 동화의 고장은?",
