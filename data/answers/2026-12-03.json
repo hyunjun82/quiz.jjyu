@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T20:02:13.219+09:00",
+  "updatedAt": "2026-12-03T20:03:57.213+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -106,6 +106,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-03T12:05:11.329+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "무역수지",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T20:03:57.211+09:00"
       }
     ],
     "kakaobank-ox": [
