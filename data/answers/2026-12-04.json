@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T01:21:51.880+09:00",
+  "updatedAt": "2026-12-04T07:03:14.870+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -76,7 +76,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "2번 정기예금",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-04T07:03:14.870+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
@@ -93,7 +101,15 @@
         "publishedAt": "2026-12-04T00:10:52.960+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "2번 꼬리",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-04T07:03:14.870+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [
       {
@@ -114,9 +130,25 @@
         "publishedAt": "2026-12-04T00:00:59.130+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "place/order, ready/order, see/menu",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-04T07:03:14.870+09:00"
+      }
+    ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "꿀은 면역력을 강화하는 데 도움이 된다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-04T07:03:14.869+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
