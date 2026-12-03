@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T15:02:25.798+09:00",
+  "updatedAt": "2026-12-03T15:31:10.048+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -32,6 +32,41 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2026-12-03T00:00:37.843+09:00"
+      },
+      {
+        "question": "작동 시 자동 UV살균이 이어지는 시간을 묻는 문제",
+        "answer": "5",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T15:31:10.046+09:00"
+      },
+      {
+        "question": "픽스 듀얼 휴대용 미니 가습기 문제",
+        "answer": "550, 70, 수위감지, 자동살균",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T15:31:10.046+09:00"
+      },
+      {
+        "question": "돈버는퀴즈 — 아이오페 문제 (4회차)",
+        "answer": "슈퍼바이탈",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T15:31:10.046+09:00"
+      },
+      {
+        "question": "빈칸 위치에 따라 (5회차)",
+        "answer": "다르",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T15:31:10.046+09:00"
+      },
+      {
+        "question": "돈버는퀴즈 — 동원참치 문제 (6회차)",
+        "answer": "14900",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-03T15:31:10.046+09:00"
       }
     ],
     "shinhan-sol": [
