@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T00:40:56.256+09:00",
+  "updatedAt": "2026-12-04T01:16:39.808+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -29,11 +29,18 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "퀴즈팡팡 직구부터 여행까지 연말 혜택의 완성은 Plan+·XO·NEO·싱가포르항공·( ) ! 괄호 안에 들어갈 단어는 무엇일까요?",
         "answer": "Globus",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-04T00:05:32.787+09:00"
+      },
+      {
+        "question": "KBO 리그 경기에서 사용하는 홈플레이트의 모양과 소재는?",
+        "answer": "오각형 흰색 고무판",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-04T01:16:39.807+09:00"
       }
     ],
     "kakaobank": [],
