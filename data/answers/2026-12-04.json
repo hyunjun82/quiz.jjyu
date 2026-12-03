@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T00:00:59.130+09:00",
+  "updatedAt": "2026-12-04T00:01:32.565+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -20,7 +20,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOOOO이란, 급격한 외화 유출입을 막기 위해 금융회사의 비예금성 외화부채에 매기는 부담금이에요.",
+        "answer": "외환건전성부담금",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-04T00:01:32.565+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -48,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "보험료를 오래 납입할수록 그 보험의 해지환급금은 항상 납입한 원금보다 많아요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-04T00:01:32.565+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
