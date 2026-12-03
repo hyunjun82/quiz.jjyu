@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T10:02:40.399+09:00",
+  "updatedAt": "2026-12-03T10:03:55.006+09:00",
   "answers": {
     "toss-lucky": [
       {
         "question": "슈퍼SOL 게임 3종하고 보너스 포인트까지 받으면 추첨으로 ㄴㅌㄷ를 드려요",
-        "answer": "닌텐고",
+        "answer": "닌텐고, 닌텐도",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-03T00:18:41.776+09:00"
@@ -121,7 +121,15 @@
         "publishedAt": "2026-12-03T00:14:45.775+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "OO도넛 모으면 100% 지급되는 500P 바로 받아요!",
+        "answer": "달콤",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-03T10:03:55.005+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "퇴직연금은 가입만 해두면 아무것도 확인하지 않아도 된다.",
@@ -219,7 +227,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "디즈니",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T10:03:55.005+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
