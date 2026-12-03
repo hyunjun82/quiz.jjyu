@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:00:35.579+09:00",
+  "updatedAt": "2026-12-03T18:21:42.286+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -359,7 +359,15 @@
         "publishedAt": "2026-12-03T00:00:37.843+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 삼다수",
+        "answer": "정수기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T18:21:42.285+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
