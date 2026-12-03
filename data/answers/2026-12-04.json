@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T00:05:32.787+09:00",
+  "updatedAt": "2026-12-04T00:10:52.961+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -47,7 +47,22 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "answer": "2. 관료전을 지급하고 녹읍을 폐지하였다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-04T00:10:52.960+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (2회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-04T00:10:52.960+09:00"
+      }
+    ],
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
