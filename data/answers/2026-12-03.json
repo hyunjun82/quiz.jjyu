@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T10:03:55.006+09:00",
+  "updatedAt": "2026-12-03T11:02:39.085+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -268,7 +268,15 @@
         "publishedAt": "2026-12-03T00:04:03.645+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-03T11:02:39.084+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "노인성 난청은 여성이 남성보다 더 낮은 나이에 시작된다?",
