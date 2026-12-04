@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T09:43:53.868+09:00",
+  "updatedAt": "2026-12-04T10:02:27.056+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -97,7 +97,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 쇼핑 매일10시 특가! 소니 노 이즈캔슬링 블루투스…(후략)",
+        "answer": "WH-1000XM6",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-04T10:02:27.054+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
