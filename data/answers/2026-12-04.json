@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T10:03:34.778+09:00",
+  "updatedAt": "2026-12-04T10:05:47.023+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -128,10 +128,10 @@
     ],
     "kakaopay": [
       {
-        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "question": "세븐일레븐에서 07시에서 OO시까지 샐러드 30% 할인 받을 수 있어요",
         "answer": "11",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-04T10:03:34.777+09:00"
       }
     ],
