@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T10:08:01.882+09:00",
+  "updatedAt": "2026-12-04T10:09:09.393+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -162,10 +162,10 @@
     ],
     "kbank": [
       {
-        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "question": "치타가 빠르게 달릴 때 방향을 바꾸고 균형을 유지하는 데 도움을 주는 신체 부위는?",
         "answer": "2번 꼬리",
         "note": "",
-        "source": "tipistip",
+        "source": "quizbells",
         "publishedAt": "2026-12-04T07:03:14.870+09:00"
       }
     ],
