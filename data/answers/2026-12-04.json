@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T21:00:55.378+09:00",
+  "updatedAt": "2026-12-04T21:29:24.145+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -74,6 +74,90 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-04T21:00:55.373+09:00"
+      },
+      {
+        "question": "[문제 18] 소휘 샐러드 구미 퀴즈 (8회차)",
+        "answer": "400, 간식, 야채, 상큼쫀득",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 16] 픽스 무선 에어건 휴대용 청소기 PRO 퀴즈",
+        "answer": "12000, BLDC, 확장형, 바람분사, 배터리팩",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 15] 픽스 스마트 자동센서 휴지통 퀴즈",
+        "answer": "25, 충격감지, 모션감지, 커버열림, 충격센서",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 14] 앱스토리몰 픽스 무선 전동 에어펌프 퀴즈",
+        "answer": "7800, 시거잭, 원터치, 점검비용, 하이브리드",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 13] 식품의약품안전처 깨끗하고 안심되는 음식점의 표시를 찾아라 퀴즈",
+        "answer": "다섯개, 식품안심업소",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 12] 중소벤처기업부 2027년 예산안 핵심만 쏙 퀴즈",
+        "answer": "점프업, 피지컬, 모두의창업, 건강돌봄지원",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 11] 픽스 3in1 마그네틱 고속 무선 충전 거치대 퀴즈",
+        "answer": "15, 폴더블, 케이스, 맥세이프, 독립회로",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 9] 국민건강보험 내 건강보험료도 정산 대상일까 퀴즈",
+        "answer": "소득정산",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 8] 픽스 세이프티 LFP 보조배터리 퀴즈",
+        "answer": "1000, LFP, 준고체, 초고속, 빠른충전",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 7] 픽스 팬히터 온풍기 좌우회전 신형 온풍기 특가 퀴즈",
+        "answer": "60, 80, PTC, 예열, 저전력",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 6] 중소벤처기업부 코리아 그랜드 페스티벌 퀴즈",
+        "answer": "지방소비, 비수도권, 삼천만원, 상생소비복권, 디지털온누리",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.139+09:00"
+      },
+      {
+        "question": "[문제 4] 픽스 무선 전동 에어펌프 점프스타터 퀴즈",
+        "answer": "20, 40, 150, 고출력, 보호회로",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T21:29:24.140+09:00"
       }
     ],
     "shinhan-sol": [
