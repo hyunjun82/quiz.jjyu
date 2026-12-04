@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T00:40:29.683+09:00",
+  "updatedAt": "2026-12-05T01:00:51.100+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,34 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-05T00:30:13.073+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 오늘의 퀴즈 (3회차)",
+        "answer": "미세먼지",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T01:00:51.099+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 오늘의 퀴즈 (4회차)",
+        "answer": "계절관리제",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T01:00:51.099+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 오늘의 퀴즈 (5회차)",
+        "answer": "8",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T01:00:51.099+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 오늘의 퀴즈 (6회차)",
+        "answer": "수요일",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T01:00:51.099+09:00"
       }
     ],
     "cashwalk": [
