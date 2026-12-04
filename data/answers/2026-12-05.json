@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T07:03:08.709+09:00",
+  "updatedAt": "2026-12-05T07:38:49.580+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -121,10 +121,34 @@
         "publishedAt": "2026-12-05T01:21:19.437+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "부식질",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T07:38:49.579+09:00"
+      }
+    ],
     "hana-onq": [],
-    "hana-life": [],
-    "hana-travel": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T07:38:49.579+09:00"
+      }
+    ],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T07:38:49.579+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
@@ -134,7 +158,15 @@
         "publishedAt": "2026-12-05T00:01:37.838+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "take/order, get/you, like/start",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T07:38:49.579+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
