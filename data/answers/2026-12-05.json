@@ -1,9 +1,17 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T00:00:59.905+09:00",
+  "updatedAt": "2026-12-05T00:01:37.838+09:00",
   "answers": {
     "toss-lucky": [],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "스케쳐스 운동화 특가전은 스케쳐스 BEST 운동화 9종 ~ 신세계 상품권 O,OOO원 증정으로 진행 됩니다. 빈칸에 들어갈 숫자는 무엇일까요?",
+        "answer": "5000",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-05T00:01:37.838+09:00"
+      }
+    ],
     "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
@@ -12,7 +20,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOOO란, 다국적 기업이 어느 나라에서 사업하든 일정 수준 이상의 법인세는 내도록 국제적으로 합의한 제도예요.",
+        "answer": "글로벌최저한세",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T00:01:37.838+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -20,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
+        "answer": "일상생활 편의를 위한 라식 수술",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-05T00:01:37.838+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -28,11 +52,27 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T00:01:37.838+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "청년 대상 정책금융상품은 소득이나 나이 등 일정 요건을 충족해야 가입할 수 있는 경우가 많아요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-05T00:01:37.838+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
