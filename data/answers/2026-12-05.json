@@ -1,8 +1,23 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T00:14:06.904+09:00",
+  "updatedAt": "2026-12-05T00:30:13.073+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "갤럭시탭 S12",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T00:30:13.073+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "여행상품권",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T00:30:13.073+09:00"
+      }
+    ],
     "cashwalk": [
       {
         "question": "스케쳐스 운동화 특가전은 스케쳐스 BEST 운동화 9종 ~ 신세계 상품권 O,OOO원 증정으로 진행 됩니다. 빈칸에 들어갈 숫자는 무엇일까요?",
