@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T11:08:00.306+09:00",
+  "updatedAt": "2026-12-04T11:17:13.894+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,6 +99,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-04T08:03:32.869+09:00"
+      },
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (2회차)",
+        "answer": "공유된",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-04T11:17:13.892+09:00"
       }
     ],
     "kakaobank-ox": [
