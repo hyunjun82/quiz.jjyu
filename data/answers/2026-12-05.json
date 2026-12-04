@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T00:35:22.064+09:00",
+  "updatedAt": "2026-12-05T00:40:29.683+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -101,10 +101,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "스마일라식은 각막 두께와 상관없이 받을 수 있다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-05T00:01:37.838+09:00"
       }
     ],
