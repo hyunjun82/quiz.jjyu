@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T10:20:48.006+09:00",
+  "updatedAt": "2026-12-04T10:21:28.121+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -268,7 +268,7 @@
     "doctornow": [
       {
         "question": "철분제는 비타민C와 함께 먹으면 흡수가 잘 된다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-04T00:02:06.686+09:00"
