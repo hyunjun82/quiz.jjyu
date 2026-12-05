@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T01:21:09.690+09:00",
+  "updatedAt": "2026-12-06T07:02:51.689+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -131,7 +131,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "지방은 항상 체중 증가를 유발한다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-06T07:02:51.689+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
