@@ -1,8 +1,23 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:01:02.171+09:00",
+  "updatedAt": "2026-12-06T00:01:41.364+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "미세먼지 농도가 높아지는 12월부터 이듬해 3월까지 OOOOO를 시행해요",
+        "answer": "계절관리제",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-06T00:01:41.363+09:00"
+      },
+      {
+        "question": "문화가 있는 날이 매주 OOO로 확대 되었어요",
+        "answer": "수요일",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-06T00:01:41.364+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [],
     "kakaobank": [],
@@ -28,7 +43,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
+        "answer": "일상생활 편의를 위한 라식 수술",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-06T00:01:41.364+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -36,11 +59,27 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T00:01:41.364+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "보이스피싱범이 금융감독원이나 검찰을 사칭해 전화하는 경우는 없어요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-06T00:01:41.364+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
