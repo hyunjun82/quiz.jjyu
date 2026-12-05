@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:17:17.902+09:00",
+  "updatedAt": "2026-12-06T00:19:15.365+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -80,7 +80,15 @@
     ],
     "kbank": [],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T00:19:15.365+09:00"
+      }
+    ],
     "hana-travel": [
       {
         "question": "하나원큐 트래블미션",
