@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:19:15.365+09:00",
+  "updatedAt": "2026-12-06T00:35:15.297+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,10 +116,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "주사피부염은 여드름으로 오인되기 쉽다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-06T00:01:41.364+09:00"
       }
     ],
