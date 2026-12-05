@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T11:10:10.006+09:00",
+  "updatedAt": "2026-12-05T11:11:53.116+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -280,7 +280,15 @@
         "publishedAt": "2026-12-05T11:10:10.006+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-05T11:11:53.115+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "어르신의 적당한 음주는 건강에 좋다?",
