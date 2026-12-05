@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T11:11:53.116+09:00",
+  "updatedAt": "2026-12-05T11:16:50.393+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,10 +99,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "‘KB Pay 선물은 PICK! 행운은 시크릿!’ 이벤트에서 추첨을 통해 받을 수 있는 시크릿 모바일 금액권은 얼마 상당일까요?",
         "answer": "3번 100만원",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-05T10:04:52.406+09:00"
       }
     ],
