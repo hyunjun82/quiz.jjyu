@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:01:41.364+09:00",
+  "updatedAt": "2026-12-06T00:03:27.911+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -26,7 +26,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보]다음 중 12/4(금)~6일(일) 진행되는더현대Hi 뷰티 3Days 혜택이 아닌 것은?",
+        "answer": "H.Point 5% 적립",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-06T00:03:27.911+09:00"
+      }
+    ],
     "bitbunny": [
       {
         "question": "OOOO이란, 나라 살림이 방만해지지 않도록 국가채무나 재정적자의 한도를 미리 정해 두고 지키게 하는 규범이에요.",
@@ -80,7 +88,15 @@
         "publishedAt": "2026-12-06T00:01:41.364+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "1, O, X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T00:03:27.911+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
