@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:15:33.339+09:00",
+  "updatedAt": "2026-12-06T00:17:17.902+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -81,7 +81,15 @@
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T00:17:17.901+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
