@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T00:05:21.798+09:00",
+  "updatedAt": "2026-12-06T00:07:04.915+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -61,6 +61,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-06T00:05:21.798+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "3 주자감을 설치하여 인재를 양성하였다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T00:07:04.915+09:00"
       }
     ],
     "kbank": [],
