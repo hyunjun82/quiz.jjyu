@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T07:02:51.689+09:00",
+  "updatedAt": "2026-12-06T07:54:08.876+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -129,7 +129,15 @@
         "publishedAt": "2026-12-06T00:01:41.364+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "two/bags, check/in, weight/limit",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-06T07:54:08.875+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
