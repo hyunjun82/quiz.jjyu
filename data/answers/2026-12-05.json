@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T11:16:50.393+09:00",
+  "updatedAt": "2026-12-05T11:18:31.688+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -39,10 +39,10 @@
         "publishedAt": "2026-12-05T01:00:51.099+09:00"
       },
       {
-        "question": "토스 행운퀴즈 오늘의 퀴즈 (6회차)",
+        "question": "문화가 있는 날이 매주 OOO로 확대 되었어요",
         "answer": "수요일",
         "note": "",
-        "source": "daviya",
+        "source": "gametoc",
         "publishedAt": "2026-12-05T01:00:51.099+09:00"
       }
     ],
