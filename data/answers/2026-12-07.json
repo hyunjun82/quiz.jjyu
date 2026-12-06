@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T06:23:20.682+09:00",
+  "updatedAt": "2026-12-07T07:04:40.752+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -123,7 +123,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "비타민 B는 에너지 생성을 지원한다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T07:04:40.751+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
