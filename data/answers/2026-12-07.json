@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T00:01:10.753+09:00",
+  "updatedAt": "2026-12-07T00:01:49.983+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -28,7 +28,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "치료 목적이나 진료 내용에 따라 보장 여부가 달라지는 실손보험. 다음 중 실손보험으로 보장 받기 어려운 경우는 무엇일까요?",
+        "answer": "일상생활 편의를 위한 라식 수술",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-07T00:01:49.983+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -40,7 +48,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "카드 명세서에 나오는 결제 예정 금액과 실제 청구 금액은 취소·환불 등으로 달라질 수 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T00:01:49.983+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
