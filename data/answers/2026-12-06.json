@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T20:54:31.190+09:00",
+  "updatedAt": "2026-12-06T20:56:15.906+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -75,10 +75,10 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "AI로 검색하면 매일 랜덤캐시 이벤트는 최대 5천원을 받을 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-06T00:15:33.339+09:00"
       }
     ],
