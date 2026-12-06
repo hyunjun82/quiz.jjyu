@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T00:01:10.753+09:00",
+  "answers": {
+    "toss-lucky": [],
+    "cashwalk": [],
+    "shinhan-sol": [],
+    "kakaobank": [],
+    "kakaobank-ox": [],
+    "ok-cashbag": [],
+    "kbpay": [],
+    "cashdoc": [],
+    "climate-action": [],
+    "hpoint": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOOO이란, 생계가 어려워 기초생활보장 급여를 신청할 때 부모나 자녀 같은 가족의 소득·재산까지 함께 따지는 기준이에요.",
+        "answer": "부양의무자기준",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T00:01:10.752+09:00"
+      }
+    ],
+    "kakaopay": [],
+    "nh-allone": [],
+    "kb-star": [],
+    "kbank": [],
+    "hana-onq": [],
+    "hana-life": [],
+    "hana-travel": [],
+    "monimo": [],
+    "monimo-eng": [],
+    "paybooc": [],
+    "mydoctor": [],
+    "skstoa": [],
+    "auction": [],
+    "myhomeplus": [],
+    "syrup": [],
+    "doctornow": [],
+    "buzzvil": [],
+    "harim-real": [],
+    "woori-festa": [],
+    "bitbunny-ox": [],
+    "adapter": [],
+    "moneywalk": [],
+    "yoit": [],
+    "yes24": [
+      {
+        "question": "이상하게 원하는 대로 인생이 풀리는 사람들이 먼저 읽고 있는 책, 유튜버 진쏠미의 첫 책은?",
+        "answer": "퍼플필",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T00:01:10.753+09:00"
+      }
+    ],
+    "fallcent": [],
+    "naverpay": []
+  }
+}
