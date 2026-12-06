@@ -1,8 +1,23 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T01:21:45.494+09:00",
+  "updatedAt": "2026-12-07T06:23:20.682+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "설화수 탄력크림",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "헤라 실키스테이",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [
       {
@@ -18,10 +33,25 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-07T01:16:35.672+09:00"
+      },
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (3회차)",
+        "answer": "아메리카노 1&1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
@@ -53,11 +83,34 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-07T01:21:45.493+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "4번 ODM (제조업자개발생산)",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      }
+    ],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
@@ -96,7 +149,15 @@
         "publishedAt": "2026-12-07T00:01:49.983+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "4, 3, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [
       {
