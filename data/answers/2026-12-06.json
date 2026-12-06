@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T20:53:20.879+09:00",
+  "updatedAt": "2026-12-06T20:54:31.190+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -164,10 +164,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "12월 모바일캘린더에서 행운의 동전 찾고 최대 10,000 랜덤캐시와 모바일캘린더 받으세요!",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-06T00:19:15.365+09:00"
       }
     ],
