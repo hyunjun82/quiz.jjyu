@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T10:03:46.070+09:00",
+  "updatedAt": "2026-12-06T11:00:24.713+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -169,6 +169,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-06T07:02:51.689+09:00"
+      },
+      {
+        "question": "임신 기간 40주는 수정된 날부터 센다",
+        "answer": "아니다(X)",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-06T11:00:24.713+09:00"
       }
     ],
     "skstoa": [],
