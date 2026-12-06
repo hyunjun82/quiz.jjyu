@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T10:02:02.467+09:00",
+  "updatedAt": "2026-12-06T10:03:46.070+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -61,6 +61,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-06T10:02:02.467+09:00"
+      },
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월6일",
+        "answer": "해충에 의한 감염",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-06T10:03:46.069+09:00"
       }
     ],
     "cashdoc": [],
