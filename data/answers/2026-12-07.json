@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T00:04:08.394+09:00",
+  "updatedAt": "2026-12-07T00:35:24.604+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -52,7 +52,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "디페린은 좁쌀 여드름(면포) 개선에 쓰인다",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T00:35:24.604+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
