@@ -1,10 +1,25 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T00:35:24.604+09:00",
+  "updatedAt": "2026-12-07T01:16:35.673+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "12월 8일 시상식에서 공개되는 골든글러브 수상자는 누구의 투표로 결정될까요?",
+        "answer": "야구 미디어 관계자",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-07T01:16:35.671+09:00"
+      },
+      {
+        "question": "커피 한 잔 할래요?♪ 둘이 마셔도 한 잔 가격! 지갑은 가볍게, 마음은 따뜻하게 채워주는 스타벅스 Tops쿠폰 혜택은?",
+        "answer": "아메리카노 1+1",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-07T01:16:35.672+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
