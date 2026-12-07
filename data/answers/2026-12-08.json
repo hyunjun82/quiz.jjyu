@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T05:06:59.184+09:00",
+  "updatedAt": "2026-12-08T07:01:21.415+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -184,6 +184,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-08T01:01:00.317+09:00"
+      },
+      {
+        "question": "매운 음식은 항상 소화불량을 유발한다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-08T07:01:21.414+09:00"
       }
     ],
     "skstoa": [],
