@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:03:53.066+09:00",
+  "updatedAt": "2026-12-07T10:05:04.941+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,20 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      },
+      {
+        "question": "시즌 한정 굿즈로 랜덤 OOO을 선착순 증정해요",
+        "answer": "바이닐",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-07T10:05:04.940+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 — 오늘의 다른 문제 (4회차)",
+        "answer": "바리스타",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-07T10:05:04.940+09:00"
       }
     ],
     "cashwalk": [
