@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:35:15.282+09:00",
+  "updatedAt": "2026-12-08T00:40:23.645+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -56,7 +56,15 @@
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "일상생활에서 전기장판 사용 시 필요한 시간만큼 타이머 설정을 하면 사용 시간을 줄여 온실가스 배출을 줄일 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-08T00:40:23.645+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보][더현대Hi] 12월 7일부터 13일까지 진행하는 알텐바흐 공동구매 이벤트는 누구와 함께할까요?",
@@ -75,7 +83,15 @@
         "publishedAt": "2026-12-08T00:01:38.932+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "물 중하나고르고 ㅇㅇㅇㅇ하면 추가 감 얻어서 포인트 더 받아요.",
+        "answer": "친구초대",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-08T00:40:23.645+09:00"
+      }
+    ],
     "nh-allone": [],
     "kb-star": [
       {
@@ -102,6 +118,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-08T00:14:25.130+09:00"
+      },
+      {
+        "question": "하나원큐 놀이터에서 12월 출석체크 도장을 꾸욱 찍으면 따~끈한 씨앗호덕의 행운이 찾아온다",
+        "answer": "O 그렇다",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-08T00:40:23.645+09:00"
       }
     ],
     "hana-travel": [],
