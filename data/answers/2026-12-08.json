@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T01:01:00.318+09:00",
+  "updatedAt": "2026-12-08T01:06:09.470+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -133,14 +133,22 @@
     ],
     "kbank": [
       {
-        "question": "케이뱅크 AI 퀴즈 챌린지 오늘의 퀴즈 (1회차)",
+        "question": "겨울 산행 때 등산화 바닥에 덧대어 미끄러짐을 막는 장비는?",
         "answer": "아이젠",
         "note": "",
-        "source": "quizbells",
+        "source": "apptech",
         "publishedAt": "2026-12-08T00:50:42.987+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "지난 12월 6일(일), 승리한 대전하나시티즌의 하나은행 K리그1 2026 시즌 최종 순위는 몇 위일까요?",
+        "answer": "② 2위",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-08T01:06:09.468+09:00"
+      }
+    ],
     "hana-life": [
       {
         "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
@@ -178,10 +186,10 @@
     "paybooc": [],
     "mydoctor": [
       {
-        "question": "나만의닥터 퀴즈 — 나만의닥터 (1회차)",
+        "question": "비대면 진료는 건강보험이 적용되지 않아 진료비를 전액 본인이 부담한다.",
         "answer": "X (아니다)",
         "note": "",
-        "source": "quizbells",
+        "source": "apptech",
         "publishedAt": "2026-12-08T01:01:00.317+09:00"
       }
     ],
