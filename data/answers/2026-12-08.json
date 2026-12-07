@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:01:38.932+09:00",
+  "updatedAt": "2026-12-08T00:03:23.185+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -26,7 +26,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보][더현대Hi] 12월 7일부터 13일까지 진행하는 알텐바흐 공동구매 이벤트는 누구와 함께할까요?",
+        "answer": "1분살림",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-08T00:03:23.185+09:00"
+      }
+    ],
     "bitbunny": [
       {
         "question": "OOOOO란, 지방자치단체 예산 가운데 지방세처럼 스스로 거둔 수입으로 충당하는 비중을 나타내는 지표예요.",
@@ -59,7 +67,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T00:03:23.185+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
