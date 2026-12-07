@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:00:59.955+09:00",
+  "updatedAt": "2026-12-07T10:03:53.066+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -76,7 +76,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월7일",
+        "answer": "다이소",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-07T10:03:53.065+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
