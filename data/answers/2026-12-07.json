@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T15:02:06.709+09:00",
+  "updatedAt": "2026-12-07T15:30:21.452+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -137,6 +137,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-07T00:03:34.587+09:00"
+      },
+      {
+        "question": "H포인트 퀴즈 오늘의 퀴즈",
+        "answer": "550ml",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T15:30:21.448+09:00"
       }
     ],
     "bitbunny": [
