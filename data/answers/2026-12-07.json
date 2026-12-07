@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T18:01:07.124+09:00",
+  "updatedAt": "2026-12-07T18:25:44.091+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -372,7 +372,15 @@
         "publishedAt": "2026-12-07T00:01:10.753+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 이클립스",
+        "answer": "상쾌함",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T18:25:44.088+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
