@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T10:53:00.202+09:00",
+  "updatedAt": "2026-12-07T11:00:24.515+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -207,6 +207,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-07T07:04:40.751+09:00"
+      },
+      {
+        "question": "HDL 콜레스테롤이 낮아도 LDL이 정상이면 심혈관질환 위험은 올라가지 않는다",
+        "answer": "아니다(X)",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T11:00:24.514+09:00"
       }
     ],
     "skstoa": [],
