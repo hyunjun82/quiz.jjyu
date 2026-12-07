@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:55:52.301+09:00",
+  "updatedAt": "2026-12-08T01:01:00.318+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -124,7 +124,7 @@
         "publishedAt": "2026-12-08T00:07:18.596+09:00"
       },
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "question": "밑줄 친 '왕'에 대한 설명으로 옳은 것은?",
         "answer": "3. 노비안검법을 시행하여 재정을 확충하였다",
         "note": "",
         "source": "tipistip",
@@ -176,7 +176,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "나만의닥터 퀴즈 — 나만의닥터 (1회차)",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-08T01:01:00.317+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
