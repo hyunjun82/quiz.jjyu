@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T14:41:02.709+09:00",
+  "updatedAt": "2026-12-07T14:46:17.870+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -79,9 +79,9 @@
       },
       {
         "question": "슈퍼SOL 은행AI에서 보험관련 궁금증을 물어보면 바로 연결되어 상담을 이어갈 수 있는 신한라이프 AI서비스는?",
-        "answer": "보험A",
+        "answer": "② 보험AI",
         "note": "",
-        "source": "daviya",
+        "source": "apptech",
         "publishedAt": "2026-12-07T11:15:54.860+09:00"
       }
     ],
@@ -258,6 +258,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-07T07:04:40.751+09:00"
+      },
+      {
+        "question": "HLD 콜레스테롤이 낮아도 LDL이 정상이면 심혈관질환 위험은 올라가지 않는다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-07T14:46:17.865+09:00"
       }
     ],
     "skstoa": [],
