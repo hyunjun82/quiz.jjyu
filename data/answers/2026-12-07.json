@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:15:54.861+09:00",
+  "updatedAt": "2026-12-07T11:17:10.614+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -172,10 +172,10 @@
     "hana-onq": [],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐에서 정부24 전자증명서를 발급 받으려면 정부24 회원가입이 반드시 필요하다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-07T06:23:20.681+09:00"
       }
     ],
