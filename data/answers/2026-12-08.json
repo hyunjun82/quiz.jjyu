@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:50:42.988+09:00",
+  "updatedAt": "2026-12-08T00:55:52.301+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -36,11 +36,18 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "신한 SOL페이 고향사랑기부제 10만원 기부 시 총 14만원 상당의 혜택 제공! 다음 중 지역 답례품으로 받을 수 없는 상품은?",
         "answer": "노트북",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-08T00:07:18.596+09:00"
+      },
+      {
+        "question": "KBO 골든글러브 시상식에서 외야수 부 문은 총 몇 명의 수상자를 선정할까요?",
+        "answer": "③ 3명",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-08T00:55:52.300+09:00"
       }
     ],
     "kakaobank": [],
@@ -51,6 +58,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-08T00:14:25.130+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI로 오늘의 급등주를 확인할 수 있다.",
+        "answer": "O 그렇다",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-08T00:55:52.300+09:00"
       }
     ],
     "ok-cashbag": [],
