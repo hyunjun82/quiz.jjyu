@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:18:21.321+09:00",
+  "updatedAt": "2026-12-07T11:18:54.093+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -89,10 +89,10 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "요즘 사람들이 AI로 어떤 질문을 하는지 볼 수 있는 페이지가 있다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-07T06:23:20.681+09:00"
       }
     ],
