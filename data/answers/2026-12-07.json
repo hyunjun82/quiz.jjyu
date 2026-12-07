@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:18:54.093+09:00",
+  "updatedAt": "2026-12-07T11:20:39.468+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -167,6 +167,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-07T06:23:20.681+09:00"
+      },
+      {
+        "question": "제조사가 제품의 설계와 개발까지 맡아 주문자 브랜드로 납품하는 방식은?",
+        "answer": "4. ODM",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-07T11:20:39.466+09:00"
       }
     ],
     "hana-onq": [
