@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T12:03:46.404+09:00",
+  "updatedAt": "2026-12-07T12:07:36.093+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -92,6 +92,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-07T08:03:02.397+09:00"
+      },
+      {
+        "question": "AI 이모지 퀴즈 (점심 12시) (2회차)",
+        "answer": "품절",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-07T12:07:36.089+09:00"
       }
     ],
     "kakaobank-ox": [
