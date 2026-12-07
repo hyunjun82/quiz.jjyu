@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T01:06:09.470+09:00",
+  "updatedAt": "2026-12-08T01:06:35.423+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,13 +53,6 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
-        "answer": "O",
-        "note": "",
-        "source": "tipistip",
-        "publishedAt": "2026-12-08T00:14:25.130+09:00"
-      },
-      {
         "question": "카카오뱅크 AI로 오늘의 급등주를 확인할 수 있다.",
         "answer": "O 그렇다",
         "note": "",
@@ -103,7 +96,7 @@
         "answer": "친구초대",
         "note": "",
         "source": "apptech",
-        "publishedAt": "2026-12-08T00:45:59.628+09:00"
+        "publishedAt": "2026-12-08T01:06:35.423+09:00"
       }
     ],
     "nh-allone": [
