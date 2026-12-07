@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:01:36.507+09:00",
+  "updatedAt": "2026-12-07T11:03:19.565+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -265,7 +265,15 @@
         "publishedAt": "2026-12-07T11:01:36.506+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-07T11:03:19.564+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "주야간보호시설은 월요일부터 금요일까지만 운영한다?",
