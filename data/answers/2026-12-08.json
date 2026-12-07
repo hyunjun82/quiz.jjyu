@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:03:23.185+09:00",
+  "updatedAt": "2026-12-08T00:04:30.817+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -90,7 +90,15 @@
     ],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "심근경색은 노화로 인해 발병할 확률이 높다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-08T00:04:30.816+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 저자는?",
