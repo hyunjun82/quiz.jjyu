@@ -1,9 +1,24 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:01:01.181+09:00",
+  "updatedAt": "2026-12-08T00:01:38.932+09:00",
   "answers": {
     "toss-lucky": [],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "마블워크에는 다양한 경품에 응모할 수 있는 특별한 재화, OOOO이 있어요. OOOO의 이름은 무엇일까요? (초성 힌트: ㄱㄷㅌㅋ)",
+        "answer": "골든티켓",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-08T00:01:38.932+09:00"
+      },
+      {
+        "question": "[건강 알리미]는 「KB골든라이프ON」의 OOOO 메뉴에서 만나볼 수 있습니다. OOOO에 들어갈 메뉴명은 무엇일까요? (※ 힌트: ㄱㄱㄱㄹ)",
+        "answer": "건강관리",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-08T00:01:38.932+09:00"
+      }
+    ],
     "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
@@ -12,7 +27,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOO란, 지방자치단체 예산 가운데 지방세처럼 스스로 거둔 수입으로 충당하는 비중을 나타내는 지표예요.",
+        "answer": "재정자립도",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-08T00:01:38.932+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -40,7 +63,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "통장 비밀번호로 생년월일처럼 추측하기 쉬운 숫자를 쓰는 것이 보안에 더 유리해요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-08T00:01:38.932+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
