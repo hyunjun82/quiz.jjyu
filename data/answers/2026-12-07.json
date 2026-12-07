@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T11:20:39.468+09:00",
+  "updatedAt": "2026-12-07T11:23:31.174+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,10 +99,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월7일",
+        "question": "다음 중 「바로할인」 혜택 브랜드가 아닌 곳은 어디일까요?",
         "answer": "다이소",
         "note": "",
-        "source": "blog",
+        "source": "daviya",
         "publishedAt": "2026-12-07T10:03:53.065+09:00"
       }
     ],
