@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T00:07:18.596+09:00",
+  "updatedAt": "2026-12-08T00:09:04.476+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -61,6 +61,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-08T00:07:18.596+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "3. 노비안검법을 시행하여 재정을 확충하였다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T00:09:04.475+09:00"
       }
     ],
     "kbank": [],
