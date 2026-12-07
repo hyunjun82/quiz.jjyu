@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T07:01:45.870+09:00",
+  "updatedAt": "2026-12-08T07:06:32.475+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -175,7 +175,15 @@
         "publishedAt": "2026-12-08T00:35:15.281+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "White/lies, white/lies, White/lies",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T07:06:32.474+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
