@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T01:27:16.775+09:00",
+  "updatedAt": "2026-12-09T01:32:25.416+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -135,10 +135,10 @@
     "paybooc": [],
     "mydoctor": [
       {
-        "question": "나만의닥터 퀴즈 — 나만의닥터 (1회차)",
+        "question": "눈앞에 날파리 같은 점이 갑자기 늘어나면 그날 안과 진료를 받는 것이 좋다",
         "answer": "O (그렇다)",
         "note": "",
-        "source": "quizbells",
+        "source": "apptech",
         "publishedAt": "2026-12-09T01:11:49.203+09:00"
       }
     ],
