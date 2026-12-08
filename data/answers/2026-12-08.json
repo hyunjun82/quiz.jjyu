@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T11:01:19.452+09:00",
+  "updatedAt": "2026-12-08T11:19:28.144+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -113,10 +113,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "고향사랑기부제로 10만원을 기부하면 초대 3만원 상당의 답례품까지! 세액공제 혜택은 얼마일까?\" 관련",
         "answer": "3번 10만원",
         "note": "",
-        "source": "tipistip",
+        "source": "bizwnews",
         "publishedAt": "2026-12-08T10:03:15.184+09:00"
       }
     ],
