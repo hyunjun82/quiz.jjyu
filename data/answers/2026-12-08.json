@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T20:01:59.036+09:00",
+  "updatedAt": "2026-12-08T20:20:40.914+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -134,6 +134,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-08T12:02:04.897+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "연체",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T20:20:40.912+09:00"
       }
     ],
     "kakaobank-ox": [
