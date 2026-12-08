@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T10:49:26.541+09:00",
+  "updatedAt": "2026-12-08T11:01:19.452+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -307,6 +307,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-08T00:07:18.595+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "3, X, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T11:01:19.450+09:00"
       }
     ],
     "moneywalk": [],
