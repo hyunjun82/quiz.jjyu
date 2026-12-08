@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T07:02:07.695+09:00",
+  "updatedAt": "2026-12-09T07:07:31.055+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -183,7 +183,15 @@
         "publishedAt": "2026-12-09T07:02:07.694+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-09T07:07:31.054+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "장기요양 등급신청은 무료이다?",
