@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T00:01:06.638+09:00",
+  "updatedAt": "2026-12-09T00:03:34.376+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,8 +19,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보]서울 3대 떡볶이 맛집으로 손꼽히며즉석 떡볶이와 무침군만두로 오랜 시간사랑받아온 추억의 분식 맛집이 있습니다.이번에는 신메뉴인 즉석 라쫄볶이와무침만두 떡강정을 현대홈쇼핑에서단독 론칭하는데요.그렇다면 추억의 맛에 새로운 매력을더한 이 브랜드의 이름은 무엇일까요?",
+        "answer": "애플하우스",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T00:03:34.376+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOO란, 국가가 세금으로 생활이 어려운 사람에게 최저생활을 보장해 주는 사회보장 제도예요.",
+        "answer": "공공부조",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T00:01:20.119+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -48,7 +64,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "신용카드는 사용한 만큼 나중에 갚는 방식이고, 체크카드는 가진 돈 안에서 바로 결제되는 방식이에요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T00:01:53.559+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
