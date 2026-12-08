@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T01:22:08.099+09:00",
+  "updatedAt": "2026-12-09T01:27:16.775+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -43,10 +43,10 @@
     "cashdoc": [],
     "climate-action": [
       {
-        "question": "기후행동 기회소득 12월 9일 오늘의 퀴즈 문제",
+        "question": "기후위험을 예방하고 줄이기 위한 경기도민의 참여와 실천 활동은 기후변화 영향 피해를 줄이는 데 도움이 되지 않는다.",
         "answer": "X (아니다)",
         "note": "",
-        "source": "quizbells",
+        "source": "apptech",
         "publishedAt": "2026-12-09T01:22:08.099+09:00"
       }
     ],
@@ -69,7 +69,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원룰렛 1등 당첨 포인트는 NH포인트 50,000p 이다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T01:27:16.775+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "다음 사건 이후에 있었던 사실로 옳은 것은?",
@@ -104,7 +112,15 @@
         "publishedAt": "2026-12-09T01:22:08.099+09:00"
       }
     ],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "놀이터에서는 참여하면 100% 받을 수 있는 연말 선물 뽑기 이벤트가 진행중이다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T01:27:16.775+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
