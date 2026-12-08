@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T12:02:04.898+09:00",
+  "updatedAt": "2026-12-08T12:03:49.137+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -323,7 +323,15 @@
         "publishedAt": "2026-12-08T11:01:19.450+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-08T12:03:49.136+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "심근경색은 노화로 인해 발병할 확률이 높다?",
