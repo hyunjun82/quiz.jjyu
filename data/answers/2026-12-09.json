@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T00:03:34.376+09:00",
+  "updatedAt": "2026-12-09T00:04:11.243+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -75,7 +75,15 @@
     ],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "장기요양 등급신청은 무료이다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T00:04:11.243+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 저자는?",
