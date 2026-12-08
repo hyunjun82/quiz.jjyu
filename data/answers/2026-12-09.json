@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T03:50:50.686+09:00",
+  "updatedAt": "2026-12-09T07:02:07.695+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -140,6 +140,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-09T01:11:49.203+09:00"
+      },
+      {
+        "question": "충분한 잠은 기억력 향상에 도움을 줄 수 있다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T07:02:07.693+09:00"
       }
     ],
     "skstoa": [],
@@ -167,7 +174,15 @@
         "publishedAt": "2026-12-09T00:01:53.559+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "2, 4, 1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-09T07:02:07.694+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [
       {
