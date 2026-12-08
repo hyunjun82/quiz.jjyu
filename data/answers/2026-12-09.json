@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T07:12:54.474+09:00",
+  "updatedAt": "2026-12-09T07:18:00.986+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -34,6 +34,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-09T01:16:59.772+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 출석 퀴즈 (3회차)",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T07:18:00.984+09:00"
       }
     ],
     "kakaobank": [],
