@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T01:11:49.203+09:00",
+  "updatedAt": "2026-12-09T01:16:59.772+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,7 +12,22 @@
         "publishedAt": "2026-12-09T00:00:42.071+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "KBO 리그에서 신인상과 골든글러브를 같은 해에 수상한 적이 있는 선수는?",
+        "answer": "류현진",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-09T01:16:59.772+09:00"
+      },
+      {
+        "question": "12월 아모레 세일 페스타에서 Tops 쿠폰 등록 시 랜덤으로 받을 수 있는 사은품은?",
+        "answer": "겔 마스크",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-09T01:16:59.772+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
@@ -39,7 +54,15 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "다음 사건 이후에 있었던 사실로 옳은 것은?",
+        "answer": "② 묘청이 서경에서 난을 일으켰다",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T01:16:59.772+09:00"
+      }
+    ],
     "kbank": [
       {
         "question": "12.9(수) 오후 12:30에 시작되는 AI 퀴즈 챌린지의 라이브 퀴즈",
