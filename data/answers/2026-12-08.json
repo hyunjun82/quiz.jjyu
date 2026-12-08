@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T15:01:33.769+09:00",
+  "updatedAt": "2026-12-08T15:24:00.080+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-08T00:21:13.858+09:00"
+      },
+      {
+        "question": "그래프크림이라 불리는 셀블룸 OOOO 라인이 새롭게 출시했어요",
+        "answer": "리커버리",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-08T15:24:00.076+09:00"
       }
     ],
     "cashwalk": [
