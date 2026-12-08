@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T10:04:59.640+09:00",
+  "updatedAt": "2026-12-08T10:12:53.921+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -60,6 +60,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-08T10:04:59.639+09:00"
+      },
+      {
+        "question": "앱스토리몰 럭키백 (7회차)",
+        "answer": "자동세척, 액티브, 40, 9, 50",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-08T10:12:53.918+09:00"
       }
     ],
     "shinhan-sol": [
