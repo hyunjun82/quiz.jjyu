@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T01:16:59.772+09:00",
+  "updatedAt": "2026-12-09T01:22:08.099+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -29,11 +29,27 @@
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "AI이체 이벤트에 참여하려면 10만원 이상 이체 해야한다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T01:22:08.099+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "기후행동 기회소득 12월 9일 오늘의 퀴즈 문제",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-09T01:22:08.099+09:00"
+      }
+    ],
     "hpoint": [
       {
         "question": "[홍보]서울 3대 떡볶이 맛집으로 손꼽히며즉석 떡볶이와 무침군만두로 오랜 시간사랑받아온 추억의 분식 맛집이 있습니다.이번에는 신메뉴인 즉석 라쫄볶이와무침만두 떡강정을 현대홈쇼핑에서단독 론칭하는데요.그렇다면 추억의 맛에 새로운 매력을더한 이 브랜드의 이름은 무엇일까요?",
@@ -61,6 +77,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-09T01:16:59.772+09:00"
+      },
+      {
+        "question": "연말정산에서 신용카드와 체크카드 사용액은 연간 총 급여액의 OO%를 초과한 금액부터 소득공제를 받을 수 있다",
+        "answer": "25",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-09T01:22:08.098+09:00"
       }
     ],
     "kbank": [
@@ -72,7 +95,15 @@
         "publishedAt": "2026-12-09T01:11:49.203+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "오늘 목동종합운동장에서 열리는 하나은행 K리그 승강플레이오프 2026 1차전은 어느 팀 간의 맞대결일까요?",
+        "answer": "② 서울E vs 광주",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-09T01:22:08.099+09:00"
+      }
+    ],
     "hana-life": [],
     "hana-travel": [],
     "monimo": [
