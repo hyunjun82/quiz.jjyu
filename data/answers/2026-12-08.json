@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T10:15:15.251+09:00",
+  "updatedAt": "2026-12-08T10:48:59.348+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -289,7 +289,7 @@
     "doctornow": [
       {
         "question": "에페는 BMI 27 미만이면 처방 대상이 아니다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-08T00:03:23.185+09:00"
