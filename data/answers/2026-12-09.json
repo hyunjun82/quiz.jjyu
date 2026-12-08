@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T00:04:11.243+09:00",
+  "updatedAt": "2026-12-09T00:31:01.290+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -60,7 +60,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "감기·몸살도 비대면진료로 진료받을 수 있다",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-09T00:31:01.290+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
