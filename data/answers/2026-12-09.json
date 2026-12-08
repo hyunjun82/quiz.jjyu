@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T07:18:00.986+09:00",
+  "updatedAt": "2026-12-09T08:03:22.059+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -43,7 +43,15 @@
         "publishedAt": "2026-12-09T07:18:00.984+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "리바운드",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-09T08:03:22.058+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "AI이체 이벤트에 참여하려면 10만원 이상 이체 해야한다.",
