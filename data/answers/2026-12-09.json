@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:03:19.171+09:00",
+  "updatedAt": "2026-12-09T10:04:58.867+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,7 +99,15 @@
         "publishedAt": "2026-12-09T00:01:20.119+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "매머드",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-09T10:04:58.867+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "올원룰렛 1등 당첨 포인트는 NH포인트 50,000p 이다.",
