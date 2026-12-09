@@ -1,16 +1,8 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T00:00:28.460+09:00",
+  "updatedAt": "2026-12-10T00:00:53.349+09:00",
   "answers": {
-    "toss-lucky": [
-      {
-        "question": "문화가 있는 날이 매주 OOO로 확대 되었어요",
-        "answer": "수요일",
-        "note": "",
-        "source": "gametoc",
-        "publishedAt": "2026-12-10T00:00:28.460+09:00"
-      }
-    ],
+    "toss-lucky": [],
     "cashwalk": [],
     "shinhan-sol": [],
     "kakaobank": [],
