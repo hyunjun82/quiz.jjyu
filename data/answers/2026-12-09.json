@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:01:40.113+09:00",
+  "updatedAt": "2026-12-09T10:03:19.171+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -64,10 +64,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB Pay에서 부동산 시세를 조회할 수 있는 KB부동산 서비스…(후략)",
         "answer": "2번 시세 간편조회",
         "note": "",
-        "source": "tipistip",
+        "source": "bizwnews",
         "publishedAt": "2026-12-09T10:01:40.112+09:00"
       }
     ],
