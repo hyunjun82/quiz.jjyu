@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T12:01:05.597+09:00",
+  "updatedAt": "2026-12-09T12:02:46.472+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -64,6 +64,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-09T08:03:22.058+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "대량생산",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-09T12:02:46.472+09:00"
       }
     ],
     "kakaobank-ox": [
