@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:04:58.867+09:00",
+  "updatedAt": "2026-12-09T10:10:24.345+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -101,10 +101,10 @@
     ],
     "kakaopay": [
       {
-        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "question": "1분만에 컴포즈커피 □□□커피 등 커피 브랜드 쿠폰 100% 지급받아요!",
         "answer": "매머드",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-09T10:04:58.867+09:00"
       }
     ],
