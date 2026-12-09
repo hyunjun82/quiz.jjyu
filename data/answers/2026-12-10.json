@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T01:21:52.485+09:00",
+  "updatedAt": "2026-12-10T07:02:38.309+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -68,7 +68,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "밤이가장긴날",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T07:02:38.308+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
@@ -85,7 +93,15 @@
         "publishedAt": "2026-12-10T00:17:46.201+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "1번 개천",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T07:02:38.308+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [
       {
@@ -106,9 +122,25 @@
         "publishedAt": "2026-12-10T00:01:06.169+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "take/care, guard/health, take/care",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T07:02:38.308+09:00"
+      }
+    ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "계란을 생으로 먹는 것이 더 영양가가 높다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-10T07:02:38.308+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
