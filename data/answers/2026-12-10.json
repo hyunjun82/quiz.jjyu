@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T00:30:49.257+09:00",
+  "updatedAt": "2026-12-10T00:35:59.722+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -108,10 +108,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "리쥬더마 아토크림MD엔 연어 유래 성분이 있다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-10T00:03:56.082+09:00"
       }
     ],
