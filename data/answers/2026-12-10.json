@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T00:03:18.491+09:00",
+  "updatedAt": "2026-12-10T00:03:56.082+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -52,7 +52,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T00:03:56.082+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
@@ -65,7 +73,15 @@
         "publishedAt": "2026-12-10T00:01:39.707+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "2, 1, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T00:03:56.082+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
