@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T00:00:53.349+09:00",
+  "updatedAt": "2026-12-10T00:03:18.491+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -11,8 +11,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보]H.Point에서는 12월 한 달 동안 ‘산타의 선물리스트’로 하이라이트혜택을 제공하고 있습니다. 오늘은 OOO의 무료배송 쿠폰, 15% 할인쿠폰, 단독 Live 할인 쿠폰을 증정하는데,OOO에 해당하는 온라인 몰 이름은 무엇일까요?",
+        "answer": "더현대 Hi",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-10T00:03:18.491+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOOOOO란, 내가 사는 곳이 아닌 지방자치단체에 기부하면 세액공제와 답례품을 받을 수 있는 제도예요.",
+        "answer": "고향사랑기부제",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-10T00:01:06.169+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -20,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "우리 집 화재가 번져 옆집 가구와 가전제품까지 피해를 입혔을 때, 주택화재보험으로 보상 받을 수 있을까요?",
+        "answer": "O 예",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-10T00:01:06.169+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -32,11 +56,27 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "적금 이자에도 세금이 붙을 수 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-10T00:01:39.707+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "이 책의 저자는?",
+        "answer": "이문건",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-10T00:01:06.169+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
