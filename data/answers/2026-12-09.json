@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:10:24.345+09:00",
+  "updatedAt": "2026-12-09T11:02:06.084+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-09T07:12:54.473+09:00"
+      },
+      {
+        "question": "문화가 있는 날이 매주 OOO로 확대 되었어요",
+        "answer": "수요일",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-09T11:02:06.083+09:00"
       }
     ],
     "cashwalk": [
@@ -244,6 +251,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-09T07:02:07.694+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "O, O, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-09T11:02:06.084+09:00"
       }
     ],
     "moneywalk": [
