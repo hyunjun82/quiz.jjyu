@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T15:31:11.711+09:00",
+  "updatedAt": "2026-12-10T18:36:53.435+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -351,7 +351,15 @@
         "publishedAt": "2026-12-10T00:01:06.169+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 롤데웰푸드",
+        "answer": "지구",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T18:36:53.434+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
