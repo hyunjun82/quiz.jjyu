@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T00:03:15.387+09:00",
+  "updatedAt": "2026-12-11T00:04:20.381+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -59,7 +59,15 @@
     "bitbunny-ox": [],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "주야간보호시설 차량을 이용하면 추가로 비용이 발생된다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-11T00:04:20.381+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책으로 키울 수 있는 능력은?",
