@@ -1,8 +1,23 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T01:21:32.949+09:00",
+  "updatedAt": "2026-12-11T06:12:08.053+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "탁 트인 해안도로",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:12:08.052+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "반짝이는 도심야경",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:12:08.052+09:00"
+      }
+    ],
     "cashwalk": [
       {
         "question": "시린 치아를 위한 맞춤 케어, 뷰카 시린이케어 치약은 ○○○○○향입니다. 빈칸에 들어갈 단어는 무엇일까요? 힌트 : ㅋㄹㅅㅁㅌ",
@@ -19,6 +34,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-11T01:16:23.347+09:00"
+      },
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (2회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:12:08.052+09:00"
       }
     ],
     "kakaobank": [],
@@ -62,6 +84,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-11T01:21:32.949+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "2. (가)-(다)-(나)",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:12:08.052+09:00"
       }
     ],
     "kbank": [
@@ -93,7 +122,15 @@
         "publishedAt": "2026-12-11T00:00:59.344+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "look/after, look/after, look/after",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:12:08.052+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [],
     "skstoa": [],
