@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T06:17:16.365+09:00",
+  "updatedAt": "2026-12-11T07:02:55.148+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -140,7 +140,15 @@
       }
     ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "물을 많이 마시는 것은 피부를 촉촉하게 유지한다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-11T07:02:55.148+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
