@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T00:35:42.722+09:00",
+  "updatedAt": "2026-12-11T01:16:23.347+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,7 +12,15 @@
         "publishedAt": "2026-12-11T00:00:21.928+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "1981년 12월 11일 창립 총회를 열고 출범한 KBO의 현재 정식 명칭은?",
+        "answer": "한국야구위원회",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-11T01:16:23.347+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
