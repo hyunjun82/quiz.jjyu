@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T12:01:28.785+09:00",
+  "updatedAt": "2026-12-10T12:03:09.879+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -49,6 +49,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-10T08:02:52.795+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "여윳돈",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T12:03:09.878+09:00"
       }
     ],
     "kakaobank-ox": [
