@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T12:03:09.879+09:00",
+  "updatedAt": "2026-12-10T12:09:45.582+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -51,10 +51,10 @@
         "publishedAt": "2026-12-10T08:02:52.795+09:00"
       },
       {
-        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "question": "12:00 금융관련 이모지 보고 퀴즈풀기",
         "answer": "여윳돈",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-10T12:03:09.878+09:00"
       }
     ],
