@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T09:24:40.555+09:00",
+  "updatedAt": "2026-12-10T09:30:41.246+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -35,7 +35,7 @@
         "publishedAt": "2026-12-10T01:16:40.060+09:00"
       },
       {
-        "question": "신한 슈퍼SOL 출석 퀴즈 (3회차)",
+        "question": "내가 가입한 보험을 분석해 어떤 질병에 얼마나 보장되는 지 한 눈에 보여주는 신한라이프의 서비스 이름은?",
         "answer": "1. 보장에너지",
         "note": "",
         "source": "apptech",
@@ -101,10 +101,10 @@
     "kakaopay": [],
     "nh-allone": [
       {
-        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "question": "우리나라에서 동지는 일반적으로 어떤 날을 의미할까요?",
         "answer": "밤이가장긴날",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-10T07:02:38.308+09:00"
       }
     ],
@@ -144,10 +144,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐 놀이터에서는 내 돈을 쓰지 않고도 다양한 미션을 참여해 돈통을 채울 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-10T00:19:28.875+09:00"
       }
     ],
