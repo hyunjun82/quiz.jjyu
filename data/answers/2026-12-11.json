@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T06:12:08.053+09:00",
+  "updatedAt": "2026-12-11T06:17:16.365+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -66,7 +66,15 @@
         "publishedAt": "2026-12-11T00:03:15.387+09:00"
       }
     ],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "비트버니 오늘의 퀴즈",
+        "answer": "이전가격",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:17:16.364+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [
       {
@@ -149,7 +157,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "비트버니 OX 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T06:17:16.364+09:00"
+      }
+    ],
     "adapter": [
       {
         "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
