@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T10:30:37.599+09:00",
+  "updatedAt": "2026-12-10T11:02:39.092+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -258,9 +258,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-10T00:03:56.082+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "4, O, O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T11:02:39.092+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-10T11:02:39.092+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "보호자와 함께 거주하는 어르신은 장기요양서비스를 받을 수 없다?",
