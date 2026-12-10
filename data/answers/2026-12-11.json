@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T00:17:12.611+09:00",
+  "updatedAt": "2026-12-11T00:18:56.378+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -48,7 +48,15 @@
       }
     ],
     "kb-star": [],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "3",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T00:18:56.378+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
