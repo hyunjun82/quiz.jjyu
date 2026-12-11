@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T11:33:13.522+09:00",
+  "updatedAt": "2026-12-11T12:02:13.908+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,6 +71,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-11T08:02:58.979+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "배달비",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T12:02:13.907+09:00"
       }
     ],
     "kakaobank-ox": [
