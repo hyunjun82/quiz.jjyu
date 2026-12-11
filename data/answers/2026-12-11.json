@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T12:35:32.282+09:00",
+  "updatedAt": "2026-12-11T12:45:29.923+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -261,7 +261,7 @@
     "doctornow": [
       {
         "question": "한 번 쓴 마운자로 펜은 나눠 맞을 수 있다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-11T00:15:21.486+09:00"
