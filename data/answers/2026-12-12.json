@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T00:01:34.045+09:00",
+  "updatedAt": "2026-12-12T00:03:14.161+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -19,7 +19,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[광고]1급 A 국산 원유와 상큼한딸기 특유의 풍미가 담긴베스킨라빈스 베리베리 스트로베리우유를선착순 약 62% 할인된 특가로 만나보세요.✨아래 힌트 보기를 클릭하고정답을 맞춰보세요!베스킨라빈스 베리베리 스트로베리우유선착순 특가 가격은?",
+        "answer": "8900",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-12T00:03:14.161+09:00"
+      }
+    ],
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
@@ -65,7 +73,15 @@
     "harim-real": [],
     "woori-festa": [],
     "bitbunny-ox": [],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "4, 1, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-12T00:03:14.161+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
