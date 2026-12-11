@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T09:49:38.601+09:00",
+  "updatedAt": "2026-12-11T10:03:28.983+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월11일",
+        "answer": "KB 모두의카드 체크카드",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-11T10:03:28.982+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
