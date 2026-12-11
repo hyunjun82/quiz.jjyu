@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T01:21:09.385+09:00",
+  "updatedAt": "2026-12-12T07:03:21.554+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,7 +116,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "술은 스트레스를 항상 줄인다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-12T07:03:21.553+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
