@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T18:05:02.761+09:00",
+  "updatedAt": "2026-12-11T18:28:26.475+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -343,7 +343,15 @@
         "publishedAt": "2026-12-11T00:00:59.344+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 농협 EPC",
+        "answer": "유해균",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-11T18:28:26.473+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
