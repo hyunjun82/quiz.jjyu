@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T10:53:36.910+09:00",
+  "updatedAt": "2026-12-11T11:00:41.812+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -216,6 +216,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-11T07:56:12.721+09:00"
+      },
+      {
+        "question": "잠복결핵검사에서 양성이 나왔다면 이미 결핵이 발병한 상태다",
+        "answer": "아니다(X)",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-11T11:00:41.811+09:00"
       }
     ],
     "skstoa": [],
