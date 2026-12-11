@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T08:02:42.149+09:00",
+  "updatedAt": "2026-12-12T08:05:14.856+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -112,7 +112,15 @@
         "publishedAt": "2026-12-12T00:11:00.838+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-12T08:05:14.855+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "우리 집 화재가 번져 옆집 가구와 가전제품까지 피해를 입혔을 때, 주택화재보험으로 보상 받을 수 있을까요?",
@@ -122,7 +130,15 @@
         "publishedAt": "2026-12-12T00:01:34.045+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "fill/in, fill/in, fill/in",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-12T08:05:14.855+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
