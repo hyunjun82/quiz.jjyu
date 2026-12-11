@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T15:06:09.635+09:00",
+  "updatedAt": "2026-12-11T15:42:00.707+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -78,6 +78,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-11T12:02:13.907+09:00"
+      },
+      {
+        "question": "12:00 쿠팡 와우회원이면 OOO가 0원!",
+        "answer": "배달비",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-11T15:42:00.705+09:00"
       }
     ],
     "kakaobank-ox": [
