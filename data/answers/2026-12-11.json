@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T08:02:58.980+09:00",
+  "updatedAt": "2026-12-11T09:49:38.601+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -83,10 +83,10 @@
     ],
     "bitbunny": [
       {
-        "question": "비트버니 오늘의 퀴즈",
+        "question": "OOOO이란, 다국적 기업의 계열사끼리 물건이나 서비스를 주고받을 때 매기는 가격으로, 세금을 줄이는 수단으로 악용되기도 해요.",
         "answer": "이전가격",
         "note": "",
-        "source": "tipistip",
+        "source": "quizbells",
         "publishedAt": "2026-12-11T06:17:16.364+09:00"
       }
     ],
