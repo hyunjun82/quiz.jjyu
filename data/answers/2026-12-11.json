@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T10:06:51.139+09:00",
+  "updatedAt": "2026-12-11T10:20:24.780+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-11T06:12:08.052+09:00"
+      },
+      {
+        "question": "국민연금은 생애OOOOOO를 1개월 지원해요",
+        "answer": "첫연금보험료",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-11T10:20:24.779+09:00"
       }
     ],
     "cashwalk": [
