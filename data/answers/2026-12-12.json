@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T00:30:13.108+09:00",
+  "updatedAt": "2026-12-12T00:35:20.654+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,10 +116,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "철분제는 빈혈 예방 목적으로도 처방될 수 있다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-12T00:01:34.045+09:00"
       }
     ],
