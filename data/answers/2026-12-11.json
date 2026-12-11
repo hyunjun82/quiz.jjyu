@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T11:04:03.960+09:00",
+  "updatedAt": "2026-12-11T11:05:13.107+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -68,10 +68,10 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "오늘 만 보를 걷고 깜빡 잠 들어도, 내일 '매일 걷고 혜택 받기 에서 모든 혜택을 받을 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-11T00:17:12.611+09:00"
       }
     ],
