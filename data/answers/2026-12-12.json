@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T08:39:14.012+09:00",
+  "updatedAt": "2026-12-12T08:42:05.791+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -112,10 +112,10 @@
     "hana-onq": [],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "원큐지갑에서 내가 자주 쓰는 카드로 지갑을 꾸미는 기능은 없다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-12T00:11:00.838+09:00"
       }
     ],
