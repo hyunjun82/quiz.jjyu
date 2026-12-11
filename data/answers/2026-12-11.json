@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T11:05:13.107+09:00",
+  "updatedAt": "2026-12-11T11:06:18.302+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -59,10 +59,10 @@
     ],
     "kakaobank": [
       {
-        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "question": "08:00 첫 주문 월컴 선물! 쿠폰 할인 금액",
         "answer": "만원",
         "note": "",
-        "source": "quizbells",
+        "source": "daviya",
         "publishedAt": "2026-12-11T08:02:58.979+09:00"
       }
     ],
