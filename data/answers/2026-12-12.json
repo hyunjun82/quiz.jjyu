@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T08:47:50.744+09:00",
+  "updatedAt": "2026-12-12T10:01:35.845+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -169,6 +169,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-12T07:03:21.553+09:00"
+      },
+      {
+        "question": "나만의닥터 퀴즈 — 나만의닥터 (2회차)",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-12T10:01:35.844+09:00"
       }
     ],
     "skstoa": [],
