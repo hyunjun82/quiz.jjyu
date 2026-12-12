@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T16:35:55.508+09:00",
+  "updatedAt": "2026-12-12T18:29:14.025+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -276,7 +276,15 @@
         "publishedAt": "2026-12-12T00:00:56.274+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 위칙",
+        "answer": "흑곰팡이",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-12T18:29:14.024+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
