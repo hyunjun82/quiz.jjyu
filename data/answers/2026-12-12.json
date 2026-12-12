@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T12:04:37.314+09:00",
+  "updatedAt": "2026-12-12T16:35:55.508+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -90,10 +90,10 @@
     ],
     "bitbunny": [
       {
-        "question": "비트버니 오늘의 퀴즈",
+        "question": "OOOOO란, 환경 보전·농촌 유지·식품 안전처럼 농업이 사회에 주는 이로움을 지키도록 일정 의무를 다한 농업인에게 정부가 직접 돈을 지급하는 제도예요.",
         "answer": "공익직불제",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-12T00:11:00.838+09:00"
       }
     ],
@@ -226,10 +226,10 @@
     "woori-festa": [],
     "bitbunny-ox": [
       {
-        "question": "비트버니 OX 퀴즈",
+        "question": "급여통장을 자주 바꾸면 신용점수에 직접적인 영향을 줘요.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-12T00:11:00.838+09:00"
       }
     ],
