@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T10:05:00.921+09:00",
+  "updatedAt": "2026-12-12T10:06:43.826+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -228,7 +228,15 @@
         "publishedAt": "2026-12-12T00:03:14.161+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-12T10:06:43.825+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "노인 비만이면 빠르게 체중 감량해야 한다?",
