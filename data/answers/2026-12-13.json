@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T00:01:07.472+09:00",
+  "updatedAt": "2026-12-13T00:01:39.815+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -48,7 +48,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "주식을 사고팔 때 매수 희망가와 매도 희망가 사이에는 보통 약간의 차이가 존재해요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-13T00:01:39.815+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
