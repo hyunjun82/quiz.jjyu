@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T04:29:47.909+09:00",
+  "updatedAt": "2026-12-13T04:30:16.305+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -85,7 +85,15 @@
         "publishedAt": "2026-12-13T01:21:30.040+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 오늘의 퀴즈 (1회차)",
+        "answer": "4번 카니발라이제이션",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-13T04:30:16.303+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
