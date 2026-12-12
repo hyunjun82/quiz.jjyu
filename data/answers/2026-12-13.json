@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T01:21:30.041+09:00",
+  "updatedAt": "2026-12-13T04:29:47.909+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -108,7 +108,7 @@
     "doctornow": [
       {
         "question": "렌즈삽입술은 각막을 깎지 않는 시력교정술이다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-13T00:02:12.193+09:00"
