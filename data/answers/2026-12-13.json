@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T07:01:58.449+09:00",
+  "updatedAt": "2026-12-13T07:52:36.836+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -102,7 +102,15 @@
       }
     ],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T07:52:36.836+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
@@ -113,7 +121,15 @@
         "publishedAt": "2026-12-13T00:01:07.472+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "call/back, return/call, wont/able",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T07:52:36.836+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
