@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T11:07:40.216+09:00",
+  "updatedAt": "2026-12-12T11:27:13.861+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -173,7 +173,7 @@
     "mydoctor": [
       {
         "question": "술은 스트레스를 항상 줄인다.",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-12T07:03:21.553+09:00"
@@ -208,7 +208,7 @@
     "doctornow": [
       {
         "question": "철분제는 빈혈 예방 목적으로도 처방될 수 있다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-12T00:01:34.045+09:00"
