@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T00:03:51.597+09:00",
+  "updatedAt": "2026-12-13T00:04:24.050+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -91,7 +91,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "지나친 소금 섭취는 고혈압 위험을 높일 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-13T00:04:24.049+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "사람처럼 생각하는 컴퓨터를 무엇이라고 부를까요?",
