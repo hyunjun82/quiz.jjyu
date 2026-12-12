@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T04:30:16.305+09:00",
+  "updatedAt": "2026-12-13T05:20:49.462+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -92,6 +92,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-13T04:30:16.303+09:00"
+      },
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 오늘의 퀴즈 (2회차)",
+        "answer": "2. 마구, 거칠게",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-13T05:20:49.461+09:00"
       }
     ],
     "hana-onq": [],
