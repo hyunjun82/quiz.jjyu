@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T05:20:49.462+09:00",
+  "updatedAt": "2026-12-13T07:01:58.449+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -115,7 +115,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "견과류는 고칼로리지만 적당히 섭취하면 체중 관리에 좋다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-13T07:01:58.449+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
