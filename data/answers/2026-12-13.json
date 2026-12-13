@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T15:02:03.650+09:00",
+  "updatedAt": "2026-12-13T18:47:27.773+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -304,7 +304,15 @@
         "publishedAt": "2026-12-13T00:00:31.389+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 동화약품",
+        "answer": "음식",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T18:47:27.772+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
