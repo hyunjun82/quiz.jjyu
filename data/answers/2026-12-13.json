@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T09:02:28.220+09:00",
+  "updatedAt": "2026-12-13T09:02:58.799+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -107,13 +107,6 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-13T05:20:49.461+09:00"
-      },
-      {
-        "question": "케이뱅크 AI 퀴즈 챌린지 (3회차)",
-        "answer": "2",
-        "note": "",
-        "source": "tipistip",
-        "publishedAt": "2026-12-13T09:02:28.220+09:00"
       }
     ],
     "hana-onq": [],
