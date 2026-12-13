@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T00:03:03.047+09:00",
+  "updatedAt": "2026-12-14T00:04:10.985+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -83,7 +83,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "체중이 많이 나가도 혈압이 오를 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T00:04:10.985+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "철학을 제대로 알면 무엇이 바뀔까요?",
