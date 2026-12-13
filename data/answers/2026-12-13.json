@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T11:25:24.705+09:00",
+  "updatedAt": "2026-12-13T11:28:12.688+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -247,9 +247,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-13T00:02:12.193+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "2, O, X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T11:28:12.686+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T11:28:12.686+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "지나친 소금 섭취는 고혈압 위험을 높일 수 있다?",
