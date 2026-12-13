@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T06:02:50.027+09:00",
+  "updatedAt": "2026-12-14T07:04:15.680+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -131,7 +131,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "레드 와인은 심장 건강을 항상 향상시킨다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T07:04:15.679+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
