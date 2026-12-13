@@ -1,16 +1,8 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T00:00:17.742+09:00",
+  "updatedAt": "2026-12-14T00:00:38.293+09:00",
   "answers": {
-    "toss-lucky": [
-      {
-        "question": "5년간 누적된 데이터로 매주 뽑는 핫플 랭킹 ㅋㅊㅌㄹㄷ 에서 만나요",
-        "answer": "캐치트렌드",
-        "note": "",
-        "source": "gametoc",
-        "publishedAt": "2026-12-14T00:00:17.742+09:00"
-      }
-    ],
+    "toss-lucky": [],
     "cashwalk": [],
     "shinhan-sol": [],
     "kakaobank": [],
