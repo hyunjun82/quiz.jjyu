@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T09:42:21.625+09:00",
+  "updatedAt": "2026-12-13T09:45:08.871+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,10 +53,10 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "'매일 걷고 혜택 받기'에는 일주일 단위로 받을 수 있는 추가 혜택이 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-13T00:24:59.705+09:00"
       }
     ],
