@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T18:47:27.773+09:00",
+  "updatedAt": "2026-12-13T20:04:17.174+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -70,6 +70,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-13T12:04:45.135+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (4회차)",
+        "answer": "신기루",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T20:04:17.173+09:00"
       }
     ],
     "kakaobank-ox": [
@@ -275,6 +282,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-13T15:02:03.649+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 20시 (4회차)",
+        "answer": "4, 3, O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-13T20:04:17.173+09:00"
       }
     ],
     "moneywalk": [
