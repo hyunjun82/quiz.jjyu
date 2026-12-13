@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-13T11:04:12.733+09:00",
+  "updatedAt": "2026-12-13T11:25:24.705+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-13T00:24:59.704+09:00"
+      },
+      {
+        "question": "문항 속 다섯 글자 빈칸에 들어갈",
+        "answer": "캐치트렌드",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-13T11:25:24.703+09:00"
       }
     ],
     "cashwalk": [],
