@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T08:04:17.952+09:00",
+  "updatedAt": "2026-12-14T08:06:02.840+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-14T00:30:39.345+09:00"
+      },
+      {
+        "question": "고함량 먹는 레티놀로 이제는 투명OO광 젤리루틴 해요",
+        "answer": "탱글",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-14T08:06:02.839+09:00"
       }
     ],
     "cashwalk": [],
