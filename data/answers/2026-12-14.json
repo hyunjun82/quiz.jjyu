@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T00:00:38.293+09:00",
+  "updatedAt": "2026-12-14T00:03:03.047+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -11,8 +11,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보][VEZZLY] 12월 14일(월) 오후 7시, 2026 크리스마스 케이크 사전예약 LIVE!현대백화점 12개 점포에서 방문 픽업가능한 베즐리 크리스마스 케이크를사전예약하고, 방송 중 구매 인증 고객에게 추첨을 통해 받을 수 있는케이크는 무엇일까요?",
+        "answer": "기라델리 모찌 세트",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T00:03:03.047+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOOOO이란, 법정화폐 같은 특정 자산에 가치를 연동해 가격 변동을 최소화하도록 설계한 가상자산이에요.",
+        "answer": "스테이블코인",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T00:01:25.439+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -20,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "우리 집 화재가 번져 옆집 가구와 가전제품까지 피해를 입혔을 때, 주택화재보험으로 보상 받을 수 있을까요?",
+        "answer": "O 예",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-14T00:00:53.924+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -28,15 +52,47 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-14T00:01:57.845+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
-    "adapter": [],
+    "bitbunny-ox": [
+      {
+        "question": "통장 잔고증명서는 은행에 가지 않고는 절대 발급받을 수 없어요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T00:01:57.845+09:00"
+      }
+    ],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "3, 2, O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-14T00:01:57.845+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "철학을 제대로 알면 무엇이 바뀔까요?",
+        "answer": "삶의 방식",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-14T00:00:53.924+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
