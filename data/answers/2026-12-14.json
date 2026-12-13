@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T00:30:39.346+09:00",
+  "updatedAt": "2026-12-14T00:35:45.890+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,10 +116,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "덱세릴 MD크림은 아기에게도 쓸 수 있다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-14T00:01:57.845+09:00"
       }
     ],
