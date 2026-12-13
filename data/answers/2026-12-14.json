@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T00:35:45.890+09:00",
+  "updatedAt": "2026-12-14T01:16:20.061+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -26,6 +26,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-14T00:07:11.022+09:00"
+      },
+      {
+        "question": "다음 중 메이저리그 구단은 있지만 현재 NBA 구단은 없는 미국의 도시는?",
+        "answer": "시애틀",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-14T01:16:20.061+09:00"
       }
     ],
     "kakaobank": [],
