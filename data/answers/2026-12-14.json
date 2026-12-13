@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T02:25:23.577+09:00",
+  "updatedAt": "2026-12-14T03:15:43.049+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -139,7 +139,7 @@
     "doctornow": [
       {
         "question": "덱세릴 MD크림은 아기에게도 쓸 수 있다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-14T00:01:57.845+09:00"

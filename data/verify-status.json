@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
-  "lastRun": "2026-12-13T15:52:37.639+09:00",
+  "date": "2026-12-14",
+  "lastRun": "2026-12-14T03:15:43.050+09:00",
   "missing": 3,
-  "partial": 0,
-  "fixed": 0,
-  "unknown": 3,
+  "partial": 1,
+  "fixed": 1,
+  "unknown": 0,
   "unreachable": 0,
-  "unchecked": 14,
-  "checked": 8,
+  "unchecked": 17,
+  "checked": 5,
   "sourced": 22
 }
