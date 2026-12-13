@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T07:04:15.680+09:00",
+  "updatedAt": "2026-12-14T07:29:57.561+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -33,6 +33,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-14T01:16:20.061+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 출석 퀴즈 (3회차)",
+        "answer": "1. 보장에너지",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-14T07:29:57.560+09:00"
       }
     ],
     "kakaobank": [],
