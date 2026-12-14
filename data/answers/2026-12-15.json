@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T07:01:09.515+09:00",
+  "updatedAt": "2026-12-15T07:06:19.092+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -55,6 +55,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-15T01:42:22.405+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 출석 퀴즈 (5회차)",
+        "answer": "① AI영양분석",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T07:06:19.090+09:00"
       }
     ],
     "kakaobank": [],
