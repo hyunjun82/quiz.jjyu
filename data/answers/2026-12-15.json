@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T01:52:41.216+09:00",
+  "updatedAt": "2026-12-15T01:58:14.851+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -40,13 +40,6 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-15T01:42:22.405+09:00"
-      },
-      {
-        "question": "신한 쏠퀴즈 12월15일 (5회차)",
-        "answer": "1",
-        "note": "",
-        "source": "blog",
-        "publishedAt": "2026-12-15T01:52:41.215+09:00"
       }
     ],
     "kakaobank": [],
