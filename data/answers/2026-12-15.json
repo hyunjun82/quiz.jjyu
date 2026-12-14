@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T06:15:25.519+09:00",
+  "updatedAt": "2026-12-15T07:01:09.515+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -169,7 +169,15 @@
       }
     ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "채소를 찌는 것이 튀기는 것보다 건강에 좋다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-15T07:01:09.515+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
