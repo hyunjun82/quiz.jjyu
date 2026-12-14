@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T00:13:24.415+09:00",
+  "updatedAt": "2026-12-15T00:22:06.762+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,6 +19,20 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-15T00:06:13.799+09:00"
+      },
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (오전) (2회차)",
+        "answer": "게이트맨 도어락",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:22:06.762+09:00"
+      },
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (오후) (3회차)",
+        "answer": "나이키 운동복",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:22:06.762+09:00"
       }
     ],
     "kakaobank": [],
