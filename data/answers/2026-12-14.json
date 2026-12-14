@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T10:19:47.271+09:00",
+  "updatedAt": "2026-12-14T10:28:10.569+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,10 +99,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB Pay 고객을 우선 초청하는 예비 고1·중3 학부모 대상 내일교육 무료 특강의 제목은?",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-14T10:02:50.718+09:00"
       },
       {
