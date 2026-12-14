@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T09:01:17.332+09:00",
+  "updatedAt": "2026-12-14T09:05:16.397+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -167,7 +167,15 @@
         "publishedAt": "2026-12-14T00:00:53.924+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "got/job, employed, searching/a",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-14T09:05:16.396+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
