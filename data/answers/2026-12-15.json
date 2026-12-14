@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T01:58:14.851+09:00",
+  "updatedAt": "2026-12-15T04:23:10.985+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -45,10 +45,10 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "'매일 걷고 혜택 받기'에는 서비스 이용을 돕는 편리한 알림 신청 기능이 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-15T00:13:24.415+09:00"
       }
     ],
@@ -75,10 +75,18 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "퇴직연금의 운용상품은 한 번 선택하면 계속 같은 상품을 유지해야 한다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T04:23:10.984+09:00"
+      }
+    ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "question": "(가) 연산군이 폐비 윤씨 사사 사건을 빌미로 신하들을 숙청한 시기부터 (나) 윤원형·윤임 간 권력 다툼으로 사림이 피해를 입은 사건 사이 시기에 있었던 사실로 옳은 것은?",
         "answer": "2. 위훈 삭제를 주장한 조광조 일파가 축출되었다",
         "note": "",
         "source": "tipistip",
@@ -92,14 +100,30 @@
         "publishedAt": "2026-12-15T01:21:58.395+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
+    "kbank": [
+      {
+        "question": "호떡의 이름에서 한자 '호(胡)'가 나타내는 것은?",
+        "answer": "① 외국 또는 이민족",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T04:23:10.984+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "지난 12월 12일(토), 승강 플레이오프에서 서울 이랜드를 꺾고 K리그1 잔류를 확정한 팀은 어디일까요?",
+        "answer": "① 광주FC",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T04:23:10.983+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "지금 외화통장으로 환전을 하면 하나머니를 주는 이벤트가 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-15T00:10:01.108+09:00"
       }
     ],
