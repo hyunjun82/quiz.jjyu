@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T00:41:09.318+09:00",
+  "updatedAt": "2026-12-15T01:16:48.983+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -33,6 +33,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-15T00:22:06.762+09:00"
+      },
+      {
+        "question": "2026년 12월 14일 기준으로 KIA 타이거즈와 FA계약이나 비FA 다년계약을 맺지 않은 선수는?",
+        "answer": "김도영",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-15T01:16:48.982+09:00"
       }
     ],
     "kakaobank": [],
