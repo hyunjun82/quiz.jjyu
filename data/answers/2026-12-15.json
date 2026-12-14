@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T00:04:27.127+09:00",
+  "updatedAt": "2026-12-15T00:06:13.799+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,7 +12,15 @@
         "publishedAt": "2026-12-15T00:00:41.323+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "answer": "1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:06:13.799+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
@@ -39,7 +47,22 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "answer": "2. 위훈 삭제를 주장한 조광조 일파가 축출되었다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:06:13.799+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (2회차)",
+        "answer": "2번",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:06:13.799+09:00"
+      }
+    ],
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
@@ -81,7 +104,15 @@
         "publishedAt": "2026-12-15T00:01:54.212+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "2, 3, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T00:06:13.799+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [
       {
