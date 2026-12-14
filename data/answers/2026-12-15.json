@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T00:36:00.340+09:00",
+  "updatedAt": "2026-12-15T00:41:09.318+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -108,10 +108,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "만 65세 이상은 틀니에 건강보험이 적용된다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-15T00:02:27.560+09:00"
       }
     ],
