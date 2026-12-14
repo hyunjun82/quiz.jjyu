@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T16:01:25.731+09:00",
+  "updatedAt": "2026-12-14T18:25:12.177+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -414,7 +414,15 @@
         "publishedAt": "2026-12-14T00:00:53.924+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 닌자",
+        "answer": "보울",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-14T18:25:12.170+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
