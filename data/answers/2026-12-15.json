@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T07:39:18.890+09:00",
+  "updatedAt": "2026-12-15T08:04:57.270+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -64,7 +64,15 @@
         "publishedAt": "2026-12-15T07:06:19.090+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "약혼",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-15T08:04:57.268+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "'매일 걷고 혜택 받기'에는 서비스 이용을 돕는 편리한 알림 신청 기능이 있다.",
