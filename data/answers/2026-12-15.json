@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T09:32:42.607+09:00",
+  "updatedAt": "2026-12-15T10:02:59.399+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -83,7 +83,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "12월 17일 오후 12시부터 18일 오후 13시까지 GS25에서…(후략)",
+        "answer": "20%",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-15T10:02:59.397+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
