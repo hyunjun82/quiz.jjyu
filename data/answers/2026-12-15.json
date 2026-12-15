@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T19:04:11.223+09:00",
+  "updatedAt": "2026-12-15T20:20:15.390+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,6 +99,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-15T12:06:04.281+09:00"
+      },
+      {
+        "question": "장소 관련 이모지 보고 퀴즈 풀기 (3회차)",
+        "answer": "미라",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T20:20:15.388+09:00"
       }
     ],
     "kakaobank-ox": [
