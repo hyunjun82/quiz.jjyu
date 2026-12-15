@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T11:00:58.394+09:00",
+  "updatedAt": "2026-12-15T11:25:39.197+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,20 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-15T06:10:15.717+09:00"
+      },
+      {
+        "question": "힌트 : ㅌㄹㅁㄱ (3회차)",
+        "answer": "트리머그",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-15T11:25:39.195+09:00"
+      },
+      {
+        "question": "토스 행운퀴즈 — 힌트 : ㅇㅇ (4회차)",
+        "answer": "올영",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-15T11:25:39.196+09:00"
       }
     ],
     "cashwalk": [
