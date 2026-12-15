@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T07:19:05.721+09:00",
+  "updatedAt": "2026-12-16T08:03:02.995+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -50,7 +50,15 @@
         "publishedAt": "2026-12-16T07:13:56.738+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "액면가",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-16T08:03:02.993+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "'매일 걷고 혜택 받기' 서비스는 만 19세 이상 성인만 이용할 수 있다.",
