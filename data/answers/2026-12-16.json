@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T00:35:35.251+09:00",
+  "updatedAt": "2026-12-16T00:40:49.978+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -63,7 +63,7 @@
     "doctornow": [
       {
         "question": "모낭충은 대부분 사람 피부에 정상적으로 산다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-16T00:35:35.251+09:00"
