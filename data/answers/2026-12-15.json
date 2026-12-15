@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T11:59:27.022+09:00",
+  "updatedAt": "2026-12-15T12:01:40.551+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -39,6 +39,13 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2026-12-15T00:00:41.323+09:00"
+      },
+      {
+        "question": "르까프 르브레스의 굽높이는 00 mm 입니다. 00에 들어갈 숫자는 무엇일까요?",
+        "answer": "30",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-15T12:01:40.547+09:00"
       }
     ],
     "shinhan-sol": [
