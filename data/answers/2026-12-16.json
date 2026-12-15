@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T00:00:36.237+09:00",
+  "updatedAt": "2026-12-16T00:03:33.850+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,8 +19,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보]지금 H.Point에서는 메가박스와 함께 특별한 영화 예매 이벤트를 진행하고 있습니다.H.Point 앱에서 이벤트 기간 내 영화를 예매하면 추첨을 통해 무료 영화 예매권과 영화 굿즈를 받을 수 있는데요.이번 이벤트에서 증정하는 특별한 영화 굿즈는 무엇일까요?",
+        "answer": "듄3 샌드웜 키링",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T00:03:33.850+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOOOO이란, 회원국의 환율과 국제수지 안정을 감독하고 외환 위기에 빠진 나라에 자금을 빌려주는 국제기구예요.",
+        "answer": "국제통화기금",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T00:01:21.362+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -28,7 +44,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "혈압을 정확히 재려면 \"하지 말아야 할 실수\"를 잘 알고 있어야 해요. 다음 중 혈압 측정을 방해하는 실수가 아닌 것 무엇일까요?",
+        "answer": "말을 하지 않는다",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-16T00:01:21.362+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -40,11 +64,27 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "돈을 받고 다른 사람에게 내 통장이나 체크카드를 빌려주면 처벌받을 수 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T00:01:54.454+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "철학을 제대로 알면 무엇이 바뀔까요?",
+        "answer": "삶의 방식",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T00:00:48.766+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
