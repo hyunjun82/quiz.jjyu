@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T00:03:33.850+09:00",
+  "updatedAt": "2026-12-16T00:04:09.787+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -75,7 +75,15 @@
     ],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "어르신의 가정에서 목욕을 시킬 수 없는 상황일 경우 방문목욕 서비스를 받을 수 없다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T00:04:09.787+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "철학을 제대로 알면 무엇이 바뀔까요?",
