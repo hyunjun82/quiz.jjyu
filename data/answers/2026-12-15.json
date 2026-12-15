@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T12:01:40.551+09:00",
+  "updatedAt": "2026-12-15T12:06:04.283+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -92,6 +92,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-15T08:04:57.268+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "색채",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T12:06:04.281+09:00"
       }
     ],
     "kakaobank-ox": [
