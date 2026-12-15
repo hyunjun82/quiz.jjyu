@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T08:03:02.995+09:00",
+  "updatedAt": "2026-12-16T08:03:27.191+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,13 +41,6 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-16T01:16:55.053+09:00"
-      },
-      {
-        "question": "부족한 영양성분을 분석할 수 있는 서비스는 무엇일까요?",
-        "answer": "① 홍삼",
-        "note": "",
-        "source": "apptech",
-        "publishedAt": "2026-12-16T07:13:56.738+09:00"
       }
     ],
     "kakaobank": [
