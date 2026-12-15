@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T10:05:14.208+09:00",
+  "updatedAt": "2026-12-15T10:30:09.048+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -62,6 +62,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-15T07:06:19.090+09:00"
+      },
+      {
+        "question": "부족한 영양성분을 분석할 수 있는 서비스는 무엇일까요?",
+        "answer": "③ 20%",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-15T10:30:09.046+09:00"
       }
     ],
     "kakaobank": [
@@ -114,10 +121,10 @@
     ],
     "kakaopay": [
       {
-        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "question": "GS25에서 카카오페이 결제 시 복심이의 딸기□□를30% 할인해 드려요!",
         "answer": "샌드",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-15T10:05:14.207+09:00"
       }
     ],
