@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T15:04:39.005+09:00",
+  "updatedAt": "2026-12-15T18:56:56.083+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -334,7 +334,15 @@
         "publishedAt": "2026-12-15T00:00:41.323+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 칠성사이다",
+        "answer": "노하우",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-15T18:56:56.082+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
