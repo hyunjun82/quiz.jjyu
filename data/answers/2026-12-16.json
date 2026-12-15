@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T00:41:15.182+09:00",
+  "updatedAt": "2026-12-16T01:16:55.056+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -29,20 +29,27 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "메가MGC커피에서 신한 슈퍼SOL/SOL페이로 결제 시, 포인트 적립을 받으려면 최소 얼마 이상 결제해야 할까요?",
         "answer": "1,000원",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
+      },
+      {
+        "question": "다음 중 KBO 골든글러브를 통산 10회 수상해 역대 최다 수상 공동 1위에 올라 있는 선수는?",
+        "answer": "이승엽",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-16T01:16:55.053+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "'매일 걷고 혜택 받기' 서비스는 만 19세 이상 성인만 이용할 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
       }
     ],
@@ -69,20 +76,28 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "국립공원 시설 예약 서비스에서 예약할 수 있는 대피소 중, 지리산 대피소 시설이 아닌 곳은?",
+        "answer": "② 희운각 대피소",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-16T01:16:55.054+09:00"
+      }
+    ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "question": "빈칸에 공통으로 들어갈 교육 기관을 쓰시오. □□은/는 조선 시대에 선현의 제사와 성리학 교육을 함께 맡은 사립 교육 기관이다. 중종 때 주세붕이 세운 백운동□□이 시초이며, 2019년에는 소수·도산 등 □□ 9곳이 유네스코 세계유산에 등재되었다.",
         "answer": "서원",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
       },
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (2회차)",
+        "question": "인천국제공항 외화 ATM에서 수령할 수 있는 통화가 아닌 것은 무엇일까요?",
         "answer": "4번 PHP",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
       }
     ],
@@ -95,13 +110,21 @@
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "하나은행 K리그 2026 대상 시상식에서 2년 연속 K리그1 최우수선수상(MVP)을 수상한 울산의 미드필더는 누구일까요?",
+        "answer": "② 이동경",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-16T01:16:55.054+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "안 쓰거나 고장난 가전의 무료 방문 수거를 신청하면 취약 계층 아동에게 학습교구를 선물할 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-16T00:41:15.181+09:00"
       }
     ],
