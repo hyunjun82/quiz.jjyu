@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T09:25:55.503+09:00",
+  "updatedAt": "2026-12-16T10:02:57.299+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -73,7 +73,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "answer": "2번 여수",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T10:02:57.299+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
@@ -94,7 +102,15 @@
         "publishedAt": "2026-12-16T00:01:21.362+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "46108",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T10:02:57.299+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "국립공원 시설 예약 서비스에서 예약할 수 있는 대피소 중, 지리산 대피소 시설이 아닌 곳은?",
@@ -192,7 +208,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "스마일캐시",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T10:02:57.299+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
