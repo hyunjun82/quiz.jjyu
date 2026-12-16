@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T20:01:38.447+09:00",
+  "updatedAt": "2026-12-16T20:05:09.061+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -82,6 +82,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-16T12:03:58.053+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "추월",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T20:05:09.060+09:00"
       }
     ],
     "kakaobank-ox": [
