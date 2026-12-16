@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T04:06:47.687+09:00",
+  "updatedAt": "2026-12-17T06:02:45.884+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -167,7 +167,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "혈당 낮추는 음식을 먹으면, 이미 오른 혈당이 약처럼 내려간다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-17T06:02:45.884+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
