@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T00:00:28.613+09:00",
+  "updatedAt": "2026-12-17T00:01:06.018+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -32,7 +32,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOO이란, 같은 재화를 계속 소비할수록 한 단위를 더 소비해 얻는 추가 만족이 점점 줄어든다는 법칙이에요.",
+        "answer": "한계효용체감",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-17T00:01:06.018+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -40,7 +48,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "혈압을 정확히 재려면 \"하지 말아야 할 실수\"를 잘 알고 있어야 해요. 다음 중 혈압 측정을 방해하는 실수가 아닌 것 무엇일까요?",
+        "answer": "말을 하지 않는다",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-17T00:01:06.018+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -56,7 +72,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "철학을 제대로 알면 무엇이 바뀔까요?",
+        "answer": "삶의 방식",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-17T00:01:06.018+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
