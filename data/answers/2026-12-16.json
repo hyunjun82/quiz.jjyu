@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T11:06:05.532+09:00",
+  "updatedAt": "2026-12-16T12:03:58.053+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -75,6 +75,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-16T08:03:02.993+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "정박",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T12:03:58.053+09:00"
       }
     ],
     "kakaobank-ox": [
