@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T10:36:38.545+09:00",
+  "updatedAt": "2026-12-16T11:02:11.543+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -262,9 +262,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-16T00:41:15.180+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "2, 1, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T11:02:11.542+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-16T11:02:11.542+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "어르신의 가정에서 목욕을 시킬 수 없는 상황일 경우 방문목욕 서비스를 받을 수 없다?",
