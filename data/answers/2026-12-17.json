@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T00:35:51.291+09:00",
+  "updatedAt": "2026-12-17T01:16:39.182+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -40,20 +40,27 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "해피오더 앱에서 신한 슈퍼SOL/SOL페이로 크리스마스 사전예약 제품 결제 시, 즉시할인 혜택은 얼마일까요?",
         "answer": "2000원",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-17T00:06:22.375+09:00"
+      },
+      {
+        "question": "급여클럽 플러스 회원에게 더 큰 혜택을 드리는 쏠가전에서 12월 진행 중인 윈터 BIG세일 기획전의 대상 가전은 무엇일까요?",
+        "answer": "에어드레서",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-17T01:16:39.180+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "자동차보험은 만기일이 되어야만 보험료를 비교해볼 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-17T00:12:01.386+09:00"
       }
     ],
@@ -80,17 +87,25 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "백제의 뛰어난 금속공예 기술을 보여주는 국보 '백제 금동대향로'가 출토된 지역은 어디일까요?",
+        "answer": "③ 부여",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-17T01:16:39.180+09:00"
+      }
+    ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
+        "question": "노후된 구축 아파트를 매수해 재건축이 추진될 때까지 직접 거주하며 자산을 증식하는 부동산 투자 방식을 일컫는 신조어를 무엇이라고 할까요?",
         "answer": "3번 몸테크",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-17T00:06:22.375+09:00"
       },
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "question": "(가)에 들어갈 내용으로 옳은 것은? 조선의 효종은 병자호란 이후 소현 세자와 함께 청의 심양에 볼모로 잡혀갔으며, 왕으로 즉위하고 나서 (가).",
         "answer": "1. 북벌을 추진했어",
         "note": "",
         "source": "tipistip",
@@ -98,13 +113,21 @@
       }
     ],
     "kbank": [],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "2027 시즌부터 K리그1 참가 팀이 기존 12팀에서 2팀 늘어납니다. 총 몇 팀이 경쟁하게 될까요?",
+        "answer": "③ 14팀",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-17T01:16:39.180+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐 통합검색에서는 검색어를 음성으로 입력할 수는 없다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-17T00:12:01.386+09:00"
       }
     ],
