@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T00:00:28.613+09:00",
+  "answers": {
+    "toss-lucky": [
+      {
+        "question": "토스 행운퀴즈 — 오늘의 다른 문제 (1회차)",
+        "answer": null,
+        "choices": [
+          "2300",
+          "카라멜"
+        ],
+        "note": "문제가 랜덤으로 여러 번 바뀌는 이벤트 퀴즈 — 화면의 초성 힌트와 일치하는 정답을 후보 중에서 확인하세요.",
+        "source": "gametoc",
+        "publishedAt": "2026-12-17T00:00:28.613+09:00"
+      }
+    ],
+    "cashwalk": [
+      {
+        "question": "캐치테이블이 5년간 쌓아온 예약·웨이팅 데이터로 주간 핫플 랭킹으로, 모임 예약시 지원금 50만원을 받을 수 있는 캐치테이블 신규 서비스는 OOOOO입니다. 빈칸에 들어갈 단어는 무엇일까요? (초성힌트 : ㅋㅊㅌㄹㄷ)",
+        "answer": "캐치트렌드",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-17T00:00:28.613+09:00"
+      }
+    ],
+    "shinhan-sol": [],
+    "kakaobank": [],
+    "kakaobank-ox": [],
+    "ok-cashbag": [],
+    "kbpay": [],
+    "cashdoc": [],
+    "climate-action": [],
+    "hpoint": [],
+    "bitbunny": [],
+    "kakaopay": [],
+    "nh-allone": [],
+    "kb-star": [],
+    "kbank": [],
+    "hana-onq": [],
+    "hana-life": [],
+    "hana-travel": [],
+    "monimo": [],
+    "monimo-eng": [],
+    "paybooc": [],
+    "mydoctor": [],
+    "skstoa": [],
+    "auction": [],
+    "myhomeplus": [],
+    "syrup": [],
+    "doctornow": [],
+    "buzzvil": [],
+    "harim-real": [],
+    "woori-festa": [],
+    "bitbunny-ox": [],
+    "adapter": [],
+    "moneywalk": [],
+    "yoit": [],
+    "yes24": [],
+    "fallcent": [],
+    "naverpay": []
+  }
+}
