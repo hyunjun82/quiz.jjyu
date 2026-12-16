@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T10:21:58.354+09:00",
+  "updatedAt": "2026-12-16T10:36:38.545+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -52,6 +52,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-16T01:16:55.053+09:00"
+      },
+      {
+        "question": "신한 SOL페이에서 매력적인 브랜드를 특가로 선보이는 ‘디스커버 데이(D-Day)! 12월 D-Day 어워즈 상품이 아닌 것은 무엇일까요?",
+        "answer": "홍삼",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-16T10:36:38.544+09:00"
       }
     ],
     "kakaobank": [
