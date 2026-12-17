@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T10:28:05.377+09:00",
+  "updatedAt": "2026-12-17T10:36:47.191+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -265,7 +265,7 @@
     "doctornow": [
       {
         "question": "먹는 여드름약도 비대면진료로 처방받을 수 있다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-17T00:02:13.743+09:00"
