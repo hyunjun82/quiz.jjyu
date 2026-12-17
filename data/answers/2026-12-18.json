@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T00:13:27.717+09:00",
+  "updatedAt": "2026-12-18T00:35:48.472+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -93,10 +93,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "에페와 마운자로는 작용하는 수용체가 같다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-18T00:02:10.034+09:00"
       }
     ],
