@@ -1,25 +1,32 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T00:35:48.472+09:00",
+  "updatedAt": "2026-12-18T01:17:44.195+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "앱테크 쇼핑 혜택으로 네이버스토어를 이용하면 기존 혜택은 물론 추가 혜택도 받을 수 있어요. 이 추가 혜택은 무엇일까요?",
         "answer": "결제금액의 1% 포인트 적립",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-18T00:05:53.996+09:00"
+      },
+      {
+        "question": "다음 일본 프로야구 NPB 구단 중 돔구장이 아닌 야외 구장을 홈구장으로 사용하는 팀은?",
+        "answer": "한신 타이거즈",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-18T01:17:44.194+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "같은 차, 같은 운전자라도 보험사에 따라 보험료가 달라질 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-18T00:13:27.717+09:00"
       }
     ],
@@ -46,25 +53,41 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "1776년 『국부론』을 출간, 개인의 이익 추구가 사회 전체의 경제활동과 연결된다는 원리를 설명한 경제학자는?",
+        "answer": "③ 애덤 스미스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-18T01:17:44.194+09:00"
+      }
+    ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "question": "다음 설명에 대한 O/X 정답으로 올바른 것은? 상평통보는 고려 성종 때 주조된 우리나라 최초의 금속 화폐로, 전국적으로 널리 유통되었다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-18T00:07:34.197+09:00"
       },
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (2회차)",
+        "question": "달러보험은 보험료를 달러로 납입하고, 보험금이나 만기 환급금도 달러로 받는 상품이다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-18T00:07:34.197+09:00"
       }
     ],
     "kbank": [],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "수원 삼성의 K리그1 복귀로 2027 시즌에는 '슈퍼매치'가 다시 펼쳐집니다. 수원 삼성의 슈퍼매치 상대 팀은 어디일까요?",
+        "answer": "② FC서울",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-18T01:17:44.194+09:00"
+      }
+    ],
     "hana-life": [
       {
         "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
