@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T10:01:17.973+09:00",
+  "updatedAt": "2026-12-17T10:01:49.965+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -94,7 +94,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 여행에서 국내/해외 렌터카 10% 할인혜택을 제공해…(후략)",
+        "answer": "찜카",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-17T10:01:49.964+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
