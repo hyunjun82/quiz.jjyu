@@ -1,8 +1,23 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T06:07:13.462+09:00",
+  "updatedAt": "2026-12-18T07:03:20.845+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "공공혜택지원확인",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-18T07:03:20.845+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "내번호로 대신 전화걸기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-18T07:03:20.845+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [
       {
@@ -125,7 +140,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "충분한 단백질 섭취는 상처 회복을 돕는다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-18T07:03:20.844+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
