@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T00:03:20.478+09:00",
+  "updatedAt": "2026-12-18T00:04:28.154+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -83,7 +83,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "신체의 청결 관리가 잘 되면 욕창 예방에 도움이 된다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-18T00:04:28.153+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책을 추천한 사람은?",
