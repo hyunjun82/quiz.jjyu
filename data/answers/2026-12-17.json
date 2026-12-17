@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T20:01:32.106+09:00",
+  "updatedAt": "2026-12-17T20:03:20.520+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -159,6 +159,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-17T12:04:34.590+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "용암",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-17T20:03:20.515+09:00"
       }
     ],
     "kakaobank-ox": [
