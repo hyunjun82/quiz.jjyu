@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T11:01:25.682+09:00",
+  "updatedAt": "2026-12-17T11:03:16.267+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -114,6 +114,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-17T11:00:16.905+09:00"
+      },
+      {
+        "question": "오퀴즈 오전 11시 제주항공 회원 특가 1~3월 항공권 할인 문제의",
+        "answer": "27년 03월 01일",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-17T11:03:16.266+09:00"
       }
     ],
     "kbpay": [
@@ -307,7 +314,15 @@
         "publishedAt": "2026-12-17T11:01:25.681+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-17T11:03:16.265+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "지나친 소금 섭취는 고혈압 위험을 높일 수 있다?",
