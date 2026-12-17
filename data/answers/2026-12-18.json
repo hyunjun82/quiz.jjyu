@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T00:01:00.334+09:00",
+  "updatedAt": "2026-12-18T00:01:37.393+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -12,7 +12,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOO이란, 실제 환경 개선 효과는 없거나 미미한데 친환경 기업이나 제품인 것처럼 포장해 홍보하는 행위예요.",
+        "answer": "그린워싱",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-18T00:01:37.392+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -40,7 +48,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "대출을 만기보다 일찍 갚으면 중도상환수수료를 내야 할 수 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-18T00:01:37.392+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
