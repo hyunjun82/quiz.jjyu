@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T01:17:44.195+09:00",
+  "updatedAt": "2026-12-18T04:15:14.065+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -90,10 +90,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나인증서는 하나원큐 로그인에만 사용할 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-18T00:13:27.717+09:00"
       }
     ],
