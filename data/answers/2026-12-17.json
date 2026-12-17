@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T11:03:16.267+09:00",
+  "updatedAt": "2026-12-17T11:26:48.869+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -27,6 +27,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-17T00:18:43.599+09:00"
+      },
+      {
+        "question": "대성학원 시즌ZERO는 수능을 먼저 준비하는 OO 집중 프로그램이에요",
+        "answer": "단기",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-17T11:26:48.864+09:00"
       }
     ],
     "cashwalk": [
