@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T07:03:20.845+09:00",
+  "updatedAt": "2026-12-18T07:54:18.523+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -138,7 +138,15 @@
         "publishedAt": "2026-12-18T00:01:00.333+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "Count, in, join",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-18T07:54:18.523+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
