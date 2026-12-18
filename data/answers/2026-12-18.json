@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T09:21:26.579+09:00",
+  "updatedAt": "2026-12-18T10:02:32.274+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -61,7 +61,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB 오토핏의 'KB차차차 프리미엄 서비스' 중 내 차를…(후략)",
+        "answer": "직거래",
+        "note": "",
+        "source": "bizwnews",
+        "publishedAt": "2026-12-18T10:02:32.273+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
