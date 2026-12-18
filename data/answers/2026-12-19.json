@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T08:00:53.466+09:00",
+  "updatedAt": "2026-12-19T08:40:37.829+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,6 +41,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      },
+      {
+        "question": "삼삼오락실에서는 주말마다 응모권으로 랜덤 포인트 뽑기를 할 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T08:40:37.828+09:00"
       }
     ],
     "kakaobank": [
