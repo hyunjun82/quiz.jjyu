@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T09:02:48.992+09:00",
+  "updatedAt": "2026-12-18T09:21:26.579+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -186,7 +186,7 @@
     "doctornow": [
       {
         "question": "에페와 마운자로는 작용하는 수용체가 같다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-18T00:02:10.034+09:00"
