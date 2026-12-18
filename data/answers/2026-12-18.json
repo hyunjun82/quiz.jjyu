@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T12:02:54.778+09:00",
+  "updatedAt": "2026-12-18T13:10:39.030+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -135,6 +135,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-18T10:04:55.654+09:00"
+      },
+      {
+        "question": "OO 홈 방문하면 도넛 1개 모으고 다 모으면 500P 바로 받아요! 진화를 거듭하는 클래식, OOO",
+        "answer": "대출 후리스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-18T13:10:39.028+09:00"
       }
     ],
     "nh-allone": [
