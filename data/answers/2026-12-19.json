@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T06:12:16.923+09:00",
+  "updatedAt": "2026-12-19T07:03:11.373+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -132,7 +132,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "전자레인지로 조리하면 음식의 영양소가 파괴된다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-19T07:03:11.372+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
