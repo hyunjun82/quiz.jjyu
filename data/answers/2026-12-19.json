@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T07:03:11.373+09:00",
+  "updatedAt": "2026-12-19T07:49:03.540+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -130,7 +130,15 @@
         "publishedAt": "2026-12-19T00:00:43.071+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "may/heard, may/seen, met/brother",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-19T07:49:03.539+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
