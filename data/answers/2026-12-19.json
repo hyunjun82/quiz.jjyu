@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T07:49:03.540+09:00",
+  "updatedAt": "2026-12-19T08:00:53.466+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -43,7 +43,15 @@
         "publishedAt": "2026-12-19T01:11:06.414+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "우비",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-19T08:00:53.465+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "자동차보험료를 조회하면 꼭 가입까지 해야 한다.",
