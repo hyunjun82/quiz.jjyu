@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T00:03:28.701+09:00",
+  "updatedAt": "2026-12-19T00:04:04.808+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -91,7 +91,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "국가에서 진행하는 치매 선별검사는 정확도가 높아서 치매 여부를 확실히 알 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-19T00:04:04.808+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 저자는?",
