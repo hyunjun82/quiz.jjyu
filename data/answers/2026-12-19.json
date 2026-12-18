@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T00:35:28.828+09:00",
+  "updatedAt": "2026-12-19T01:11:06.414+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,9 +12,32 @@
         "publishedAt": "2026-12-19T00:00:05.989+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "2026년 12월 미국 야구 명예의 전당 입회가 확정된 인물로 현대야구 시대위원회 투표에서 만장일치로 선정된 감독은?",
+        "answer": "더스티 베이커",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL로 결제하면 결제금액을 최대 100% 돌려받아요! 총 몇 명이 추첨을 통해 포인트를 받을 수 있을까요?",
+        "answer": "1,000명",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "자동차보험료를 조회하면 꼭 가입까지 해야 한다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
@@ -39,10 +62,42 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
-    "kbank": [],
-    "hana-onq": [],
-    "hana-life": [],
+    "kb-star": [
+      {
+        "question": "포트폴리오 OOOO은 달라진 자산 비중을 투자 목표에 맞게 조정하는 것을 말한다",
+        "answer": "① 리밸런싱",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
+    "kbank": [
+      {
+        "question": "피겨스케이팅의 대표적인 6가지 점프 중 유일하게 앞을 향한 상태에서 도약하는 점프는?",
+        "answer": "② 악셀",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "2022 카타르 월드컵에서 대한민국의 16강 진출을 이끌었던 파울루 벤투 감독을 새롭게 선임한 K리그 팀은 어디일까요?",
+        "answer": "③ 전북현대모터스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
+    "hana-life": [
+      {
+        "question": "하나원큐에는 외국인 손님을 위해 언어를 영어로 변경할 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
