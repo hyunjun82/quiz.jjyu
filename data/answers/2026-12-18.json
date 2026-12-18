@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T10:05:30.242+09:00",
+  "updatedAt": "2026-12-18T10:09:03.442+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -115,10 +115,10 @@
     ],
     "kakaopay": [
       {
-        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "question": "유니클로, 진화를 거듭하는 클래식 OOO",
         "answer": "후리스",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-18T10:04:55.654+09:00"
       }
     ],
