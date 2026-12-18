@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T15:04:24.561+09:00",
+  "updatedAt": "2026-12-18T19:56:34.372+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-18T07:03:20.845+09:00"
+      },
+      {
+        "question": "카누 윈터스노우 캡슐은 OO시즌 한정으로 판매해요",
+        "answer": "겨울",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-18T19:56:34.370+09:00"
       }
     ],
     "cashwalk": [
