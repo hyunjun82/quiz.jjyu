@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T10:04:55.655+09:00",
+  "updatedAt": "2026-12-18T10:05:30.242+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -51,19 +51,19 @@
     ],
     "kakaobank": [
       {
-        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "question": "웰컴백 1만원 쿠폰 혜택 대상 기간을 나타내는 3글자(오전 8시 회차)",
         "answer": "육개월",
         "note": "",
-        "source": "quizbells",
+        "source": "daviya",
         "publishedAt": "2026-12-18T08:05:03.691+09:00"
       }
     ],
     "kakaobank-ox": [
       {
         "question": "같은 차, 같은 운전자라도 보험사에 따라 보험료가 달라질 수 있다.",
-        "answer": "O",
+        "answer": "O 버드에서 AI로 생성한 답이에요.",
         "note": "",
-        "source": "apptech",
+        "source": "daviya",
         "publishedAt": "2026-12-18T00:13:27.717+09:00"
       }
     ],
