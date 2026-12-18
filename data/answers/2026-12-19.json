@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T00:04:04.808+09:00",
+  "updatedAt": "2026-12-19T00:35:28.828+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -62,10 +62,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "원시는 가까운 사물이 흐릿하게 보이는 상태다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-19T00:01:48.887+09:00"
       }
     ],
