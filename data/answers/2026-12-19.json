@@ -1,8 +1,23 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T01:11:06.414+09:00",
+  "updatedAt": "2026-12-19T06:12:16.923+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "탁트힝 해안도로",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-19T06:12:16.921+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "반짝이는 도심야경",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-19T06:12:16.922+09:00"
+      }
+    ],
     "cashwalk": [
       {
         "question": "지금 기획전 내 BENEFIT 2 '한정특가 셀렉션'에서는 OOOO원부터 시작하는 파격 특가 상품을 만나볼 수 있습니다.(숫자만 입력)",
@@ -69,6 +84,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-19T01:11:06.414+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "1. 균역법을 실시하였다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-19T06:12:16.922+09:00"
       }
     ],
     "kbank": [
