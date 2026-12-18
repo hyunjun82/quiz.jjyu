@@ -1,16 +1,8 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T00:00:05.989+09:00",
+  "updatedAt": "2026-12-19T00:00:35.671+09:00",
   "answers": {
-    "toss-lucky": [
-      {
-        "question": "카누 윈터스노우 캡슐은 OO시즌 한정으로 판매해요",
-        "answer": "겨울",
-        "note": "",
-        "source": "gametoc",
-        "publishedAt": "2026-12-19T00:00:05.989+09:00"
-      }
-    ],
+    "toss-lucky": [],
     "cashwalk": [
       {
         "question": "지금 기획전 내 BENEFIT 2 '한정특가 셀렉션'에서는 OOOO원부터 시작하는 파격 특가 상품을 만나볼 수 있습니다.(숫자만 입력)",
