@@ -1,8 +1,23 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:09:49.049+09:00",
+  "updatedAt": "2026-12-20T00:11:32.827+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "롯데모바일쿠폰",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:11:32.827+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "결합쿠폰",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:11:32.827+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [
       {
@@ -80,7 +95,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "비트버니 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:11:32.827+09:00"
+      }
+    ],
     "adapter": [
       {
         "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
