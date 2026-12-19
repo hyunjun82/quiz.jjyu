@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:03:30.372+09:00",
+  "updatedAt": "2026-12-20T00:04:02.611+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -67,7 +67,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "어르신에게 충분한 수면은 건강에 중요하다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-20T00:04:02.611+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "철학을 제대로 알면 무엇이 바뀔까요?",
