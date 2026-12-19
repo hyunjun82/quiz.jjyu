@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T10:02:12.263+09:00",
+  "updatedAt": "2026-12-19T10:03:23.051+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -76,6 +76,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-19T10:02:12.262+09:00"
+      },
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월19일",
+        "answer": "CU 모바일상품권 2만원권",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-19T10:03:23.050+09:00"
       }
     ],
     "cashdoc": [],
