@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:16:27.857+09:00",
+  "updatedAt": "2026-12-20T00:35:08.381+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,10 +53,10 @@
     ],
     "bitbunny": [
       {
-        "question": "비트버니 오늘의 퀴즈",
+        "question": "OOOOO이란, 외상값처럼 받을 돈 가운데 떼일 것으로 예상되는 금액을 미리 비용으로 반영해 쌓아 두는 계정이에요.",
         "answer": "대손충당금",
         "note": "",
-        "source": "tipistip",
+        "source": "quizbells",
         "publishedAt": "2026-12-20T00:09:49.049+09:00"
       }
     ],
@@ -108,10 +108,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "독감에는 항생제가 효과가 없다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-20T00:02:58.310+09:00"
       }
     ],
