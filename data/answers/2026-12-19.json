@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T12:51:09.833+09:00",
+  "updatedAt": "2026-12-19T13:39:41.909+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -238,7 +238,7 @@
     "doctornow": [
       {
         "question": "원시는 가까운 사물이 흐릿하게 보이는 상태다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-19T00:01:48.887+09:00"
