@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:08:10.011+09:00",
+  "updatedAt": "2026-12-20T00:09:49.049+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -28,7 +28,15 @@
         "publishedAt": "2026-12-20T00:03:30.371+09:00"
       }
     ],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "비트버니 오늘의 퀴즈",
+        "answer": "대손충당금",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:09:49.049+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [
