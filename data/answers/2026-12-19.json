@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T10:14:31.922+09:00",
+  "updatedAt": "2026-12-19T11:00:41.278+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -113,7 +113,15 @@
         "publishedAt": "2026-12-19T00:01:15.375+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "일상을 더욱 특별하게 만드는 OOO (유니클로)",
+        "answer": "스웨터",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-19T11:00:41.276+09:00"
+      }
+    ],
     "nh-allone": [],
     "kb-star": [
       {
