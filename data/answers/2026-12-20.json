@@ -1,10 +1,18 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:04:02.611+09:00",
+  "updatedAt": "2026-12-20T00:08:10.011+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "answer": "bhc",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:08:10.011+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
@@ -23,7 +31,15 @@
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
+        "answer": "4번 홈택스",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T00:08:10.011+09:00"
+      }
+    ],
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
