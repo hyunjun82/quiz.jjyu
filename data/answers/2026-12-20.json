@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T00:02:58.310+09:00",
+  "updatedAt": "2026-12-20T00:03:30.372+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -11,7 +11,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보]초 기 초 화장품으로 12월 20일 방송에서 대용량 이상 무료 6병 행사를 하고, 전도연님이 광고 모델로 활동한 이 브랜드는 무엇일까요?✨",
+        "answer": "세포랩",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-20T00:03:30.371+09:00"
+      }
+    ],
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
