@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T04:05:28.397+09:00",
+  "updatedAt": "2026-12-20T07:03:28.237+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -132,7 +132,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "정제된 설탕 섭취는 혈당을 빠르게 올릴 수 있다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-20T07:03:28.236+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
