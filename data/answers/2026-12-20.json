@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T08:20:26.928+09:00",
+  "updatedAt": "2026-12-20T08:25:30.806+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,10 +53,10 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "주행거리가 짧은 운전자는 보험료 할인이나 환급 대상이 될 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-20T00:13:11.943+09:00"
       }
     ],
@@ -162,6 +162,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-20T07:03:28.236+09:00"
+      },
+      {
+        "question": "성인의 오다리는 스트레칭과 마사지만 꾸준히 해도 뼈의 각도가 바뀐다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-20T08:25:30.805+09:00"
       }
     ],
     "skstoa": [],
