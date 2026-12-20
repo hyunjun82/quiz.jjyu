@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T04:10:38.015+09:00",
+  "updatedAt": "2026-12-21T05:16:56.820+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -141,7 +141,7 @@
     "doctornow": [
       {
         "question": "화폐상 습진은 동전 모양 반점이 특징이다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-21T00:01:51.327+09:00"
