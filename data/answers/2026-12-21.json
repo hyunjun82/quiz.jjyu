@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T08:00:18.262+09:00",
+  "updatedAt": "2026-12-21T08:03:04.648+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -50,7 +50,15 @@
         "publishedAt": "2026-12-21T04:05:36.197+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (1회차)",
+        "answer": "군만두",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T08:03:04.647+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "자동차보험 할인 특약은 보험사마다 적용 조건과 할인율이 다를 수 있다.",
