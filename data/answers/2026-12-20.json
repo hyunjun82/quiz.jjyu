@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T16:00:15.966+09:00",
+  "updatedAt": "2026-12-20T21:01:21.142+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,6 +71,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-20T12:05:36.702+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "식용유",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T21:01:21.141+09:00"
       }
     ],
     "kakaobank-ox": [
@@ -255,6 +262,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-20T11:02:44.562+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 20시 (3회차)",
+        "answer": "3, X, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T21:01:21.141+09:00"
       }
     ],
     "moneywalk": [
@@ -284,7 +298,15 @@
         "publishedAt": "2026-12-20T00:00:44.879+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 애플",
+        "answer": "개인정보",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-20T21:01:21.141+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
