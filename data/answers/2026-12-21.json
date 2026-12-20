@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T00:03:32.779+09:00",
+  "updatedAt": "2026-12-21T00:04:05.864+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -75,7 +75,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "치매에는 알츠하이머병으로 인해 발생하는 질환이다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-21T00:04:05.864+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "철학을 제대로 알면 무엇이 바뀔까요?",
