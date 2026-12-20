@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T01:06:09.569+09:00",
+  "updatedAt": "2026-12-21T01:16:22.301+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,6 +19,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-21T00:09:07.318+09:00"
+      },
+      {
+        "question": "삼성 라이온즈와 2027시즌 아시아쿼터로 계약한 좌완투수 잭 오러클린의 국적은?",
+        "answer": "호주",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T01:16:22.300+09:00"
       }
     ],
     "kakaobank": [],
