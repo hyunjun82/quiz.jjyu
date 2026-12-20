@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T00:01:51.327+09:00",
+  "updatedAt": "2026-12-21T00:03:32.779+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,7 +19,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보]지역경제 활성화를 위해 도입된 고향사랑 기부 제도 12월 H.Point에서 고향사랑기부를 하면 3만원 상당의 답례품과 함께H.Point 2만P를 받을 수 있습니다.고향사랑기부 시 얼마를 기부하면 혜택을 받을 수 있을까요?",
+        "answer": "10만원",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-21T00:03:32.779+09:00"
+      }
+    ],
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
@@ -57,7 +65,15 @@
     "harim-real": [],
     "woori-festa": [],
     "bitbunny-ox": [],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "4, 1, 3",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T00:03:32.779+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
