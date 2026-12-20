@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T00:00:10.176+09:00",
+  "updatedAt": "2026-12-21T00:00:46.609+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -28,7 +28,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "혈압을 정확히 재려면 \"하지 말아야 할 실수\"를 잘 알고 있어야 해요. 다음 중 혈압 측정을 방해하는 실수가 아닌 것 무엇일까요?",
+        "answer": "말을 하지 않는다",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-21T00:00:46.609+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -44,7 +52,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "철학을 제대로 알면 무엇이 바뀔까요?",
+        "answer": "삶의 방식",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-21T00:00:46.609+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
