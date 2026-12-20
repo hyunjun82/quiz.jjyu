@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T05:53:14.013+09:00",
+  "updatedAt": "2026-12-21T05:58:21.648+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -91,7 +91,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T05:58:21.647+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "세금을 매기는 대상인 소득에서 신용카드 사용액 등 일정 금액을 빼 세금을 줄이는 것을 무엇이라고 할까요?",
@@ -138,7 +146,15 @@
         "publishedAt": "2026-12-21T00:00:46.609+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "like/help, like/learn, like/share",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T05:58:21.648+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
