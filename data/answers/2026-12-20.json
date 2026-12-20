@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T10:01:50.373+09:00",
+  "updatedAt": "2026-12-20T10:03:33.533+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월20일",
+        "answer": "3번 CU 모바일상품권 2만원권",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-20T10:03:33.531+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
