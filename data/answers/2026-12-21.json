@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T04:03:20.294+09:00",
+  "updatedAt": "2026-12-21T04:05:36.198+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -26,6 +26,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-21T01:16:22.300+09:00"
+      },
+      {
+        "question": "슈퍼SOL에서 국내ETF 종목을 거래량 순으로 조회할 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-21T04:05:36.197+09:00"
       }
     ],
     "kakaobank": [],
@@ -88,13 +95,21 @@
         "publishedAt": "2026-12-21T01:06:09.568+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "하나은행 K리그1 2026 시즌에서 17골을 기록하며 득점왕에 오른 울산 HD FC 소속 외국인 선수는 누구일까요?",
+        "answer": "① 야고",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-21T04:05:36.197+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "내가 낸 세금 중 돌려받을 수 있는 세금이 있는지 하나원큐 놀이터에서도 확인할 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-21T00:14:23.658+09:00"
       }
     ],
@@ -137,10 +152,10 @@
     "woori-festa": [],
     "bitbunny-ox": [
       {
-        "question": "비트버니 OX 퀴즈",
+        "question": "신용카드 현금서비스는 이자나 수수료 없이 돈을 빌려 쓰는 서비스예요.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-21T00:16:06.267+09:00"
       }
     ],
