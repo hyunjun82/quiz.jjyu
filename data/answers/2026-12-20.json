@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T12:05:36.703+09:00",
+  "updatedAt": "2026-12-20T12:18:00.104+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -209,7 +209,7 @@
     "doctornow": [
       {
         "question": "독감에는 항생제가 효과가 없다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-20T00:02:58.310+09:00"
