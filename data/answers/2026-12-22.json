@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T04:02:42.021+09:00",
+  "updatedAt": "2026-12-22T04:10:59.153+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -28,17 +28,17 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "산타가 크리스마스 선물로 달콤한 케이크를 드려요! 이 케이크의 브랜드는 어디일까요?",
         "answer": "투썸",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-22T00:07:31.389+09:00"
       },
       {
         "question": "2027 시즌을 앞두고 미국 본토에서 1차 스프링캠프를 진행할 예정인 KBO 구단은 두 곳입니다. LG 트윈스 외 나머지 한 곳은 어디일까요?",
-        "answer": "SSG",
+        "answer": "SSG 랜더스",
         "note": "",
-        "source": "blog",
+        "source": "apptech",
         "publishedAt": "2026-12-22T01:16:36.747+09:00"
       },
       {
@@ -74,7 +74,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "매년 12월 31일 밤, 새해 맞이 대형 ‘볼 드롭(Ball Drop)’ 행사가 열리는 타임스 스퀘어는 어느 도시에 있을까요?",
+        "answer": "③ 뉴욕",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-22T04:10:59.152+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
@@ -92,8 +100,24 @@
       }
     ],
     "kbank": [],
-    "hana-onq": [],
-    "hana-life": [],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 선수가 공을 발로 다루며 상대 수비수를 돌파하는 기술을 무엇이라고 할까요?",
+        "answer": "드리블",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-22T04:10:59.152+09:00"
+      }
+    ],
+    "hana-life": [
+      {
+        "question": "하나원큐 FX마켓에서는 지금 달러를 사는 사람이 많은지 파는 사람이 많은지 확인할 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-22T04:10:59.152+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
