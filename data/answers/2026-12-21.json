@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T20:02:42.667+09:00",
+  "updatedAt": "2026-12-21T20:19:34.607+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -183,6 +183,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-21T12:02:59.106+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (4회차)",
+        "answer": "매연",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T20:19:34.604+09:00"
       }
     ],
     "kakaobank-ox": [
