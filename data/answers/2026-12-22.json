@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T00:01:13.195+09:00",
+  "updatedAt": "2026-12-22T00:01:45.343+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -70,7 +70,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "신용카드를 중간에 해지하면 남은 기간만큼 연회비 일부를 돌려받을 수 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-22T00:01:45.342+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
