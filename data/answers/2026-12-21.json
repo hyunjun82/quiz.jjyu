@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T08:05:15.406+09:00",
+  "updatedAt": "2026-12-21T09:30:12.380+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -52,10 +52,10 @@
     ],
     "kakaobank": [
       {
-        "question": "카카오뱅크 AI 이모지 퀴즈 (1회차)",
+        "question": "08:00 음식 관련 이모지 보고 퀴즈 풀기",
         "answer": "군만두",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-21T08:03:04.647+09:00"
       }
     ],
