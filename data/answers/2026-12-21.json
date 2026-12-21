@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T18:00:18.746+09:00",
+  "updatedAt": "2026-12-21T18:00:56.429+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -102,6 +102,27 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-21T18:00:18.742+09:00"
+      },
+      {
+        "question": "WON뱅킹에서 트리 꾸미기 미션을 수행하면 자동으로 크리스마스 OO 응모가 된다. OO에 들어갈 말은?(초성힌트 : ㅅㅁ)",
+        "answer": "선물",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T18:00:56.422+09:00"
+      },
+      {
+        "question": "이벤트 내 오늘 OO 확인만 하면 금 1돈 경품에 응모된다. OO에 들어갈 말은?(초성힌트 : ㅇㅅ)",
+        "answer": "운세",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T18:00:56.422+09:00"
+      },
+      {
+        "question": "WONPLAY에서 게임을 하면 OOO 2 경품에 당첨될 기회를 얻는다. OOO에 들어갈 단어는?(초성힌트: ㅅㅇㅊ)",
+        "answer": "스위치",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T18:00:56.422+09:00"
       }
     ],
     "shinhan-sol": [
