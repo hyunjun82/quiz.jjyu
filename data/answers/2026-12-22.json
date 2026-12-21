@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T01:16:36.748+09:00",
+  "updatedAt": "2026-12-22T03:53:37.781+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -85,7 +85,7 @@
       },
       {
         "question": "동지는 일년 중 밤이 가장 길고 낮이 가장 짧은 달이다라는 설명이 맞는지 묻는 문제",
-        "answer": "O",
+        "answer": "O(그렇다)",
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-22T00:07:31.389+09:00"
