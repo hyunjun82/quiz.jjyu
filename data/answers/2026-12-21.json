@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:06:51.765+09:00",
+  "updatedAt": "2026-12-21T10:08:30.839+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -60,6 +60,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-21T10:06:51.763+09:00"
+      },
+      {
+        "question": "금융인증서 혜택라운지에서는 이번 금융인증서 연말연시 감사 이벤트 외에도 다양한 이벤트와 'OO OOO'를 상시 진행하는데 여기서 'OO OOO'는 무엇일까요? (힌트 : ㅈㄱ ㅊㄹㅈ)",
+        "answer": "주간챌린지",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T10:08:30.835+09:00"
       }
     ],
     "shinhan-sol": [
@@ -106,10 +113,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월21일",
+        "question": "KB Pay 쇼핑 락토핏 골드·코어 구매 시 추가 10% 쿠폰과 함께 증정되는 사은품은 무엇일까요?",
         "answer": "헬씨칸바이탈",
         "note": "",
-        "source": "blog",
+        "source": "daviya",
         "publishedAt": "2026-12-21T10:03:34.130+09:00"
       }
     ],
