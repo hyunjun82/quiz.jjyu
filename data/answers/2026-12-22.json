@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T00:07:31.389+09:00",
+  "updatedAt": "2026-12-22T00:31:00.054+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -99,10 +99,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "사후피임약은 빨리 먹을수록 피임 효과가 높다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-22T00:03:56.681+09:00"
       }
     ],
