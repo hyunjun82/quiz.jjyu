@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T04:10:59.153+09:00",
+  "updatedAt": "2026-12-22T05:57:49.326+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -50,7 +50,15 @@
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T05:57:49.325+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
@@ -135,7 +143,15 @@
         "publishedAt": "2026-12-22T04:02:42.020+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "told/you, warned/before, mentioned/yesterday",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T05:57:49.325+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [],
     "skstoa": [],
