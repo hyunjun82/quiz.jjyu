@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T06:08:06.148+09:00",
+  "updatedAt": "2026-12-22T06:53:52.654+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -176,7 +176,15 @@
       }
     ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "담 걸린 부위는 세게 주무르고 눌러야 더 빨리 풀린다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-22T06:53:52.653+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
