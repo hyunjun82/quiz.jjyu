@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T18:10:31.731+09:00",
+  "updatedAt": "2026-12-21T18:23:29.197+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -428,7 +428,15 @@
         "publishedAt": "2026-12-21T00:00:46.609+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 애플",
+        "answer": "개인정보",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T18:23:29.195+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
