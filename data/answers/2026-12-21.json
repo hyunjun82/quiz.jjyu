@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T11:11:59.407+09:00",
+  "updatedAt": "2026-12-21T11:13:41.748+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -323,7 +323,15 @@
         "publishedAt": "2026-12-21T11:11:59.404+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T11:13:41.746+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "치매에는 알츠하이머병으로 인해 발생하는 질환이다?",
