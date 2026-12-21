@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:03:34.134+09:00",
+  "updatedAt": "2026-12-21T10:05:13.405+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -134,7 +134,15 @@
         "publishedAt": "2026-12-21T00:16:06.267+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "100",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T10:05:13.403+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "퇴직연금 운용수익률은 확인하지 않아도 된다.",
@@ -232,7 +240,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "무료배송",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-21T10:05:13.403+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
