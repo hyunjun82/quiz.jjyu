@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:09:38.902+09:00",
+  "updatedAt": "2026-12-21T10:20:00.970+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -74,6 +74,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-21T10:09:38.898+09:00"
+      },
+      {
+        "question": "OOOOO 혜택라운지에서는 OOOOO를 사용하고 다양한 상품을 받아갈 수 있습니다. 여기서 OOOOO는 무엇일까요? (힌트 : ㄱㅇㅇㅈㅅ)",
+        "answer": "금융인증서 / 연말연시 / 주간챌린지",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-21T10:20:00.965+09:00"
       }
     ],
     "shinhan-sol": [
