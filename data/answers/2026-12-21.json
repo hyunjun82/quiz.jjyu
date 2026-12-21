@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:01:55.000+09:00",
+  "updatedAt": "2026-12-21T10:03:34.134+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -97,7 +97,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "KB Pay 오늘의 퀴즈 / KB스타뱅킹 스타퀴즈 12월21일",
+        "answer": "헬씨칸바이탈",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-21T10:03:34.130+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [
       {
