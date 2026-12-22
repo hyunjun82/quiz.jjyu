@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T11:08:18.513+09:00",
+  "updatedAt": "2026-12-22T11:10:05.806+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -308,7 +308,15 @@
         "publishedAt": "2026-12-22T11:08:18.512+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T11:10:05.805+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "요잇의 서비스는 무료로 이용할 수 있다?",
