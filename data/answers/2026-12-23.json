@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T08:07:43.393+09:00",
+  "updatedAt": "2026-12-23T08:19:53.466+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -186,7 +186,7 @@
     "doctornow": [
       {
         "question": "이소티논 복용 중에는 금주가 권장된다.",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-23T00:02:13.712+09:00"
