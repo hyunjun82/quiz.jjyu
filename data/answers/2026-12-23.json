@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T06:52:44.094+09:00",
+  "updatedAt": "2026-12-23T06:57:52.710+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -53,10 +53,10 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "카카오뱅크에서는 여러 보험사 보험료를 한 번에 확인하고 혜택 조건도 볼 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-23T00:12:55.364+09:00"
       }
     ],
@@ -154,10 +154,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "이소티논 복용 중에는 금주가 권장된다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-23T00:02:13.712+09:00"
       }
     ],
