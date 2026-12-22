@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T00:03:20.030+09:00",
+  "updatedAt": "2026-12-23T00:04:15.311+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,7 +12,15 @@
         "publishedAt": "2026-12-23T00:00:30.728+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "answer": "사일런트 소셜링",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T00:04:15.311+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
@@ -81,7 +89,15 @@
         "publishedAt": "2026-12-23T00:01:40.190+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "3, O, 1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T00:04:15.311+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
