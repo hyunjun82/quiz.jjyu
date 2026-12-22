@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T01:21:39.154+09:00",
+  "updatedAt": "2026-12-23T06:06:55.668+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -76,7 +76,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "등굣길그리기 게임은 몇 초 동안 그림을 완성해야 성공일까요?",
+        "answer": "③ 7초",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-23T06:06:55.667+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "안정적인 자산으로 노후를 준비하는 60세 이상을 OO시니어라고 한다.",
@@ -94,13 +102,21 @@
       }
     ],
     "kbank": [],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 페널티킥을 차는 지점은 골라인 중앙으로부터 몇 m 떨어져 있을까요?",
+        "answer": "④ 11m",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-23T06:06:55.667+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐 스포츠 콘텐츠는 축구Play만 제공하고 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-23T00:16:18.044+09:00"
       }
     ],
