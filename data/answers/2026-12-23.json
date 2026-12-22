@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T06:06:55.668+09:00",
+  "updatedAt": "2026-12-23T06:52:32.826+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,6 +41,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-23T01:16:29.626+09:00"
+      },
+      {
+        "question": "삼삼오락실에서 응모권으로 뽑을 수 있는 최대 포인트는 1만P이다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-23T06:52:32.825+09:00"
       }
     ],
     "kakaobank": [],
@@ -132,7 +139,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "얼어 버린 손발가락은 손으로 문질러 녹이는 게 좋다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-23T06:52:32.825+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
