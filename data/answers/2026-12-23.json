@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T06:57:52.710+09:00",
+  "updatedAt": "2026-12-23T07:03:00.421+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -127,7 +127,15 @@
         "publishedAt": "2026-12-23T00:16:18.044+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T07:03:00.420+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
@@ -146,6 +154,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-23T06:52:32.825+09:00"
+      },
+      {
+        "question": "고강도 운동은 항상 건강에 좋다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T07:03:00.420+09:00"
       }
     ],
     "skstoa": [],
