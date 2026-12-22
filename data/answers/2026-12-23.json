@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T00:00:58.929+09:00",
+  "updatedAt": "2026-12-23T00:03:20.030+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -19,8 +19,24 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
-    "bitbunny": [],
+    "hpoint": [
+      {
+        "question": "[홍보]대화면을 펼쳐 태블릿처럼 사용할 수 있으면서도 휴대성을 고려한 갤럭시 Z 폴드8!완전히 새로워진 디자인으로 세상에서 가장 가벼운 폴더블입니다.삼성 갤럭시 Z폴드8의 무게는 몇 g일까요?",
+        "answer": "201g",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T00:03:20.030+09:00"
+      }
+    ],
+    "bitbunny": [
+      {
+        "question": "OOOOOOO이란, 경기가 가라앉아 실업이 늘어나는 가운데 물가는 오히려 계속 오르는 현상이에요.",
+        "answer": "스태그플레이션",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T00:01:07.484+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -28,7 +44,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-23T00:01:07.484+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -36,15 +60,39 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T00:02:13.712+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "보험에 가입할 때 앓았던 병을 사실대로 알리지 않아도 보험금 지급에는 아무 영향이 없어요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T00:01:40.190+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "이 책의 주인공 이름은?",
+        "answer": "류시온",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T00:01:07.484+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
