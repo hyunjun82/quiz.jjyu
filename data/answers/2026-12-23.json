@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T00:04:15.311+09:00",
+  "updatedAt": "2026-12-23T00:04:48.928+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -99,7 +99,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "뇌혈관성 질환의 증상으로는 발음의 변화가 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-23T00:04:48.927+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 주인공 이름은?",
