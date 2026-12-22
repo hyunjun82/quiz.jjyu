@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T10:06:11.212+09:00",
+  "updatedAt": "2026-12-22T10:07:19.738+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -133,7 +133,15 @@
         "publishedAt": "2026-12-22T00:01:13.195+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "보상",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T10:07:19.737+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "매년 12월 31일 밤, 새해 맞이 대형 ‘볼 드롭(Ball Drop)’ 행사가 열리는 타임스 스퀘어는 어느 도시에 있을까요?",
@@ -238,7 +246,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "무료배송",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T10:07:19.737+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
