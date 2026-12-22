@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T10:01:56.779+09:00",
+  "updatedAt": "2026-12-22T10:06:11.212+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -104,6 +104,13 @@
         "note": "",
         "source": "bizwnews",
         "publishedAt": "2026-12-22T10:01:56.778+09:00"
+      },
+      {
+        "question": "‘선택은 내가 선물은 KB Pay가!’ 이벤트의 CU 모바일 상품권 금액은?",
+        "answer": "3만원 버드에서 AI로 생성한 답이에요.",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-22T10:06:11.210+09:00"
       }
     ],
     "cashdoc": [],
