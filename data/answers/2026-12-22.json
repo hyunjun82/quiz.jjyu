@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T15:02:25.659+09:00",
+  "updatedAt": "2026-12-22T18:32:09.111+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -356,7 +356,15 @@
         "publishedAt": "2026-12-22T00:00:36.677+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 세브란스에이투",
+        "answer": "검사",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-22T18:32:09.110+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
