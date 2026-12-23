@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:22:33.869+09:00",
+  "updatedAt": "2026-12-24T00:35:57.952+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -117,10 +117,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "빙판길에선 주머니에 손을 넣고 걷는 게 안전하다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-24T00:02:12.134+09:00"
       }
     ],
