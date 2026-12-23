@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T01:11:23.772+09:00",
+  "updatedAt": "2026-12-24T07:02:49.145+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -133,7 +133,15 @@
       }
     ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "체중 감소를 위해 아침을 건너뛰는 것은 효과적이다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-24T07:02:49.144+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
