@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T08:19:53.466+09:00",
+  "updatedAt": "2026-12-23T10:09:05.947+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "아직 늦지 않았어요! 10만원 기부로 세액공제에 답례품 혜택까지 챙길 수 있는 '고향OO기부'! 빈칸에 들어갈 단어는 무엇일까요?",
+        "answer": "사랑",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-23T10:09:05.946+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
