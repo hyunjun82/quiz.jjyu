@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:00:31.477+09:00",
+  "updatedAt": "2026-12-24T00:01:07.888+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -20,7 +20,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOOO란, 정부가 기업마다 온실가스를 내보낼 수 있는 허용량을 할당하고 남거나 모자란 양을 시장에서 사고팔게 하는 제도예요.",
+        "answer": "배출권거래제",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-24T00:01:07.888+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -28,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-24T00:01:07.888+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -44,7 +60,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "이 책의 저자는?",
+        "answer": "이문건",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-24T00:01:07.888+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
