@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T08:02:27.468+09:00",
+  "updatedAt": "2026-12-24T08:03:04.408+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -50,7 +50,15 @@
         "publishedAt": "2026-12-24T07:13:03.864+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "매주문",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-24T08:03:04.407+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "만 14세 이상이면 카카오뱅크 카드를 Apple Pay에 등록해 이용할 수 있다.",
