@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T07:02:49.145+09:00",
+  "updatedAt": "2026-12-24T07:13:03.865+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -26,6 +26,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-24T01:11:23.771+09:00"
+      },
+      {
+        "question": "신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 총 15만원 상당의 혜택을 받을 수 있다?",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T07:13:03.864+09:00"
       }
     ],
     "kakaobank": [],
@@ -140,6 +147,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-24T07:02:49.144+09:00"
+      },
+      {
+        "question": "갑상선에서 발견된 혹은 대부분 암이다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T07:13:03.864+09:00"
       }
     ],
     "skstoa": [],
