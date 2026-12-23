@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:01:07.888+09:00",
+  "updatedAt": "2026-12-24T00:01:39.800+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -56,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "내 이름으로 몰래 휴대폰이 개통됐는지 조회하고 막을 수 있는 서비스가 있어요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-24T00:01:39.800+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
