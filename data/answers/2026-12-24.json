@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:14:16.318+09:00",
+  "updatedAt": "2026-12-24T00:15:55.593+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -54,7 +54,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-24T00:15:55.593+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
