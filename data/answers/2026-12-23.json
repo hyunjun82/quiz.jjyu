@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T13:27:13.814+09:00",
+  "updatedAt": "2026-12-23T14:01:07.114+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -225,7 +225,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "무료배송",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T14:01:07.111+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
@@ -256,6 +264,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-23T00:04:15.311+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "3, 3, 1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-23T14:01:07.111+09:00"
       }
     ],
     "moneywalk": [],
