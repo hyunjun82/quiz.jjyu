@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T00:35:57.952+09:00",
+  "updatedAt": "2026-12-24T01:11:23.772+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -14,20 +14,27 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "신한 슈퍼SOL 신규 가입하고 받을 수 있는 포인트는 얼마일까요?",
         "answer": "1만 포인트",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-24T00:07:24.624+09:00"
+      },
+      {
+        "question": "FA 선수가 원래 소속팀과 계약한 뒤 곧바로 다른 팀으로 옮기는 이적 방식은 무엇일까요?",
+        "answer": "사인 앤드 트레이드",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T01:11:23.771+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "만 14세 이상이면 카카오뱅크 카드를 Apple Pay에 등록해 이용할 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-24T00:14:16.318+09:00"
       }
     ],
@@ -56,19 +63,19 @@
     "kakaopay": [],
     "nh-allone": [
       {
-        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "question": "북반구가 동지일 때 남반구는 하지에 해당한다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-24T00:15:55.593+09:00"
       }
     ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
+        "question": "집을 선택할 때 익숙한 동네부터 알아보는 것 처럼, 자신에게 익숙한 대상이나 환경을 선호하는 심리를 OO성 편향이라고 한다",
         "answer": "2번 친숙",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-24T00:10:58.704+09:00"
       },
       {
@@ -79,14 +86,30 @@
         "publishedAt": "2026-12-24T00:17:35.738+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
+    "kbank": [
+      {
+        "question": "경기 불황기에 고가의 사치품 대신 비교적 저렴한 사치품을 소비하며 만족감을 얻는 현상을 뜻하는 경제 용어는?",
+        "answer": "④ 립스틱 효과",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T01:11:23.772+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 골키퍼가 한 경기 동안 단 한 골도 허용하지 않고 경기를 마치는 것을 무엇이라고 할까요?",
+        "answer": "① 클린시트",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T01:11:23.772+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "크리스마스 이브에 맛있는 간식을 선물하고 싶다면 쿠폰 마켓에서 선물을 사고 캐시백을 받을 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-24T00:22:33.869+09:00"
       }
     ],
