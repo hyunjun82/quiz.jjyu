@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T10:02:46.051+09:00",
+  "updatedAt": "2026-12-24T10:04:28.645+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -52,10 +52,10 @@
     ],
     "kakaobank": [
       {
-        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "question": "이모지 퀴즈(오전 8시 회차) - 쿠팡 와우회원 OOO 배달비 0원",
         "answer": "매주문",
         "note": "",
-        "source": "quizbells",
+        "source": "daviya",
         "publishedAt": "2026-12-24T08:03:04.407+09:00"
       }
     ],
