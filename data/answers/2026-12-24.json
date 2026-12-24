@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T10:08:32.370+09:00",
+  "updatedAt": "2026-12-24T10:10:17.925+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -105,6 +105,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-24T10:02:46.051+09:00"
+      },
+      {
+        "question": "일상 15개 영역의 할인 혜택을 담은 KB PRIME 체크카드! 출시 기념 이벤트의 '혜택 3' 경품이 아닌 것은?",
+        "answer": "포인트리",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-24T10:10:17.924+09:00"
       }
     ],
     "nh-allone": [
