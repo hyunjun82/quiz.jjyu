@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T15:02:11.297+09:00",
+  "updatedAt": "2026-12-24T18:00:42.652+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -32,6 +32,13 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2026-12-24T00:00:31.477+09:00"
+      },
+      {
+        "question": "키움증권 연금저축 첫 거래하면 OOOOOO 또는 ETF 추첨 지급해드려요! 빈칸에 들어갈 말은? (초성힌트: SKㅎㅇㄴㅅ)",
+        "answer": "SK하이닉스",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-24T18:00:42.651+09:00"
       }
     ],
     "shinhan-sol": [
