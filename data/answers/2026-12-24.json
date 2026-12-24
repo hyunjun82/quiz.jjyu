@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T11:07:55.400+09:00",
+  "updatedAt": "2026-12-24T11:23:15.106+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-24T08:02:27.468+09:00"
+      },
+      {
+        "question": "이번 문제는 매월 25일 하25더DAY를 진행 중인 KT의 테이블오더 이름을 묻는다.",
+        "answer": "하이오더",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-24T11:23:15.105+09:00"
       }
     ],
     "cashwalk": [
