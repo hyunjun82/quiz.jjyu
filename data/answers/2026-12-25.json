@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T00:12:43.619+09:00",
+  "updatedAt": "2026-12-25T00:30:58.143+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -101,10 +101,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "자궁내막 용종은 대부분 증상이 없다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-25T00:02:21.628+09:00"
       }
     ],
