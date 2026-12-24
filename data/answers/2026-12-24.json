@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T11:04:30.083+09:00",
+  "updatedAt": "2026-12-24T11:07:55.400+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -273,7 +273,15 @@
         "publishedAt": "2026-12-24T11:04:30.083+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-24T11:07:55.399+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "생선을 먹으면 심장질환 예방에 효과적이다?",
