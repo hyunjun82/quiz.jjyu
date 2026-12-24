@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T00:04:04.439+09:00",
+  "updatedAt": "2026-12-25T00:11:01.740+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,7 +12,15 @@
         "publishedAt": "2026-12-25T00:00:38.906+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "answer": "단골형 빵집",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T00:11:01.740+09:00"
+      }
+    ],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
@@ -39,7 +47,22 @@
     ],
     "kakaopay": [],
     "nh-allone": [],
-    "kb-star": [],
+    "kb-star": [
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
+        "answer": "4. 일본의 황무지 개간권 요구에 반대하는 보안회 회원",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T00:11:01.740+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (2회차)",
+        "answer": "1번 전나무",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T00:11:01.740+09:00"
+      }
+    ],
     "kbank": [],
     "hana-onq": [],
     "hana-life": [],
