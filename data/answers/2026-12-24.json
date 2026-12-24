@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T12:03:16.367+09:00",
+  "updatedAt": "2026-12-24T12:37:36.731+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -253,7 +253,7 @@
     "doctornow": [
       {
         "question": "빙판길에선 주머니에 손을 넣고 걷는 게 안전하다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-24T00:02:12.134+09:00"
