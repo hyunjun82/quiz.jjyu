@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T01:01:31.278+09:00",
+  "updatedAt": "2026-12-25T01:06:39.883+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -14,20 +14,27 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "신한카드 빅데이터연구소의 '빵집 트렌드 분석'에서 '원정형 빵집'과 비교한 빵집의 유형은?",
         "answer": "단골형 빵집",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-25T00:11:01.740+09:00"
+      },
+      {
+        "question": "크리스마스가 포함된 KBO리그 비활동 기간에 야구규약상 금지되는 활동은 무엇일까요?",
+        "answer": "구단 주도 합동훈련",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-25T01:06:39.882+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "카카오뱅크 앱에서 Apple Pay에 카드를 추가하면 카드 정보를 따로 입력하지 않아도 된다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-25T00:12:43.619+09:00"
       }
     ],
@@ -54,7 +61,15 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "크리스마스에 산타클로스 전설의 기원이 된 기독교 성인은 누구일까요?",
+        "answer": "② 성 니콜라스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-25T01:06:39.882+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 한국사 매일 퀴즈 (1회차)",
@@ -71,8 +86,24 @@
         "publishedAt": "2026-12-25T00:11:01.740+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
+    "kbank": [
+      {
+        "question": "붉은색 포엽과 초록색 잎이 특징으로, 크리스마스 장식에 자주 활용되는 식물은?",
+        "answer": "② 포인세티아",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-25T01:06:39.882+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 전·후반 시작 또는 득점 이후 경기장 중앙에서 공을 차 경기를 재개하는 것을 무엇이라고 할까요?",
+        "answer": "④ 킥오프",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-25T01:06:39.882+09:00"
+      }
+    ],
     "hana-life": [
       {
         "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
