@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T01:06:39.883+09:00",
+  "updatedAt": "2026-12-25T01:16:53.284+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -106,10 +106,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "산타할아버지한테 선물은 받지 못하더라도 OX게임에 참여하면 100% 랜덤캐시를 받을 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-25T00:12:43.619+09:00"
       }
     ],
