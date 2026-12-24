@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T00:03:31.036+09:00",
+  "updatedAt": "2026-12-25T00:04:04.439+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -81,9 +81,25 @@
         "publishedAt": "2026-12-25T00:01:48.440+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "1, X, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T00:04:04.439+09:00"
+      }
+    ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "치매 예방 수칙 중 적극적으로 실천해야 할 3가지는 운동, 식사, 독서이다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-25T00:04:04.439+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "『어떻게 죽을 것인가』의 저자이자 전 세계 100만 부 베스트셀러 『체크리스트』를 집필한 저자는?",
