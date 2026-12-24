@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T00:01:15.306+09:00",
+  "updatedAt": "2026-12-25T00:01:48.440+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -56,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "요건을 갖춘 근로자에게 퇴직금을 줄지 말지는 회사가 마음대로 정할 수 있어요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-25T00:01:48.440+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
