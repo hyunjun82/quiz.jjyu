@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T07:45:15.120+09:00",
+  "updatedAt": "2026-12-25T08:03:35.270+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -43,7 +43,15 @@
         "publishedAt": "2026-12-25T01:06:39.882+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "성운",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-25T08:03:35.269+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "카카오뱅크 앱에서 Apple Pay에 카드를 추가하면 카드 정보를 따로 입력하지 않아도 된다.",
