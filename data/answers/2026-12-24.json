@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T18:00:42.652+09:00",
+  "updatedAt": "2026-12-24T18:40:02.126+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -335,7 +335,15 @@
         "publishedAt": "2026-12-24T00:01:07.888+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 펨퍼스",
+        "answer": "통기성",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-24T18:40:02.125+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
