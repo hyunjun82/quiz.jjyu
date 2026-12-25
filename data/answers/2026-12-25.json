@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:04:12.573+09:00",
+  "updatedAt": "2026-12-25T11:12:17.673+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -225,7 +225,7 @@
     "doctornow": [
       {
         "question": "자궁내막 용종은 대부분 증상이 없다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-25T00:02:21.628+09:00"
