@@ -1,8 +1,23 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T01:15:46.596+09:00",
+  "updatedAt": "2026-12-26T04:12:35.592+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "파테크 드라이기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "유닉스 고데기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
+      }
+    ],
     "cashwalk": [
       {
         "question": "1.15kg 대용량 알룰로스가 병당 9,428원? ~ 캐시딜 키토선생 연말 빅세일 종료 임박·10% 쿠폰까지 당신의 행복을 찾아줄 프리미엄 원료의 OOO O, 리얼마이즈 알룰로스를 만나보세요! OOOO은 무엇일까요? (초성힌트 : ㄱㄱㅎㄷ)",
@@ -26,6 +41,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-26T01:15:46.595+09:00"
+      },
+      {
+        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (3회차)",
+        "answer": "오전 6시 ~ 오전 10시",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
       }
     ],
     "kakaobank": [],
@@ -69,6 +91,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-26T01:05:36.902+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "1. 안중근",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
       }
     ],
     "kbank": [
@@ -115,7 +144,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
@@ -128,7 +165,15 @@
         "publishedAt": "2026-12-26T00:02:04.140+09:00"
       }
     ],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "3, 2, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T04:12:35.590+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [
       {
