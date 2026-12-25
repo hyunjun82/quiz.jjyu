@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T16:51:44.351+09:00",
+  "updatedAt": "2026-12-25T18:34:10.222+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -292,7 +292,15 @@
         "publishedAt": "2026-12-25T00:00:38.906+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 아이오페",
+        "answer": "디자인",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T18:34:10.221+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
