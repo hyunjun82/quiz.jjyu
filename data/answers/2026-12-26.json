@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T00:01:31.769+09:00",
+  "updatedAt": "2026-12-26T00:02:04.141+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -56,7 +56,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "가족카드로 쓴 금액은 카드를 신청한 본인회원이 갚아야 해요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-26T00:02:04.140+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
