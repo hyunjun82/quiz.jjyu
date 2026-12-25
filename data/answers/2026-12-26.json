@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T08:02:48.224+09:00",
+  "updatedAt": "2026-12-26T08:03:25.459+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -135,7 +135,15 @@
         "publishedAt": "2026-12-26T01:15:46.596+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T08:03:25.459+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
@@ -145,7 +153,15 @@
         "publishedAt": "2026-12-26T00:01:31.769+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "get/hug, could/hug, rather/alone",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-26T08:03:25.459+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
