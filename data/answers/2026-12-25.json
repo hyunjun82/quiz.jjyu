@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T11:12:17.673+09:00",
+  "updatedAt": "2026-12-25T12:05:48.019+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -78,10 +78,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "'KB Pay 첫만남 기념' 이벤트에서 최초 신규가입 고객에게 제공하는 혜택은 무엇일까요?",
         "answer": "1번 메가MGC커피(HOT) 아메리카노",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-25T10:02:34.656+09:00"
       }
     ],
