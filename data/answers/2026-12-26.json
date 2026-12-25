@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T01:05:36.903+09:00",
+  "updatedAt": "2026-12-26T01:15:46.596+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -12,9 +12,32 @@
         "publishedAt": "2026-12-26T00:01:31.769+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "2026년 12월 KT 위즈가 총액 100만 달러에 영입을 발표한 메이저리그 올스타 출신 우완 투수는 누구일까요?",
+        "answer": "마이클 로렌젠",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-26T01:15:46.595+09:00"
+      },
+      {
+        "question": "CU 매장에서 신한 슈퍼SOL/SOL페이로 결제 시, get 핫아메리카노L 500원 할인 혜택을 받을 수 있는 타임할인 운영 시간은 언제일까요?",
+        "answer": "오전 7시 ~ 오전 11시",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T01:15:46.595+09:00"
+      }
+    ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "Apple Pay로 결제하면 카카오뱅크 체크카드도 할부 결제를 할 수 있다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T01:15:46.595+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [],
@@ -48,9 +71,33 @@
         "publishedAt": "2026-12-26T01:05:36.902+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
-    "hana-life": [],
+    "kbank": [
+      {
+        "question": "영국과 캐나다 등에서 크리스마스 다음 날인 12월 26일을 부르는 명칭은?",
+        "answer": "① 박싱데이",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T01:15:46.596+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 측면에 있는 선수가 상대 골문 앞으로 공을 띄워 보내는 패스를 무엇이라고 할까요?",
+        "answer": "② 크로스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T01:15:46.595+09:00"
+      }
+    ],
+    "hana-life": [
+      {
+        "question": "하나원큐의 AI 연금투자솔루션은 연금 수령 목표에 맞춰 투자와 인출 전략을 제안한다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T01:15:46.596+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
