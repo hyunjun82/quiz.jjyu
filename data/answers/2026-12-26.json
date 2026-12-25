@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T04:12:35.592+09:00",
+  "updatedAt": "2026-12-26T07:03:09.221+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -139,7 +139,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "커피는 항상 수분을 빼앗는다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-26T07:03:09.221+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
