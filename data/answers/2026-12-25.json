@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T09:05:15.866+09:00",
+  "updatedAt": "2026-12-25T10:02:34.657+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "answer": "1번 메가MGC커피(HOT) 아메리카노",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T10:02:34.656+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
@@ -188,7 +196,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "무료배송",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T10:02:34.656+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
