@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T18:34:10.222+09:00",
+  "updatedAt": "2026-12-25T20:16:05.754+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,6 +71,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-25T12:06:58.834+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "습도",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T20:16:05.753+09:00"
       }
     ],
     "kakaobank-ox": [
@@ -271,6 +278,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-25T16:51:44.348+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 20시 (4회차)",
+        "answer": "2, 4, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-25T20:16:05.753+09:00"
       }
     ],
     "moneywalk": [],
