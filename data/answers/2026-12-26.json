@@ -1,9 +1,17 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T00:00:56.053+09:00",
+  "updatedAt": "2026-12-26T00:01:31.769+09:00",
   "answers": {
     "toss-lucky": [],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "1.15kg 대용량 알룰로스가 병당 9,428원? ~ 캐시딜 키토선생 연말 빅세일 종료 임박·10% 쿠폰까지 당신의 행복을 찾아줄 프리미엄 원료의 OOO O, 리얼마이즈 알룰로스를 만나보세요! OOOO은 무엇일까요? (초성힌트 : ㄱㄱㅎㄷ)",
+        "answer": "건강한당",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-26T00:01:31.769+09:00"
+      }
+    ],
     "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
@@ -12,7 +20,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOO란, 실직 등으로 연금 보험료를 내지 못했던 기간의 보험료를 나중에 내고 그 기간을 가입기간으로 인정받는 제도예요.",
+        "answer": "추후납부",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-26T00:01:31.769+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -20,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-26T00:01:31.769+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
