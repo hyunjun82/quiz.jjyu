@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T00:00:33.870+09:00",
+  "updatedAt": "2026-12-27T00:01:09.379+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -12,7 +12,15 @@
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOOO란, 특정 상품의 수입이 급증해 국내 산업이 심각한 피해를 볼 때 수입을 일시적으로 제한하는 긴급 조치예요.",
+        "answer": "세이프가드",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-27T00:01:09.379+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
