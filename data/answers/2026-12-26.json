@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T08:03:25.459+09:00",
+  "updatedAt": "2026-12-26T10:03:44.728+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "펫보험 가입 대상이 아닌 것은 무엇일까요?",
+        "answer": "반려새",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-26T10:03:44.727+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
