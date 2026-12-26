@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T08:37:30.288+09:00",
+  "updatedAt": "2026-12-27T08:40:47.312+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,6 +41,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-27T01:05:55.749+09:00"
+      },
+      {
+        "question": "신한 슈퍼SOL 급여클럽+에서 봉투 모으기 미션이 아닌 것은 무엇일까요?",
+        "answer": "③ 신용카드 가입",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-27T08:40:47.310+09:00"
       }
     ],
     "kakaobank": [
