@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T07:53:44.988+09:00",
+  "updatedAt": "2026-12-27T08:03:16.496+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -43,7 +43,15 @@
         "publishedAt": "2026-12-27T01:05:55.749+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "꽃등심",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-27T08:03:16.495+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "Apple Pay에 추가한 카카오뱅크 카드는 해외에서도 별도 설정 없이 쓸 수 있다. (국내 전용 카드 제외)",
