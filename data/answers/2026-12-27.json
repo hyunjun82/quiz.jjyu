@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T00:30:24.725+09:00",
+  "updatedAt": "2026-12-27T00:35:31.085+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -116,10 +116,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "위고비는 냉동 보관해도 괜찮다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-27T00:01:41.732+09:00"
       }
     ],
