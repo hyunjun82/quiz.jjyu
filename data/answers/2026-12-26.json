@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T10:29:45.754+09:00",
+  "updatedAt": "2026-12-26T10:30:22.607+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -48,6 +48,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-26T04:12:35.590+09:00"
+      },
+      {
+        "question": "오늘의 Mini 게임에서 할 수 있는 게임이 아닌 것은?",
+        "answer": "과일 스매시",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-26T10:30:22.607+09:00"
       }
     ],
     "kakaobank": [
