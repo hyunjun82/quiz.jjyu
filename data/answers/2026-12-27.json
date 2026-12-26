@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T01:05:55.750+09:00",
+  "updatedAt": "2026-12-27T07:02:51.783+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -132,7 +132,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "건강한 식단은 과일과 채소를 많이 포함해야 한다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-27T07:02:51.783+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
