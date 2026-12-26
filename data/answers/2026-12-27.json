@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T01:00:49.314+09:00",
+  "updatedAt": "2026-12-27T01:05:55.750+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -29,20 +29,27 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "카드 발급 없이 계좌로 결제할 수 있는 이 서비스의 이름은 무엇일까요?",
         "answer": "오픈뱅킹",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-27T00:05:00.829+09:00"
+      },
+      {
+        "question": "2026시즌 종료 후 FA 계약으로 팀을 옮기지 않은 선수는 누구일까요?",
+        "answer": "양의지",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-27T01:05:55.749+09:00"
       }
     ],
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "Apple Pay에 추가한 카카오뱅크 카드는 해외에서도 별도 설정 없이 쓸 수 있다. (국내 전용 카드 제외)",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-27T00:13:28.886+09:00"
       }
     ],
@@ -95,13 +102,21 @@
         "publishedAt": "2026-12-27T01:00:49.313+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 수비팀 선수가 마지막으로 터치한 공이 득점 없이 골라인을 완전히 넘어갔을 때 주어지는 킥은 무엇일까요?",
+        "answer": "① 코너킥",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-27T01:05:55.749+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "새해에는 내 자녀의 용돈습관을 잘 기를 수 있게 해주는 비법이 담긴 앱이 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-27T00:13:28.886+09:00"
       }
     ],
