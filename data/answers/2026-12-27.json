@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T07:02:51.783+09:00",
+  "updatedAt": "2026-12-27T07:53:44.988+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -130,7 +130,15 @@
         "publishedAt": "2026-12-27T00:01:41.732+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "get/hopes, count/chickens, expectations/high",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T07:53:44.987+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
