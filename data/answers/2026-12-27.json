@@ -1,9 +1,17 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T00:01:09.379+09:00",
+  "updatedAt": "2026-12-27T00:01:41.733+09:00",
   "answers": {
     "toss-lucky": [],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "캐치테이블 앱으로 ~ 포인트를 받기 위한 코드는 무엇일까요? (힌트 : ㅊㅇㅇㅋㅊ)",
+        "answer": "첫예약캐치",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-27T00:01:41.732+09:00"
+      }
+    ],
     "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
@@ -28,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-27T00:01:41.732+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -36,11 +52,27 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T00:01:41.732+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "전기요금은 신용카드로 낼 수 없고 현금이나 계좌이체로만 낼 수 있어요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-27T00:01:41.732+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
