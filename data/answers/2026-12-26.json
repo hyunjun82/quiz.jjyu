@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T11:26:10.890+09:00",
+  "updatedAt": "2026-12-26T11:33:08.665+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -222,10 +222,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "마이코플라즈마는 세포벽이 있는 세균이다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-26T04:12:35.590+09:00"
       }
     ],
