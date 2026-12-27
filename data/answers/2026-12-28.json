@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T01:32:07.792+09:00",
+  "updatedAt": "2026-12-28T06:57:31.108+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -86,10 +86,10 @@
     ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "question": "다음 설명에 대한 O/X 정답으로 올바른 것은? 청산리 전투는 김좌진의 북로 군정서와 홍범도의 대한 독립군 등 독립군 연합 부대가 백운평, 어랑촌 등에서 일본군을 크게 물리친 전투이다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-28T00:07:05.763+09:00"
       },
       {
@@ -139,7 +139,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "심하게 기침만 해도 갈비뼈에 금이 갈 수 있다",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T06:57:31.107+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
