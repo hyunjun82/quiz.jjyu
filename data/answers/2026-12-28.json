@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T00:05:21.748+09:00",
+  "updatedAt": "2026-12-28T00:07:05.763+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -61,6 +61,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-28T00:05:21.748+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-28T00:07:05.763+09:00"
       }
     ],
     "kbank": [],
