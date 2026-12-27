@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T06:57:31.108+09:00",
+  "updatedAt": "2026-12-28T07:02:39.672+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -33,6 +33,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-28T01:06:08.588+09:00"
+      },
+      {
+        "question": "네이버스토어 똑똑하게 쇼핑하세요! 신한SOL페이 쇼핑혜택을 통해 네이버스토어에서 결제하면 제공되는 추가 혜택은?",
+        "answer": "② 결제금액의 1% 포인트 적립",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T07:02:39.670+09:00"
       }
     ],
     "kakaobank": [],
@@ -146,6 +153,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-28T06:57:31.107+09:00"
+      },
+      {
+        "question": "충분한 잠은 체중 관리에도 영향을 줄 수 있다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-28T07:02:39.671+09:00"
       }
     ],
     "skstoa": [],
