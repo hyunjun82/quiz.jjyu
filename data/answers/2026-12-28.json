@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T00:35:36.432+09:00",
+  "updatedAt": "2026-12-28T01:06:08.589+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -21,11 +21,18 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 받을 수 있는 마이신한포인트는 얼마일까요?",
         "answer": "2만P",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-28T00:03:39.910+09:00"
+      },
+      {
+        "question": "일본 프로야구 센트럴리그 소속 구단이 아닌 곳은 어디일까요?",
+        "answer": "닛폰햄 파이터스",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T01:06:08.588+09:00"
       }
     ],
     "kakaobank": [],
@@ -36,6 +43,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-28T00:14:23.029+09:00"
+      },
+      {
+        "question": "Apple Pay로 결제한 건은 실물 카드를 가져가도 취소할 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T01:06:08.587+09:00"
       }
     ],
     "ok-cashbag": [],
@@ -61,13 +75,21 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "같은 금액의 퇴직연금이라도 어떻게 운용하느냐에 따라 나중에 받는 금액이 달라질 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T01:06:08.588+09:00"
+      }
+    ],
     "kb-star": [
       {
-        "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
+        "question": "12월 28일 KB스타뱅킹 스타퀴즈에서 로봇 기술과 관련된 용어를 묻는 문제",
         "answer": "4번 휴머노이드",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-28T00:05:21.748+09:00"
       },
       {
@@ -78,14 +100,30 @@
         "publishedAt": "2026-12-28T00:07:05.763+09:00"
       }
     ],
-    "kbank": [],
-    "hana-onq": [],
+    "kbank": [
+      {
+        "question": "고객이 구매하려는 상품과 관련된 다른 상품을 함께 구매하도록 유도하는 판매 전략은?",
+        "answer": "② 크로스셀링",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T01:06:08.588+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 한 팀이 5골을 득점하고 2골을 실점했다면 득실차는 얼마일까요?",
+        "answer": "④ +3",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-28T01:06:08.588+09:00"
+      }
+    ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐 놀이터에는 최대 1만 리디포인트를 받을 수 있는 이벤트가 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-28T00:14:23.029+09:00"
       }
     ],
