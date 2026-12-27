@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T11:02:53.772+09:00",
+  "updatedAt": "2026-12-27T11:04:32.467+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -241,9 +241,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-27T11:02:53.771+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 어디까지 해봤니 (3회차)",
+        "answer": "O, 2, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T11:04:32.466+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T11:04:32.466+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "병원에 입원한 상태에서도 장기요양 서비스를 받을 수 있다?",
