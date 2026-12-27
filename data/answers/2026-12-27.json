@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T14:00:18.629+09:00",
+  "updatedAt": "2026-12-27T14:16:20.603+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -223,7 +223,7 @@
     "doctornow": [
       {
         "question": "위고비는 냉동 보관해도 괜찮다",
-        "answer": "X",
+        "answer": "X (아니다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-27T00:01:41.732+09:00"
