@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T14:16:20.603+09:00",
+  "updatedAt": "2026-12-27T19:07:38.397+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -291,7 +291,15 @@
         "publishedAt": "2026-12-27T00:00:33.870+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 우리차",
+        "answer": "자부심",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T19:07:38.397+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
