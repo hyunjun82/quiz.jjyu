@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T08:41:22.294+09:00",
+  "updatedAt": "2026-12-27T10:04:25.004+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,7 +69,15 @@
       }
     ],
     "ok-cashbag": [],
-    "kbpay": [],
+    "kbpay": [
+      {
+        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "answer": "3번 31일",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T10:04:25.003+09:00"
+      }
+    ],
     "cashdoc": [],
     "climate-action": [],
     "hpoint": [
@@ -135,7 +143,15 @@
         "publishedAt": "2026-12-27T00:13:28.886+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T10:04:25.003+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
@@ -172,7 +188,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "베스트",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-27T10:04:25.003+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
