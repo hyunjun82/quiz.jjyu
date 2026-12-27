@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T08:01:52.279+09:00",
+  "updatedAt": "2026-12-28T08:22:14.902+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -59,10 +59,10 @@
     ],
     "kakaobank": [
       {
-        "question": "카카오뱅크 AI 이모지 퀴즈 (1회차)",
+        "question": "08:00 운송수단 이모지 보고 퀴즈 풀기",
         "answer": "플랫폼",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-28T08:01:52.278+09:00"
       }
     ],
