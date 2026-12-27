@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T01:06:08.589+09:00",
+  "updatedAt": "2026-12-28T01:31:38.996+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -98,6 +98,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-28T00:07:05.763+09:00"
+      },
+      {
+        "question": "사람처럼 움직이는 로봇을 무엇이라고 할까요?",
+        "answer": "4번 휴머노이드",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2026-12-28T01:31:38.996+09:00"
       }
     ],
     "kbank": [
