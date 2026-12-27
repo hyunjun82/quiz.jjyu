@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T00:14:23.029+09:00",
+  "updatedAt": "2026-12-28T00:35:36.432+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -108,10 +108,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "칸디다 질염은 곰팡이균이 원인이다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-28T00:01:57.892+09:00"
       }
     ],
