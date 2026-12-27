@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T00:00:14.705+09:00",
+  "updatedAt": "2026-12-28T00:00:50.494+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -35,7 +35,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-28T00:00:50.494+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -51,7 +59,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "『어떻게 죽을 것인가』의 저자이자 전 세계 100만 부 베스트셀러 『체크리스트』를 집필한 저자는?",
+        "answer": "아툴 가완디",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-28T00:00:50.494+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
