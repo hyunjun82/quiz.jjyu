@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T10:04:25.004+09:00",
+  "updatedAt": "2026-12-27T10:08:48.141+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,10 +71,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB Pay 여행 유심사 해외데이터 50% 할인 이벤트는 12월 며칠까지 진행될까요?",
         "answer": "3번 31일",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-27T10:04:25.003+09:00"
       }
     ],
