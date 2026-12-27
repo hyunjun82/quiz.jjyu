@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T08:22:14.902+09:00",
+  "updatedAt": "2026-12-28T08:22:51.085+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -68,18 +68,11 @@
     ],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "Apple Pay로 결제한 건은 실물 카드를 가져가도 취소할 수 있다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-28T00:14:23.029+09:00"
-      },
-      {
-        "question": "Apple Pay로 결제한 건은 실물 카드를 가져가도 취소할 수 있다.",
-        "answer": "O (그렇다)",
-        "note": "",
-        "source": "apptech",
-        "publishedAt": "2026-12-28T01:06:08.587+09:00"
       }
     ],
     "ok-cashbag": [],
