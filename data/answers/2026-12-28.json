@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T00:01:24.007+09:00",
+  "updatedAt": "2026-12-28T00:01:57.892+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -59,11 +59,27 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-28T00:01:57.892+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "자동차세를 한 해 치를 미리 한꺼번에 내면 세금을 깎아줘요.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-28T00:01:57.892+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
