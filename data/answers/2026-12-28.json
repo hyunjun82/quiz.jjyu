@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T07:07:45.751+09:00",
+  "updatedAt": "2026-12-28T07:12:53.310+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -192,7 +192,7 @@
     "doctornow": [
       {
         "question": "칸디다 질염은 곰팡이균이 원인이다",
-        "answer": "O",
+        "answer": "O (그렇다)",
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-28T00:01:57.892+09:00"
