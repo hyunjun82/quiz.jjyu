@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:00:31.566+09:00",
+  "updatedAt": "2026-12-29T00:01:07.980+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -54,7 +54,15 @@
         "publishedAt": "2026-12-29T00:00:31.566+09:00"
       }
     ],
-    "climate-action": [],
+    "climate-action": [
+      {
+        "question": "경기도의 최근 5년간 산불의 원인 중 하나는 담뱃불이며, 산불이 발생하면 이산화탄소의 저장소였던 숲이 배출원으로 바뀔 수 있다.",
+        "answer": "O (그렇다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T00:01:07.979+09:00"
+      }
+    ],
     "hpoint": [],
     "bitbunny": [],
     "kakaopay": [],
@@ -64,7 +72,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-29T00:01:07.979+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
@@ -80,7 +96,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "이 책의 저자가 활약하는 캐릭터는?",
+        "answer": "말자할매",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-29T00:01:07.979+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
