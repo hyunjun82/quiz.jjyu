@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T18:00:12.274+09:00",
+  "updatedAt": "2026-12-28T18:29:12.669+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -393,7 +393,15 @@
         "publishedAt": "2026-12-28T00:00:50.494+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 잘풀리는집",
+        "answer": "얼굴",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-28T18:29:12.663+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
