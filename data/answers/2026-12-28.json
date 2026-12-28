@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T20:04:42.415+09:00",
+  "updatedAt": "2026-12-28T20:06:27.377+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -120,6 +120,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-28T12:05:10.231+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "엽록체",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-28T20:06:27.371+09:00"
       }
     ],
     "kakaobank-ox": [
