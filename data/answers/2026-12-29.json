@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T06:12:01.239+09:00",
+  "updatedAt": "2026-12-29T07:02:45.052+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -200,7 +200,15 @@
       }
     ],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "운동 후 충분한 휴식은 근육 성장을 돕는다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-29T07:02:45.051+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
