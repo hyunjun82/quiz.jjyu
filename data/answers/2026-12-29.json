@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:04:28.641+09:00",
+  "updatedAt": "2026-12-29T00:08:57.541+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -72,7 +72,15 @@
         "publishedAt": "2026-12-29T00:03:23.055+09:00"
       }
     ],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "0000란, 중대한 질병이나 장해 등 약관에서 정한 사유가 생기면 이후 보험료를 내지 않아도 보장이 그대로 유지되는 제도예요.",
+        "answer": "납입면제",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-29T00:08:57.540+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
