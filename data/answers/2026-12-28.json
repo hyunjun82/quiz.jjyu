@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T11:03:41.766+09:00",
+  "updatedAt": "2026-12-28T11:05:26.344+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -303,7 +303,15 @@
         "publishedAt": "2026-12-28T11:03:41.763+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-28T11:05:26.341+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "가까운 거리에 있는 시설이 가장 좋은 선택이다?",
