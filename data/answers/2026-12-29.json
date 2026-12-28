@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:35:47.157+09:00",
+  "updatedAt": "2026-12-29T01:11:17.850+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -40,9 +40,32 @@
         "publishedAt": "2026-12-29T00:00:31.566+09:00"
       }
     ],
-    "shinhan-sol": [],
+    "shinhan-sol": [
+      {
+        "question": "붉은 실밥이 둘러진 흰색 야구공 모양 얼굴로 유명한 미스터 메트를 마스코트로 둔 MLB 구단은?",
+        "answer": "뉴욕 메츠",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      },
+      {
+        "question": "국가별 해외이용 혜택과 편의서비스 등을 안내하는 신한카드 해외 메뉴의 이름은 무엇일까요?",
+        "answer": "해외 혜택",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 후불교통카드 기능을 Apple Pay에 추가해서 쓸 수 있다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [
@@ -82,11 +105,51 @@
       }
     ],
     "kakaopay": [],
-    "nh-allone": [],
-    "kb-star": [],
-    "kbank": [],
-    "hana-onq": [],
-    "hana-life": [],
+    "nh-allone": [
+      {
+        "question": "신라는 삼국 가운데 가장 먼저 불교를 국가적으로 공인한 나라이다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
+    "kb-star": [
+      {
+        "question": "국민연금 가입 기간이 10년 이상이면 지급개시연령 이후부터 평생 매월 받을 수 있는 연금은 무엇일까요?",
+        "answer": "② 노령연금",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
+    "kbank": [
+      {
+        "question": "주식이나 부동산 등 보유 자산의 가치가 상승하면서 소비가 증가하는 경제 현상은?",
+        "answer": "① 부의 효과",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
+    "hana-onq": [
+      {
+        "question": "축구 경기에서 선수가 머리를 이용해 공을 패스하거나 슈팅하는 기술을 무엇이라고 할까요?",
+        "answer": "② 헤딩",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
+    "hana-life": [
+      {
+        "question": "하나원큐에서 개인형퇴직연금(IRP)을 가입하더라도 직장인은 연말정산 시 세액공제 혜택을 전혀 받을 수 없다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
@@ -116,7 +179,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "정기예금 만기일이 지나도 찾지 않으면 처음 약정한 금리가 그대로 계속 적용돼요.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-29T01:11:17.849+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [
