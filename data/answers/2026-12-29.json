@@ -1,8 +1,23 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T05:56:20.872+09:00",
+  "updatedAt": "2026-12-29T06:01:50.861+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "오랄비 전동칫솔",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T06:01:50.859+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "네오젠 볼륨컬 마스카라",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T06:01:50.859+09:00"
+      }
+    ],
     "cashwalk": [
       {
         "question": "키움증권에서는 중개형ISA를 첫 계좌개설하면 현금 00000원을 드립니다.",
@@ -157,7 +172,15 @@
         "publishedAt": "2026-12-29T01:11:17.849+09:00"
       }
     ],
-    "hana-travel": [],
+    "hana-travel": [
+      {
+        "question": "하나원큐 트래블미션",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T06:01:50.859+09:00"
+      }
+    ],
     "monimo": [
       {
         "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
