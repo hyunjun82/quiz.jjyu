@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:03:23.055+09:00",
+  "updatedAt": "2026-12-29T00:04:28.641+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -103,7 +103,15 @@
     "bitbunny-ox": [],
     "adapter": [],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "고기를 잘 먹지 않는데 콜레스테롤이 높을 수 있다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-29T00:04:28.640+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 저자가 활약하는 캐릭터는?",
