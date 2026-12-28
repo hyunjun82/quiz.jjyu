@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T10:02:50.381+09:00",
+  "updatedAt": "2026-12-28T10:10:44.132+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -85,10 +85,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB스타뱅킹에서 재미로 즐길 수 있는 운세 서비스의 이름은?",
         "answer": "운세상점",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-28T10:02:50.380+09:00"
       }
     ],
