@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T00:08:57.541+09:00",
+  "updatedAt": "2026-12-29T00:35:47.157+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -104,7 +104,15 @@
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "타이레놀은 빈속에 먹어도 되는 약이다",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-29T00:35:47.157+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
