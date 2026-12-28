@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T06:01:50.861+09:00",
+  "updatedAt": "2026-12-29T06:12:01.239+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -190,7 +190,15 @@
         "publishedAt": "2026-12-29T00:01:07.979+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "in/middle, tied/up, totally/free",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T06:12:01.239+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [],
     "skstoa": [],
