@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:17:18.923+09:00",
+  "updatedAt": "2026-12-29T19:16:05.247+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -343,7 +343,15 @@
         "publishedAt": "2026-12-29T00:01:07.979+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 조인",
+        "answer": "산란",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T19:16:05.246+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
