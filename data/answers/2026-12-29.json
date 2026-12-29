@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T11:00:17.094+09:00",
+  "updatedAt": "2026-12-29T11:20:25.069+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -149,13 +149,6 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-29T10:07:50.739+09:00"
-      },
-      {
-        "question": "고향사랑기부로 연말정산 준비! 세액공제는 물론 카카오페이포인트 □만P까지 받아요!",
-        "answer": "2",
-        "note": "",
-        "source": "apptech",
-        "publishedAt": "2026-12-29T10:07:50.740+09:00"
       }
     ],
     "nh-allone": [
@@ -252,13 +245,6 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-29T10:11:09.690+09:00"
-      },
-      {
-        "question": "미녹시딜을 바르고 초기에 머리카락이 더 빠지면, 약이 안 맞는다는 뜻이다",
-        "answer": "아니다(X)",
-        "note": "",
-        "source": "daviya",
-        "publishedAt": "2026-12-29T11:00:17.093+09:00"
       }
     ],
     "skstoa": [],
