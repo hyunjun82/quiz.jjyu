@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T10:06:07.903+09:00",
+  "updatedAt": "2026-12-29T10:07:50.740+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -142,7 +142,22 @@
         "publishedAt": "2026-12-29T00:08:57.540+09:00"
       }
     ],
-    "kakaopay": [],
+    "kakaopay": [
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "이구데이",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T10:07:50.739+09:00"
+      },
+      {
+        "question": "카카오페이 퀴즈 타임 (혜택)",
+        "answer": "2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T10:07:50.740+09:00"
+      }
+    ],
     "nh-allone": [
       {
         "question": "신라는 삼국 가운데 가장 먼저 불교를 국가적으로 공인한 나라이다.",
