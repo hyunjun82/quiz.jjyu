@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T20:06:55.894+09:00",
+  "updatedAt": "2026-12-29T20:10:14.895+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,6 +99,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-29T12:03:55.703+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "스콜",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-29T20:10:14.893+09:00"
       }
     ],
     "kakaobank-ox": [
