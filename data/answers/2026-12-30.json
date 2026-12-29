@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T00:09:17.541+09:00",
+  "updatedAt": "2026-12-30T00:10:59.213+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -62,6 +62,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-30T00:05:36.756+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "2. 신간회",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-30T00:10:59.213+09:00"
       }
     ],
     "kbank": [],
