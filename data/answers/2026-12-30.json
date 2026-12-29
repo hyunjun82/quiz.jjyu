@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T00:16:20.397+09:00",
+  "updatedAt": "2026-12-30T00:35:35.770+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -109,10 +109,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "안면 마비 환자는 주로 여름에 늘어난다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2026-12-30T00:01:57.656+09:00"
       }
     ],
