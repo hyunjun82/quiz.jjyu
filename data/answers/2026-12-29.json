@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T10:07:50.740+09:00",
+  "updatedAt": "2026-12-29T10:09:31.489+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -99,10 +99,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB Pay 쇼핑 매일10시 '굿바이 2026' 농협안 심한우 1등급 모음전에서 업진살 400G 가격은?",
         "answer": "3번 29,610원",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2026-12-29T10:06:07.902+09:00"
       }
     ],
