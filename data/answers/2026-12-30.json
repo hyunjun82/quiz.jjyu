@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T00:01:57.656+09:00",
+  "updatedAt": "2026-12-30T00:03:05.724+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -27,7 +27,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보]현대홈쇼핑에서 신선 식품, 리빙 필수템 등을 알뜰하게 구매할 수 있는 현대톡마트 행사가 12월 29일(화)부터 1월 4일 (월)까지 진행됩니다! 이번 행사의 최대 할인율은 몇 %일까요?",
+        "answer": "15%",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-30T00:03:05.724+09:00"
+      }
+    ],
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
