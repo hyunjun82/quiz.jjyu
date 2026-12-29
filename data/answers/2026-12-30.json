@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T08:03:34.147+09:00",
+  "updatedAt": "2026-12-30T08:28:08.192+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -59,10 +59,10 @@
     ],
     "kakaobank": [
       {
-        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "question": "오전 8시 운송수단 이모지가 뜻하는 단어는? (초성 ㄱㅋㅂ)",
         "answer": "급커브",
         "note": "",
-        "source": "quizbells",
+        "source": "daviya",
         "publishedAt": "2026-12-30T08:03:34.146+09:00"
       }
     ],
