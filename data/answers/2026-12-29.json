@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T13:29:23.126+09:00",
+  "updatedAt": "2026-12-29T13:29:59.912+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -163,6 +163,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-29T13:05:50.549+09:00"
+      },
+      {
+        "question": "29CM에서 3일간 열리는 올해 마지막 OOOO는?",
+        "answer": "이구데이",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-29T13:29:59.911+09:00"
       }
     ],
     "nh-allone": [
