@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T13:06:19.500+09:00",
+  "updatedAt": "2026-12-29T13:29:23.126+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -16,6 +16,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-29T06:01:50.859+09:00"
+      },
+      {
+        "question": "로지텍G 연말 특급 행사 최대 □□% 할인 혜택",
+        "answer": "67",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-29T13:29:23.124+09:00"
       }
     ],
     "cashwalk": [
