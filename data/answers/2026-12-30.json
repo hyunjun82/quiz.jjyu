@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T00:03:38.426+09:00",
+  "updatedAt": "2026-12-30T00:04:12.314+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -83,7 +83,15 @@
       }
     ],
     "moneywalk": [],
-    "yoit": [],
+    "yoit": [
+      {
+        "question": "시설을 통해 등급을 받으면 판정 확률이 올라간다?",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-30T00:04:12.314+09:00"
+      }
+    ],
     "yes24": [
       {
         "question": "이 책의 저자는?",
