@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T00:01:23.956+09:00",
+  "updatedAt": "2026-12-31T00:03:03.298+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -57,7 +57,15 @@
     "harim-real": [],
     "woori-festa": [],
     "bitbunny-ox": [],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "4, 2, 4",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T00:03:03.298+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
