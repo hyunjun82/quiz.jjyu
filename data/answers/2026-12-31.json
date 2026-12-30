@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T00:08:25.715+09:00",
+  "updatedAt": "2026-12-31T00:19:48.020+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [
@@ -22,7 +22,15 @@
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T00:19:48.020+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [
@@ -46,7 +54,15 @@
     ],
     "bitbunny": [],
     "kakaopay": [],
-    "nh-allone": [],
+    "nh-allone": [
+      {
+        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "answer": "1번 로버트 번스",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T00:19:48.020+09:00"
+      }
+    ],
     "kb-star": [
       {
         "question": "KB 스타뱅킹 스타퀴즈 (메뉴 > 생활/혜택 > 혜택 > 이벤트) (1회차)",
