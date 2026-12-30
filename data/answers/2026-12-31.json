@@ -1,15 +1,31 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T00:00:48.790+09:00",
+  "updatedAt": "2026-12-31T00:01:23.956+09:00",
   "answers": {
     "toss-lucky": [],
-    "cashwalk": [],
+    "cashwalk": [
+      {
+        "question": "고소하고 깔끔한 맛으로 온 가족이 부담 없이 즐기기 좋은 '컷슬린데일리 보리한잔'은 누적 ㅇㅇ만병 판매 기념 선착순 1,000명에게 본품 1개를 더 증정하는 이벤트를 진행 하고 있습니다. 빈칸에 들어갈 숫자는 무엇일까요?",
+        "answer": "17",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-31T00:01:23.956+09:00"
+      }
+    ],
     "shinhan-sol": [],
     "kakaobank": [],
     "kakaobank-ox": [],
     "ok-cashbag": [],
     "kbpay": [],
-    "cashdoc": [],
+    "cashdoc": [
+      {
+        "question": "공기청정기 정품 필터를 대체할 수 있는 합리적이고 가성비 좋은 선택! 필터모아의 공기청정기 OO필터!빈칸에 들어갈 두 글자는 무엇일까요?",
+        "answer": "호환",
+        "note": "",
+        "source": "gametoc",
+        "publishedAt": "2026-12-31T00:01:23.956+09:00"
+      }
+    ],
     "climate-action": [],
     "hpoint": [],
     "bitbunny": [],
@@ -20,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-31T00:01:23.956+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
