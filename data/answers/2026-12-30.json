@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T15:01:44.430+09:00",
+  "updatedAt": "2026-12-30T18:31:09.968+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -293,7 +293,15 @@
         "publishedAt": "2026-12-30T00:00:52.845+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 칠성사이다",
+        "answer": "일상속",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-30T18:31:09.968+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
