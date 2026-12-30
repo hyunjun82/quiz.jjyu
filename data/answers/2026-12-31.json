@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T01:25:52.023+09:00",
+  "updatedAt": "2026-12-31T01:30:58.433+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -69,10 +69,10 @@
     ],
     "bitbunny": [
       {
-        "question": "비트버니 오늘의 퀴즈",
+        "question": "OOOOOO이란, 금융상품 등을 계약한 뒤 정해진 기간 안이라면 소비자가 특별한 이유 없이 계약을 없던 일로 되돌릴 수 있는 권리예요.",
         "answer": "청약철회권",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-31T00:21:26.526+09:00"
       }
     ],
@@ -145,10 +145,10 @@
     "woori-festa": [],
     "bitbunny-ox": [
       {
-        "question": "비트버니 OX 퀴즈",
+        "question": "연말정산에서 같은 부모님을 형제 두 명이 모두 부양가족으로 올려 공제받을 수 있어요.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2026-12-31T00:21:26.526+09:00"
       }
     ],
