@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T01:30:58.433+09:00",
+  "updatedAt": "2026-12-31T06:41:47.905+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -34,6 +34,13 @@
         "note": "",
         "source": "blog",
         "publishedAt": "2026-12-31T01:15:42.596+09:00"
+      },
+      {
+        "question": "오늘의 Mini 게임에서 할 수 있는 게임이 아닌 것은? (보기: 7.77초 맞추기, 빈칸 기호 맞추기, 스도쿠게임, 과일 스매시)",
+        "answer": "과일 스매시",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-31T06:41:47.903+09:00"
       }
     ],
     "kakaobank": [],
@@ -93,6 +100,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-31T00:08:25.715+09:00"
+      },
+      {
+        "question": "밑줄 친 '이 시기'에 볼 수 있는 모습으로 적절한 것은? (제주도 답사 중 제주 송악산 일제 동굴 진지, 일제가 일으킨 태평양 전쟁이 전개되던 시기에 만들어짐)",
+        "answer": "① 공출을 독려하는 애국반 반장",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-31T06:41:47.903+09:00"
       }
     ],
     "kbank": [
@@ -134,12 +148,28 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "대장내시경은 검사 전날부터만 음식을 가려 먹으면 된다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-31T06:41:47.904+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
     "syrup": [],
-    "doctornow": [],
+    "doctornow": [
+      {
+        "question": "다이어트 도시락은 칼로리가 낮을수록 좋다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2026-12-31T06:41:47.904+09:00"
+      }
+    ],
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
