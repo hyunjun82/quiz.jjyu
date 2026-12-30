@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T06:41:47.905+09:00",
+  "updatedAt": "2026-12-31T07:02:04.751+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,20 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-31T01:25:52.022+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (2회차)",
+        "answer": "다이어트하기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T07:02:04.750+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (3회차)",
+        "answer": "체럭키우기",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T07:02:04.750+09:00"
       }
     ],
     "cashwalk": [
@@ -155,6 +169,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2026-12-31T06:41:47.904+09:00"
+      },
+      {
+        "question": "충분한 섬유질 섭취는 소화 건강을 개선한다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-31T07:02:04.749+09:00"
       }
     ],
     "skstoa": [],
