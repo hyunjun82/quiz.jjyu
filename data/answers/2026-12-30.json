@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T11:06:40.735+09:00",
+  "updatedAt": "2026-12-30T12:06:44.167+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -64,6 +64,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-30T08:03:34.146+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "원두",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-30T12:06:44.167+09:00"
       }
     ],
     "kakaobank-ox": [
