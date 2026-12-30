@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T10:41:46.544+09:00",
+  "updatedAt": "2026-12-30T10:42:35.369+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -145,13 +145,6 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-30T00:10:59.213+09:00"
-      },
-      {
-        "question": "12월 30일 스타퀴즈는 신탁형 ISA를 몇 년 이상 유지하면 세제 혜택을 받을 수 있는지 묻는다.",
-        "answer": "3",
-        "note": "",
-        "source": "quizbells",
-        "publishedAt": "2026-12-30T10:41:46.543+09:00"
       }
     ],
     "kbank": [
