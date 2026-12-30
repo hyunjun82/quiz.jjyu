@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T00:00:48.790+09:00",
+  "answers": {
+    "toss-lucky": [],
+    "cashwalk": [],
+    "shinhan-sol": [],
+    "kakaobank": [],
+    "kakaobank-ox": [],
+    "ok-cashbag": [],
+    "kbpay": [],
+    "cashdoc": [],
+    "climate-action": [],
+    "hpoint": [],
+    "bitbunny": [],
+    "kakaopay": [],
+    "nh-allone": [],
+    "kb-star": [],
+    "kbank": [],
+    "hana-onq": [],
+    "hana-life": [],
+    "hana-travel": [],
+    "monimo": [],
+    "monimo-eng": [],
+    "paybooc": [],
+    "mydoctor": [],
+    "skstoa": [],
+    "auction": [],
+    "myhomeplus": [],
+    "syrup": [],
+    "doctornow": [],
+    "buzzvil": [],
+    "harim-real": [],
+    "woori-festa": [],
+    "bitbunny-ox": [],
+    "adapter": [],
+    "moneywalk": [],
+    "yoit": [],
+    "yes24": [
+      {
+        "question": "『끝내 ○○ 그 질문에 답하리라』의 빈칸에 들어갈 말은?",
+        "answer": "삶이",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2026-12-31T00:00:48.790+09:00"
+      }
+    ],
+    "fallcent": [],
+    "naverpay": []
+  }
+}
