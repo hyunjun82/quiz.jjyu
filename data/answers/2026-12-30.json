@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T18:31:09.968+09:00",
+  "updatedAt": "2026-12-30T20:02:23.424+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -71,6 +71,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2026-12-30T12:06:44.167+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "화훼",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-30T20:02:23.423+09:00"
       }
     ],
     "kakaobank-ox": [
@@ -264,6 +271,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-30T15:01:08.193+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 20시 (3회차)",
+        "answer": "X, 2, 2",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-30T20:02:23.423+09:00"
       }
     ],
     "moneywalk": [
