@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T11:01:50.149+09:00",
+  "updatedAt": "2026-12-31T12:05:22.434+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -64,6 +64,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2026-12-31T08:03:23.965+09:00"
+      },
+      {
+        "question": "AI 이모지 퀴즈 (점심 12시) (2회차)",
+        "answer": "달러패권",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2026-12-31T12:05:22.433+09:00"
       }
     ],
     "kakaobank-ox": [
