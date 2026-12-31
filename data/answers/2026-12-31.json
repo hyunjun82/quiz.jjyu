@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T16:00:21.224+09:00",
+  "updatedAt": "2026-12-31T19:09:25.631+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -298,7 +298,15 @@
         "publishedAt": "2026-12-31T00:00:48.790+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 조르단",
+        "answer": "양치",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T19:09:25.630+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
