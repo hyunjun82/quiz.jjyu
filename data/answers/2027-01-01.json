@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:13:55.092+09:00",
+  "updatedAt": "2027-01-01T00:15:35.156+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -87,9 +87,25 @@
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "1번 야누스",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:15:35.156+09:00"
+      }
+    ],
     "hana-onq": [],
-    "hana-life": [],
+    "hana-life": [
+      {
+        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:15:35.156+09:00"
+      }
+    ],
     "hana-travel": [],
     "monimo": [
       {
