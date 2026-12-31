@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:15:35.156+09:00",
+  "updatedAt": "2027-01-01T00:45:38.676+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -9,6 +9,20 @@
         "note": "",
         "source": "gametoc",
         "publishedAt": "2027-01-01T00:00:07.083+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (2회차)",
+        "answer": "홈플래닛 유리티포트",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:45:38.675+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (3회차)",
+        "answer": "생과일 디저트 or 마일드선크림",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:45:38.675+09:00"
       }
     ],
     "cashwalk": [
