@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T01:11:00.448+09:00",
+  "updatedAt": "2027-01-01T01:16:09.529+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -36,10 +36,10 @@
     ],
     "shinhan-sol": [
       {
-        "question": "신한페이판 오늘의 OX 팡팡퀴즈 (신한플레이 앱 > 혜택 > 오늘의 OX퀴즈) (1회차)",
+        "question": "오늘은 신한 SOL페이 땡겨요 Day! 최대 13,000원 할인받을 수 있는 오늘의 땡데이 브랜드는 무엇일까요?",
         "answer": "bhc",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
       },
       {
@@ -53,10 +53,10 @@
     "kakaobank": [],
     "kakaobank-ox": [
       {
-        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "question": "신축 아파트 입주 전 예상 금리와 한도를 모바일로 빠르게 조회할 수 있다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
       }
     ],
@@ -75,20 +75,20 @@
     ],
     "bitbunny": [
       {
-        "question": "비트버니 오늘의 퀴즈",
+        "question": "OOOOO이란, 이미 받은 빚을 금리 등 조건이 더 좋은 새 빚으로 갈아타서 갚는 것이에요.",
         "answer": "대환대출",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:13:55.092+09:00"
       }
     ],
     "kakaopay": [],
     "nh-allone": [
       {
-        "question": "올원뱅크 디깅퀴즈 (하단메뉴 생활 > 놀이터 > 디깅퀴즈)",
+        "question": "새해에 사용하는 사자성어 만사형통은 모든 일이 뜻대로 잘 이루어진다는 의미이다.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
       }
     ],
@@ -110,10 +110,10 @@
     ],
     "kbank": [
       {
-        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "question": "영어로 1월을 뜻하는 'January'의 어원이 된 로마 신화 속 신은?",
         "answer": "1번 야누스",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:15:35.156+09:00"
       }
     ],
@@ -128,10 +128,10 @@
     ],
     "hana-life": [
       {
-        "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
+        "question": "하나원큐에서 다른 은행으로 이체할 때마다 수수료 500원이 발생한다.",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:15:35.156+09:00"
       }
     ],
@@ -166,10 +166,10 @@
     "woori-festa": [],
     "bitbunny-ox": [
       {
-        "question": "비트버니 OX 퀴즈",
+        "question": "찢어지거나 불에 탄 지폐도 남은 면적에 따라 새 돈으로 바꿀 수 있어요.",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "apptech",
         "publishedAt": "2027-01-01T00:13:55.092+09:00"
       }
     ],
