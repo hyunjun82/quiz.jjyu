@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:12:00.323+09:00",
+  "updatedAt": "2027-01-01T00:13:55.092+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -52,7 +52,15 @@
         "publishedAt": "2027-01-01T00:03:24.765+09:00"
       }
     ],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "비트버니 오늘의 퀴즈",
+        "answer": "대환대출",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:13:55.092+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [
       {
@@ -111,7 +119,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "비트버니 OX 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:13:55.092+09:00"
+      }
+    ],
     "adapter": [
       {
         "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
