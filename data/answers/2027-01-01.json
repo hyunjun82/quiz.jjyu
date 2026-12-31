@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:46:15.053+09:00",
+  "updatedAt": "2027-01-01T01:11:00.448+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -41,6 +41,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
+      },
+      {
+        "question": "새해 첫날인 1월 1일입니다. 새해 복 많이 받으십시오. 야구에서 수비 포지션 번호가 1번인 포지션은 어디일까요?",
+        "answer": "투수",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2027-01-01T01:11:00.446+09:00"
       }
     ],
     "kakaobank": [],
@@ -92,6 +99,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2027-01-01T00:12:00.322+09:00"
+      },
+      {
+        "question": "2027년 휴일은 총 며칠일까요?",
+        "answer": "② 119일",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2027-01-01T01:11:00.446+09:00"
       }
     ],
     "kbank": [
@@ -103,7 +117,15 @@
         "publishedAt": "2027-01-01T00:15:35.156+09:00"
       }
     ],
-    "hana-onq": [],
+    "hana-onq": [
+      {
+        "question": "현재 대한민국 남자 축구국가대표팀을 이끌고 있는 스페인 출신 감독은 누구일까요?",
+        "answer": "③ 로베르트 모레노",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2027-01-01T01:11:00.447+09:00"
+      }
+    ],
     "hana-life": [
       {
         "question": "하나원큐 슬기로운 금융생활 OX 퀴즈",
