@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T07:03:14.401+09:00",
+  "updatedAt": "2027-01-01T08:03:32.009+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -50,7 +50,15 @@
         "publishedAt": "2027-01-01T01:11:00.446+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "AI 이모지 퀴즈 (아침 8시) (1회차)",
+        "answer": "외환",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2027-01-01T08:03:32.007+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "신축 아파트 입주 전 예상 금리와 한도를 모바일로 빠르게 조회할 수 있다.",
