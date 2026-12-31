@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:00:43.125+09:00",
+  "updatedAt": "2027-01-01T00:01:14.753+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -60,7 +60,15 @@
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
-    "yes24": [],
+    "yes24": [
+      {
+        "question": "성공이 곧 인생의 의미가 되어버린 시대, 좋은 삶이란 무엇인지 질문을 던지는 『인생의 기술』의 저자는?",
+        "answer": "대니얼 코일",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-01T00:01:14.752+09:00"
+      }
+    ],
     "fallcent": [],
     "naverpay": []
   }
