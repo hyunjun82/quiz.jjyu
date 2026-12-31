@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:01:46.296+09:00",
+  "updatedAt": "2027-01-01T00:03:24.766+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -27,7 +27,15 @@
     "kbpay": [],
     "cashdoc": [],
     "climate-action": [],
-    "hpoint": [],
+    "hpoint": [
+      {
+        "question": "[홍보]한 해의 시작을 더욱 즐겁게 보낼 수 있도록 1월 하이라이트를 새롭게 준비했어요.H-데이에만 만날 수 있는 스페셜 혜택부터 달콤한 겨울 디저트까지 만나볼 수 있는데요. 다음 중 1월에 받을 수 있는 혜택이 아닌 것은 무엇일까요?",
+        "answer": "메가커피 아메리카노 랜덤 증정",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-01T00:03:24.765+09:00"
+      }
+    ],
     "bitbunny": [],
     "kakaopay": [],
     "nh-allone": [],
@@ -65,7 +73,15 @@
     "harim-real": [],
     "woori-festa": [],
     "bitbunny-ox": [],
-    "adapter": [],
+    "adapter": [
+      {
+        "question": "어댑터 퀴즈 데일리 퀴즈 (1회차)",
+        "answer": "O, O, X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T00:03:24.766+09:00"
+      }
+    ],
     "moneywalk": [],
     "yoit": [],
     "yes24": [
