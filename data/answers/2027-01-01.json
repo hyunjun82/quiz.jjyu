@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T00:00:07.083+09:00",
+  "updatedAt": "2027-01-01T00:00:43.125+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -36,7 +36,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "300만원짜리 상품을 6개월 할부로 결제하면, 신용카드 이용 실적도 6개월 동안 나뉘어 반영된다.",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2027-01-01T00:00:43.125+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
