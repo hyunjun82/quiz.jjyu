@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:43:32.572+09:00",
+  "updatedAt": "2027-01-01T08:45:50.428+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -48,6 +48,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2027-01-01T01:11:00.446+09:00"
+      },
+      {
+        "question": "신한은행의 새로운 디지털 콘텐츠 플랫폼의 이름은 무엇일까요? (보기: SOLgit(솔깃), 땡겨요, SOL야구, SOL지갑)",
+        "answer": "SOLgit(솔깃)",
+        "note": "",
+        "source": "apptech",
+        "publishedAt": "2027-01-01T08:45:50.426+09:00"
       }
     ],
     "kakaobank": [
