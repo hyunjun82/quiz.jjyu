@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T10:19:58.729+09:00",
+  "updatedAt": "2026-12-31T11:01:50.149+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -234,9 +234,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2026-12-31T00:03:03.298+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "X, 4, 3",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T11:01:50.148+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2026-12-31T11:01:50.148+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "등급신청은 어르신이 거주하는 지역의 건강보험공단에만 신청이 가능하다?",
