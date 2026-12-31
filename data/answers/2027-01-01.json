@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T04:05:23.940+09:00",
+  "updatedAt": "2027-01-01T07:03:14.401+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -147,7 +147,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "앉아서 일할 때는 정기적으로 일어나 움직이는 것이 중요하다.",
+        "answer": "O",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-01T07:03:14.401+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
