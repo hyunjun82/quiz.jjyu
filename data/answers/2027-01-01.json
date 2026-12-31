@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:03:32.009+09:00",
+  "updatedAt": "2027-01-01T08:43:32.572+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -162,6 +162,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2027-01-01T07:03:14.401+09:00"
+      },
+      {
+        "question": "혈압이 높으면 대부분 뒷목이 뻐근하거나 두통이 생긴다",
+        "answer": "X (아니다)",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2027-01-01T08:43:32.569+09:00"
       }
     ],
     "skstoa": [],
@@ -170,10 +177,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "커피는 물 대신 마시기 좋은 수분 보충원이다",
         "answer": "X",
         "note": "",
-        "source": "tipistip",
+        "source": "quizbells",
         "publishedAt": "2027-01-01T00:01:46.296+09:00"
       }
     ],
