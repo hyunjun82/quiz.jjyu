@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T08:36:01.687+09:00",
+  "updatedAt": "2027-01-02T08:36:39.923+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -51,10 +51,10 @@
     ],
     "kakaobank": [
       {
-        "question": "카카오뱅크 AI 이모지 퀴즈 (1회차)",
+        "question": "08:00 금융 관련 이모지 퀴즈 (첫 글자 힌트 '변')",
         "answer": "변동금리",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2027-01-02T08:02:38.646+09:00"
       }
     ],
