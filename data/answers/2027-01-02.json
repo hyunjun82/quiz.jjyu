@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T00:01:16.075+09:00",
+  "updatedAt": "2027-01-02T00:01:48.708+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -63,7 +63,15 @@
     "buzzvil": [],
     "harim-real": [],
     "woori-festa": [],
-    "bitbunny-ox": [],
+    "bitbunny-ox": [
+      {
+        "question": "부모님이 남긴 빚은 자녀가 어떤 경우에도 무조건 갚아야 해요.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-02T00:01:48.708+09:00"
+      }
+    ],
     "adapter": [],
     "moneywalk": [],
     "yoit": [],
