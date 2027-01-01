@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T10:03:18.037+09:00",
+  "updatedAt": "2027-01-01T10:07:03.956+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -252,7 +252,15 @@
       }
     ],
     "skstoa": [],
-    "auction": [],
+    "auction": [
+      {
+        "question": "옥션 퀴즈 매일플러스 오늘의퀴즈",
+        "answer": "베스트",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T10:07:03.954+09:00"
+      }
+    ],
     "myhomeplus": [],
     "syrup": [],
     "doctornow": [
