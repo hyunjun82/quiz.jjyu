@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:45:50.428+09:00",
+  "updatedAt": "2027-01-01T09:35:06.747+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -160,7 +160,15 @@
         "publishedAt": "2027-01-01T00:00:43.125+09:00"
       }
     ],
-    "monimo-eng": [],
+    "monimo-eng": [
+      {
+        "question": "모니모 오늘의영어 (더보기 > 혜택)",
+        "answer": "help/something, anything/assist, any/advice",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T09:35:06.747+09:00"
+      }
+    ],
     "paybooc": [],
     "mydoctor": [
       {
@@ -212,7 +220,15 @@
         "publishedAt": "2027-01-01T00:03:24.766+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T09:35:06.747+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "치매는 예방이 가능하다?",
