@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T00:06:02.398+09:00",
+  "updatedAt": "2027-01-02T00:17:40.093+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -61,6 +61,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2027-01-02T00:06:02.398+09:00"
+      },
+      {
+        "question": "KB 스타뱅킹 한국사 매일 퀴즈 (2회차)",
+        "answer": "1. 지배층의 무덤으로 고인돌을 축조하였다",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T00:17:40.093+09:00"
       }
     ],
     "kbank": [],
