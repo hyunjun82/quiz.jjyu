@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T08:02:38.647+09:00",
+  "updatedAt": "2027-01-02T08:36:01.687+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -40,6 +40,13 @@
         "note": "",
         "source": "apptech",
         "publishedAt": "2027-01-02T01:19:11.573+09:00"
+      },
+      {
+        "question": "보안매체(OTP·보안카드 등)가 없어도 슈퍼SOL에서 하루 최대 500만원까지 이체할 수 있다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-02T08:36:01.685+09:00"
       }
     ],
     "kakaobank": [
