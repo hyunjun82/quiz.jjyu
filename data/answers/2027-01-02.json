@@ -1,8 +1,23 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T00:17:40.093+09:00",
+  "updatedAt": "2027-01-02T00:19:35.262+09:00",
   "answers": {
-    "toss-lucky": [],
+    "toss-lucky": [
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오전) (1회차)",
+        "answer": "닭한마리 칼국수 밀키트",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T00:19:35.261+09:00"
+      },
+      {
+        "question": "토스 두근두근 1등 찍기 팀플전 (오후) (2회차)",
+        "answer": "나이키운동복 세트",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T00:19:35.261+09:00"
+      }
+    ],
     "cashwalk": [],
     "shinhan-sol": [
       {
@@ -14,7 +29,15 @@
       }
     ],
     "kakaobank": [],
-    "kakaobank-ox": [],
+    "kakaobank-ox": [
+      {
+        "question": "카카오뱅크 OX퀴즈 (혜택)",
+        "answer": "O",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T00:19:35.261+09:00"
+      }
+    ],
     "ok-cashbag": [],
     "kbpay": [],
     "cashdoc": [
@@ -70,7 +93,15 @@
         "publishedAt": "2027-01-02T00:17:40.093+09:00"
       }
     ],
-    "kbank": [],
+    "kbank": [
+      {
+        "question": "케이뱅크 AI 퀴즈 챌린지 (1회차)",
+        "answer": "1번 주산",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T00:19:35.261+09:00"
+      }
+    ],
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
