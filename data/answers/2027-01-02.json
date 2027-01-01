@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T00:00:39.727+09:00",
+  "updatedAt": "2027-01-02T00:01:16.075+09:00",
   "answers": {
     "toss-lucky": [],
     "cashwalk": [],
@@ -27,7 +27,15 @@
     ],
     "climate-action": [],
     "hpoint": [],
-    "bitbunny": [],
+    "bitbunny": [
+      {
+        "question": "OOOO란, 기준금리를 더 내리기 어려울 때 중앙은행이 국채 같은 자산을 대량으로 사들여 시중에 돈을 직접 공급하는 정책이에요.",
+        "answer": "양적완화",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-02T00:01:16.075+09:00"
+      }
+    ],
     "kakaopay": [],
     "nh-allone": [],
     "kb-star": [],
@@ -35,7 +43,15 @@
     "hana-onq": [],
     "hana-life": [],
     "hana-travel": [],
-    "monimo": [],
+    "monimo": [
+      {
+        "question": "목표에 맞게 스스로 계획을 세우고, 쇼핑·예약 등 다양한 일을 대신 수행하는 AI를 무엇이라고 할까요? (보기: AI 에이전트, 스마트 워치, 모바일 상품권, 검색 포털)",
+        "answer": "AI 에이전트",
+        "note": "",
+        "source": "quizbells",
+        "publishedAt": "2027-01-02T00:01:16.075+09:00"
+      }
+    ],
     "monimo-eng": [],
     "paybooc": [],
     "mydoctor": [],
