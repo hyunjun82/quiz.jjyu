@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T20:02:34.368+09:00",
+  "updatedAt": "2027-01-01T20:04:28.104+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -85,6 +85,13 @@
         "note": "",
         "source": "quizbells",
         "publishedAt": "2027-01-01T12:04:47.529+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (3회차)",
+        "answer": "설비공",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T20:04:28.103+09:00"
       }
     ],
     "kakaobank-ox": [
