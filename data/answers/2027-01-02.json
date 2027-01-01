@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T00:36:01.035+09:00",
+  "updatedAt": "2027-01-02T00:41:08.320+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -124,10 +124,10 @@
     "syrup": [],
     "doctornow": [
       {
-        "question": "닥터나우 오늘의 퀴즈 (1회차)",
+        "question": "가다실 접종 후에도 자궁경부암 검진이 필요하다",
         "answer": "O",
         "note": "",
-        "source": "tipistip",
+        "source": "daviya",
         "publishedAt": "2027-01-02T00:02:21.263+09:00"
       }
     ],
