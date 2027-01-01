@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T07:05:08.750+09:00",
+  "updatedAt": "2027-01-02T08:02:38.647+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -42,7 +42,15 @@
         "publishedAt": "2027-01-02T01:19:11.573+09:00"
       }
     ],
-    "kakaobank": [],
+    "kakaobank": [
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (1회차)",
+        "answer": "변동금리",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T08:02:38.646+09:00"
+      }
+    ],
     "kakaobank-ox": [
       {
         "question": "카카오뱅크 분양잔금대출은 신축 아파트 등기권리증 수령까지 협약 법무법인과 함께한다.",
