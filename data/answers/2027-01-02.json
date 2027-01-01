@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T01:19:35.804+09:00",
+  "updatedAt": "2027-01-02T07:05:08.750+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -146,7 +146,15 @@
     ],
     "monimo-eng": [],
     "paybooc": [],
-    "mydoctor": [],
+    "mydoctor": [
+      {
+        "question": "다이어트는 단기적으로만 실행해야 효과적이다.",
+        "answer": "X",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-02T07:05:08.748+09:00"
+      }
+    ],
     "skstoa": [],
     "auction": [],
     "myhomeplus": [],
