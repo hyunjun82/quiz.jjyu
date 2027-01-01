@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T17:00:38.993+09:00",
+  "updatedAt": "2027-01-01T18:24:14.857+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -391,7 +391,15 @@
         "publishedAt": "2027-01-01T00:01:14.752+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 브리타",
+        "answer": "기술력",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-01T18:24:14.856+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
