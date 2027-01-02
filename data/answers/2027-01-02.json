@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T10:43:07.348+09:00",
+  "updatedAt": "2027-01-02T11:00:17.200+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -183,6 +183,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2027-01-02T07:05:08.748+09:00"
+      },
+      {
+        "question": "NK세포만 골라서 높이는 확실한 방법이 있다",
+        "answer": "아니다(X)",
+        "note": "",
+        "source": "daviya",
+        "publishedAt": "2027-01-02T11:00:17.198+09:00"
       }
     ],
     "skstoa": [],
