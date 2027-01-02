@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T11:00:17.200+09:00",
+  "updatedAt": "2027-01-02T11:10:02.518+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -232,9 +232,24 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2027-01-02T00:02:21.263+09:00"
+      },
+      {
+        "question": "어댑터 퀴즈 라이브 11시 (2회차)",
+        "answer": "4, 3, 1",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T11:10:02.517+09:00"
       }
     ],
-    "moneywalk": [],
+    "moneywalk": [
+      {
+        "question": "머니워크 오늘의 퀴즈",
+        "answer": "X",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T11:10:02.517+09:00"
+      }
+    ],
     "yoit": [
       {
         "question": "4월 11일은 '세계 파킨슨병의 날'이다?",
