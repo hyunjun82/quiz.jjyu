@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T20:47:23.285+09:00",
+  "updatedAt": "2027-01-02T20:50:41.145+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -304,7 +304,15 @@
         "publishedAt": "2027-01-02T00:00:39.727+09:00"
       }
     ],
-    "fallcent": [],
+    "fallcent": [
+      {
+        "question": "폴센트 오늘의퀴즈 닌자",
+        "answer": "잔유물",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T20:50:41.144+09:00"
+      }
+    ],
     "naverpay": []
   }
 }
