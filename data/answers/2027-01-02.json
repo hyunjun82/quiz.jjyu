@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T11:10:02.518+09:00",
+  "updatedAt": "2027-01-02T12:10:04.889+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -56,6 +56,13 @@
         "note": "",
         "source": "daviya",
         "publishedAt": "2027-01-02T08:02:38.646+09:00"
+      },
+      {
+        "question": "카카오뱅크 AI 이모지 퀴즈 (2회차)",
+        "answer": "맛국물",
+        "note": "",
+        "source": "tipistip",
+        "publishedAt": "2027-01-02T12:10:04.889+09:00"
       }
     ],
     "kakaobank-ox": [
