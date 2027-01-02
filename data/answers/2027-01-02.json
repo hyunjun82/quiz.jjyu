@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T10:03:05.983+09:00",
+  "updatedAt": "2027-01-02T10:09:27.828+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -75,6 +75,13 @@
         "note": "",
         "source": "tipistip",
         "publishedAt": "2027-01-02T10:03:05.983+09:00"
+      },
+      {
+        "question": "라이프 ROI",
+        "answer": "라이프 ROI",
+        "note": "",
+        "source": "blog",
+        "publishedAt": "2027-01-02T10:09:27.825+09:00"
       }
     ],
     "cashdoc": [
