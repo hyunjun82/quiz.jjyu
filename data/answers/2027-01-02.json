@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T10:09:27.828+09:00",
+  "updatedAt": "2027-01-02T10:43:07.348+09:00",
   "answers": {
     "toss-lucky": [
       {
@@ -70,10 +70,10 @@
     "ok-cashbag": [],
     "kbpay": [
       {
-        "question": "리브메이트 퀴즈 오늘의 퀴즈 (KB Pay 앱으로 통합)",
+        "question": "KB Pay 쇼핑 「매일10시」에서 할인 판매 중인 테크 액체세제(1.8L×4개)의 특가는 얼마일까요?",
         "answer": "1번 15,900원",
         "note": "",
-        "source": "tipistip",
+        "source": "blog",
         "publishedAt": "2027-01-02T10:03:05.983+09:00"
       },
       {
